@@ -31,7 +31,7 @@ impl Ord for Score {
 
 #[derive(Serialize, Deserialize, Clone)]
 struct Node {
-    text: Vec<i32>,
+    text: Box<[i32]>,
     word_state: WordState,
     remaining: LetterPool,
     probability: f64, // f32 is not quite precise enough!
@@ -74,31 +74,34 @@ impl Q {
             non_ties_respecting: PriorityQueue::<Node, Score>::new(),
         }
     }
-    fn trim(self, elts: usize) -> Q {
+
+    fn trim(&mut self, elts: usize) {
         let t_o_t_elts = (elts as f32 * THEORY_OF_TIES_QUEUE_RATIO) as usize;
         let normal_elts = elts - t_o_t_elts;
-        Q {
-            ties_respecting: PriorityQueue::<Node, Score>::from_iter(
-                self.ties_respecting
-                    .into_sorted_iter()
-                    .enumerate()
-                    .map(|(i, (mut node, score))| {
-                        node.depth_at_pruning = std::cmp::max(node.depth_at_pruning, i as u32);
-                        (node, score)
-                    })
-                    .take(t_o_t_elts),
-            ),
-            non_ties_respecting: PriorityQueue::<Node, Score>::from_iter(
-                self.non_ties_respecting
-                    .into_sorted_iter()
-                    .enumerate()
-                    .map(|(i, (mut node, score))| {
-                        node.depth_at_pruning = std::cmp::max(node.depth_at_pruning, i as u32);
-                        (node, score)
-                    })
-                    .take(normal_elts),
-            ),
+
+        Self::trim_one(&mut self.ties_respecting, t_o_t_elts);
+        Self::trim_one(&mut self.non_ties_respecting, normal_elts);
+    }
+
+    /// Keep the `keep` highest-scoring nodes.
+    fn trim_one(pq: &mut PriorityQueue<Node, Score>, keep: usize) {
+        if pq.len() <= keep {
+            return; // Nothing to drop -- and `select_nth_unstable` would panic.
         }
+
+        let mut scores: Vec<Score> = pq.iter().map(|(_, s)| *s).collect();
+        scores.sort_unstable_by(|a, b| b.cmp(a)); // Descending; we want highest scores
+        let cutoff = scores[keep - 1];
+
+        // Safe to mutate the node: `Hash`/`Eq` only look at `.text`.
+        pq.retain_mut(|node, s| {
+            if *s < cutoff {
+                return false;
+            }
+            let rank = scores.partition_point(|x| *x > *s) as u32;
+            node.depth_at_pruning = std::cmp::max(node.depth_at_pruning, rank);
+            true
+        });
     }
 
     fn len(&self) -> usize {
@@ -400,9 +403,13 @@ impl SearchState<'_> {
         search_state
     }
 
-    pub fn save(&self, filename: &str) {
-        let sss = SearchStateSerializable {
-            q: self.q.clone(),
+    /// Mutability here is just a bit of a hack to avoid cloning `.q`.
+    pub fn save(&mut self, filename: &str) {
+        use std::fs::File;
+        use std::io::BufWriter;
+
+        let mut sss = SearchStateSerializable {
+            q: std::mem::take(&mut self.q),
             sess_timers: self.sess.timers,
             hints: self.hints.clone(),
             search_time: self.search_time,
@@ -415,8 +422,9 @@ impl SearchState<'_> {
             hall_of_fame: self.hall_of_fame.clone(),
         };
 
-        let bytes = bincode::serialize(&sss).unwrap();
-        fs::write(filename, &bytes).unwrap();
+        bincode::serialize_into(BufWriter::new(File::create(filename).unwrap()), &sss).unwrap();
+
+        self.q = std::mem::take(&mut sss.q);
     }
 
     pub fn load<'a>(filename: &str, llm: &'a LlamaModel) -> SearchState<'a> {
@@ -690,7 +698,7 @@ impl SearchState<'_> {
         let quit_now = TIME_TO_QUIT.load(std::sync::atomic::Ordering::SeqCst);
 
         if self.q.len() > 13_000_000 || quit_now {
-            self.q = std::mem::take(&mut self.q).trim(11_000_000);
+            self.q.trim(11_000_000);
         }
 
         self.search_time += step_start.elapsed();
@@ -886,7 +894,7 @@ pub fn prob_score(prob: f64, chars_so_far: u8, chars_remaining: u8, rlnn_prob: f
 impl Node {
     fn root_from_hints(hints: &Hints) -> Node {
         Node {
-            text: vec![],
+            text: Box::new([]),
             word_state: WordState::new_empty(),
             remaining: hints.letter_pool.clone(),
             probability: 1.0,
@@ -899,7 +907,7 @@ impl Node {
     // TODO: get rid of this one
     fn new(text: &str) -> Node {
         Node {
-            text: vec![],
+            text: Box::new([]),
             word_state: WordState::new_empty(),
             remaining: LetterPool::from_text(text, /*look_at_ties=*/ false),
             probability: 1.0,
@@ -933,16 +941,21 @@ impl Node {
 
         let rlnn_prob = rlnn.evaluate(&new_remaining);
 
-        let mut res = Node {
+        // Like `.push`, but fix capacity: we know we'll do it only this once.
+        let mut text = Vec::with_capacity(self.text.len() + 1);
+        text.extend_from_slice(&self.text);
+        text.push(t.0);
+        let text = text.into_boxed_slice();
+
+        let res = Node {
             remaining: new_remaining,
             word_state: new_word_state,
-            text: self.text.clone(),
+            text,
             probability: self.probability * (prob as f64),
             rlnn_prob,
             chars_so_far: self.chars_so_far + tok_to_str(t, model).trim().len() as u8,
             depth_at_pruning: self.depth_at_pruning,
         };
-        res.text.push(t.0);
 
         let score = prob_score(
             res.probability,

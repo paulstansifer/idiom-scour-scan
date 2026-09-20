@@ -39,3 +39,12 @@ signal-hook = "0.3.17"
 thousands = "0.2.0"
 lazysort = "0.2.1"
 encoding_rs = "0.8.35"
+
+
+[profile.release.package."*"]
+opt-level = 3
+
+# Borrowed from Bevy's suggestion, mainly to simplify rebuilds though.
+[profile.dev.package."*"]
+opt-level = 3
+debug = "line-tables-only"
