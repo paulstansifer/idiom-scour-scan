@@ -13,7 +13,7 @@ Step     15,523 (remaining mass 0.589%): Next token is ',', score is 2.67664% (3
 Step     15,525 (remaining mass 0.589%): Next token is ' yes', score is 2.26824% (1.028%, 100.000%, 37)
 ' still believe me when I'm talking to you, yes' (2.27%)
 Search successful after 15,526 steps. Deepest node accessed: 0
-Search time: 635s.  (Non-ML: 52s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 30ms  Truncate: 0ms.
+Search time: 620s.  (Non-ML: 46s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 29ms  Truncate: 0ms.
 
          0 0* 61.91593% (39.740%) ( 72%)  still                                                                                                                        -------aeeeghiklmmnnoosttuwyyI',?
          1 0* 57.65497% (41.269%) ( 79%)  know                                                                                                                         -------aeeeghiilllmmnosstttuyyI',?

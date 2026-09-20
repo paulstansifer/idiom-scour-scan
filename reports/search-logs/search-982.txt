@@ -10,7 +10,7 @@ Step         61 (remaining mass 0.170%): Next token is ' so', score is 690.14089
 Step         62 (remaining mass 0.170%): Next token is ' much', score is 252814.60146% (99.105%, 100.000%, 38)
 ' Wow! No wonder people like capitalism so much' (252814.60%)
 Search successful after 63 steps. Deepest node accessed: 0
-Search time: 2s.  (Non-ML: 0s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 34ms  Truncate: 0ms.
+Search time: 2s.  (Non-ML: 0s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 30ms  Truncate: 0ms.
 
          0 0* 2.71538% (97.431%) ( 15%)  Wow                                                                                                                          ----------cdeeeehikllmnoooopprsuw!!!N
          1 0* 1.99514% (98.344%) ( 21%)  Wow!                                                                                                                         ----------cdeeeehikllmnoooopprsuw!!N

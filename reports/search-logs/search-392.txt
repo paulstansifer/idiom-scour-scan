@@ -10,7 +10,7 @@ Step        357 (remaining mass 1.467%): Next token is ' sex', score is 0.17362%
 Step        393 (remaining mass 1.349%): Next token is ',', score is 0.15853% (28.208%, 71.458%, 32)
 ' would still like to hear about the sex however' (2.29%)
 Search successful after 394 steps. Deepest node accessed: 0
-Search time: 15s.  (Non-ML: 1s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 29ms  Truncate: 0ms.
+Search time: 14s.  (Non-ML: 1s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 26ms  Truncate: 0ms.
 
          0 0* 29.20215% (87.561%) ( 67%)  should                                                                                                                       -------aabeeeehiikllloorsttttuwx,!
          1 0* 13.59594% (88.700%) ( 87%)  would                                                                                                                        -------aabeeeehhiikllloorssttttux,!

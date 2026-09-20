@@ -13,7 +13,7 @@ Step        663 (remaining mass 4.998%): Next token is ' say', score is 44.09434
 Step        664 (remaining mass 4.998%): Next token is ' that', score is 4693.57045% (32.972%, 100.000%, 38)
 ' know what? It's really weird when you say that' (4693.57%)
 Search successful after 665 steps. Deepest node accessed: 0
-Search time: 28s.  (Non-ML: 2s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 32ms  Truncate: 0ms.
+Search time: 26s.  (Non-ML: 2s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 29ms  Truncate: 0ms.
 
          0 0* 128.68381% (31.156%) ( 90%) '                                                                                                                             ------aaadeehhhiknnoorssttttuwwwwyy?I.
          1 0* 231.30937% (35.516%) ( 75%) 're                                                                                                                           ------aaadehhhiknnoossttttuwwwwyy?I.
