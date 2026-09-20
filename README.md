@@ -1,22 +1,32 @@
 # Idiom Scour/Scan
 
-Dinosaur Comics is a long-running webcomic by Ryan North, in which the art is identical in every strip; only the words change. In 2010, [strip 1663](https://www.qwantz.com/index.php?comic=1663) discussed a brief fad among scientists in the 1600s of claiming priority by publishing anagrams of their ideas, an early form of [commitment scheme](https://en.wikipedia.org/wiki/Commitment_scheme). The punchline to the strip is presented in anagram form: we know the letters, but not what order they go in. It's now known as the "Qwantzle", and people have been trying to unscramble it since it was published. 
+Dinosaur Comics is a long-running webcomic by Ryan North, in which the art is identical in every strip; only the words change. In 2010, [strip 1663](https://www.qwantz.com/index.php?comic=1663) discussed a fad among scientists in the 1600s: they claimed priority by publishing anagrams of their ideas, an early form of [commitment scheme](https://en.wikipedia.org/wiki/Commitment_scheme). The punchline to the strip is presented in anagram form: we know the letters, but not what order they go in. It's known as the "Qwantzle", and people have been trying to unscramble it since it was published.
 
 Idiom Scour/Scan is a tool to unscramble anagrams by doing a search that broadly examines possible sentence beginnings and deeply investigates promising leads, all while trying to fit the context and authorial voice.  (Also, "Idiom Scour/Scan" is an anagram of "Dinosaur Comics".)
 
 ## How it works
 
-For a given prefix, an LLM will give you the probabilities of each possible next token; these probabilites turn out to be pretty well-calibrated in practice. `idiom-scour-scan` does a tree search over possible completions of a Dinosaur Comics strip, using those probabilities to determine which token sequences are the most promising. Anything that uses unavailable letters is ruled out, of course, but I also use a small regular old neural net to score the "quality" of the remaining letter pool (this keeps us from exploring branches where we're almost out of vowels, for example).
+For a given prefix, an LLM will give you the probabilities of each possible next token; these probabilites turn out to be pretty well-calibrated in practice (which is to say that the LLM "knows what it knows"). `idiom-scour-scan` does a tree search over possible completions of a Dinosaur Comics strip, using those probabilities to determine which token sequences are the most promising. Anything that uses unavailable letters is ruled out, of course, but I also use a small regular old neural net to score the "quality" of the remaining letter pool (this keeps us from exploring branches where we're almost out of vowels, for example).
 
-Pushing tokens onto the context and (with a little bit of low-level muckery with the KV cache) popping them off is basically free in llama.cpp: the time taken to reset the state of the model is almost nothing compared to the ~100ms it takes to generate logits from a particular prefix[^1]. This means that we can do an ordinary tree search, simply sticking all possible completions into a priority queue. The priority queue gets very large; it's necessary to prune it occasionally. If you want to run a search for a week, it needs to have at least a couple of gigabytes of RAM just to store the priority queue.
+Pushing tokens onto the context and (with a little bit of low-level muckery with the KV cache) popping them off is basically free in llama.cpp: the time taken to reset the state of the model is almost nothing compared to the ~100ms it takes to generate logits from a particular prefix[^1]. This means that we can do an ordinary tree search, simply sticking all possible completions into a priority queue. The priority queue gets very large; it's necessary to prune it occasionally. If you want to run a search for more than a day, it needs to have at least a few of gigabytes of RAM. The checkpoint and intentional-termination save files are also each about a 1.5GB.
 
 [^1]: I believe there's some caching under the hood, because presumably pushing tokens should have a cost. In this case, however, the last token is the only one that's never been seen before.
 
-Most Dinosaur Comics with punchlines that have up to ~65 letters can be unscrambled in a few hours this way. (See "reports/README.md" for how to read the tests.) (I don't have too many examples, because I wanted to use as many comics as possible in the training set for fine-tuning!) The Qwantzle has 97 letters, so it may still be out of reach; I've given it roughly week-long runs and not found an answer yet.
+Most Dinosaur Comics with punchlines that have up to ~65 letters can be unscrambled in a few hours this way. (See "reports/README.md" for how to read the tests.) (I don't have too many examples, because I wanted to use as many comics as possible in the training set for fine-tuning!) The Qwantzle has 97 letters, so it may still be out of reach.
 
-## Constraints
+### Constraints
 
-The [solution tester](https://www.afifthofnothing.com/anacryptogram.html) has a rundown of the hints that Ryan North has provided; the solver implements all of them (and generates the corresponding hints when test-solving other comics). It omits that "fundamental" is the longest word; this was [revealed somewhat later](https://www.qwantz.com/index.php?comic=1695), and for a long time I was wondering whether I had been imagining it!
+Ryan North gave a series of hints:
+  * https://www.qwantz.com/index.php?comic=1665 
+  * https://www.qwantz.com/index.php?comic=1666
+  * https://www.qwantz.com/index.php?comic=1667
+  * https://www.qwantz.com/index.php?comic=1695: for a long time, I was worried that I'd hallucinated that "fundamental" was known to be the longest word
+  * https://www.qwantz.com/index.php?comic=4005: one last clue for the 20th anniversary of Dinosaur comits
+
+The search needs to check whether a sentence-in-progress violates any of these rules. 
+
+### RLNN
+
 
 ### The theory of ties
 
