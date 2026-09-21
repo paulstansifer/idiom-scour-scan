@@ -10,7 +10,7 @@ pfx scr         0.298%      0.085%      3.466%      9.035%      4.343%     34.37
 tok ahd             50           4           0           0           1           3           1         205           7
 val ahd             10           2           0           0           1           1           0          20           1
 prb ahd         80.14%      47.09%       0.00%       0.00%      39.93%      30.67%      44.01%      93.70%      62.53%
-min score: 0.0852%  optimistic cost: 5.54e3  average prob: 4.6%  overall_prob: 9.18e-11%  average tok time: 49859 
+min score: 0.0852%  optimistic cost: 5.54e3  average prob: 4.6%  overall_prob: 9.18e-11%  average tok time: 43185 
 1218:  T-Rex: A few months ago I said I wanted to be a stand-up comedian. It turns out it's a lot of work?...ps.
 Utahraptor: Comedy's hard, I guess!
 T-Rex: I just can't figure out these... these Dinosaur Comics.
@@ -24,7 +24,7 @@ pfx scr        53.930%    142.903%     47.856%      2.927%      4.792%      7.53
 tok ahd              1           0           1           5           0           0          18          11           8           1           0           0           0
 val ahd              1           0           1           1           0           0           4           4           4           0           0           0           0
 prb ahd         42.29%       0.00%      43.14%      56.84%       0.00%       0.00%      65.47%      63.71%      77.25%      32.65%       0.00%       0.00%       0.00%
-min score: 0.8283%  optimistic cost: 1.00e3  average prob: 12.6%  overall_prob: 2.11e-10%  average tok time: 39455 
+min score: 0.8283%  optimistic cost: 1.00e3  average prob: 12.6%  overall_prob: 2.11e-10%  average tok time: 36046 
 1737:  T-Rex: So uh, it turns out that the fluoride in toothpaste is, um, TOXIC. POISONOUS. There's enough... immunity works like in the movies! And also assuming that, rather than swallowing the poison, I just rub it all over my teeth.
 T-Rex (punchline): And
                    the        best        part          is           :        that           '           s        what           I         was     ALREADY    planning          to          do      anyway           !
@@ -34,7 +34,7 @@ pfx scr         0.712%      0.007%      0.037%      0.047%      0.007%      0.00
 tok ahd              9          91           0           0           2          12           0           0           1           0           4           2           3           0           0           2           0
 val ahd              4          37           0           0           1           4           0           0           0           0           1           1           1           0           0           1           0
 prb ahd         84.55%      69.41%       0.00%       0.00%      74.60%      68.68%       0.00%       0.00%      21.57%       0.00%      83.08%      81.45%      98.76%       0.00%       0.00%      67.48%       0.00%
-min score: 0.0002%  optimistic cost: 3.04e4  average prob: 10.7%  overall_prob: 2.92e-15%  average tok time: 35922 
+min score: 0.0002%  optimistic cost: 3.04e4  average prob: 10.7%  overall_prob: 2.92e-15%  average tok time: 33479 
 1132:  T-Rex: Dear body! Here are some things you need to stop doing!
 T-Rex: Aging?
 T-Rex: Also, making wei...d poop more instead of putting on weight.
@@ -48,7 +48,7 @@ pfx scr        95.834%      0.575%      0.100%      0.172%      0.246%      0.18
 tok ahd              4          37           2           0           0           2           5           0           4          17           0           0           3         111
 val ahd              0           9           1           0           0           0           2           0           0           3           0           0           0           3
 prb ahd         68.56%      86.55%      39.01%       0.00%       0.00%      51.22%      43.61%       0.00%      76.91%      73.41%       0.00%       0.00%      29.51%      99.20%
-min score: 0.0062%  optimistic cost: 9.60e2  average prob: 5.5%  overall_prob: 2.13e-16%  average tok time: 34884 
+min score: 0.0062%  optimistic cost: 9.60e2  average prob: 5.5%  overall_prob: 2.13e-16%  average tok time: 32946 
 1333:  T-Rex: I have come up with an excellent way to celebrate Hallowe'en: a date auction!
 T-Rex: Featurin...on your fingers, T-Rex. "I", "I", "I", "I", "I".
 T-Rex: Aw, come on! You only bid like $20!
@@ -62,7 +62,7 @@ pfx scr         0.307%      0.007%      0.003%      0.000%      0.000%      0.00
 tok ahd             15          21           0          11           1           0           0           0           0           0           0           0
 val ahd              9          14           0           4           1           0           0           0           0           0           0           0
 prb ahd         98.79%      88.47%       0.00%      77.70%      42.27%       0.00%       0.00%       0.00%       0.00%       0.00%       0.00%       0.00%
-min score: 0.0002%  optimistic cost: 1.50e3  average prob: 13.3%  overall_prob: 3.12e-9%  average tok time: 35024 
+min score: 0.0002%  optimistic cost: 1.50e3  average prob: 13.3%  overall_prob: 3.12e-9%  average tok time: 33133 
 392:  Narrator: I THINK WE SHOULD BREAK UP
 Narrator: a web card
 T-Rex: Dear recipient of this comic:
@@ -77,7 +77,7 @@ pfx scr        16.071%      0.745%      1.094%      1.656%      0.183%      0.28
 tok ahd             16          33           0           0          14           2           3           9           1           1           0
 val ahd              4           9           0           0           3           0           1           0           0           0           0
 prb ahd         71.58%      79.05%       0.00%       0.00%      74.07%      39.61%      48.86%      42.64%      32.23%      86.59%       0.00%
-min score: 0.1142%  optimistic cost: 4.00e2  average prob: 5.8%  overall_prob: 2.48e-12%  average tok time: 34278 
+min score: 0.1142%  optimistic cost: 4.00e2  average prob: 5.8%  overall_prob: 2.48e-12%  average tok time: 32632 
 982:  Narrator: T-REX HAS A HOUSEGUEST:
 T-Rex: Sure do! I have a friend who is visiting from INTERNET. He'...with this, you simply bought new carpets after he left? Yes! You can solve your emotional problems just by SPENDING MONEY!
 T-Rex (punchline): [thinks]
@@ -88,7 +88,7 @@ pfx scr        10.130%      6.129%      0.039%      0.430%      0.431%      0.42
 tok ahd             13           1          41           0           1           1           6           0           0           1
 val ahd              0           0           1           0           0           0           2           0           0           1
 prb ahd         44.35%      44.57%      81.74%       0.00%      45.33%      22.14%      66.10%       0.00%       0.00%      73.14%
-min score: 0.0390%  optimistic cost: 1.20e1  average prob: 10.5%  overall_prob: 1.65e-8%  average tok time: 34403 
+min score: 0.0390%  optimistic cost: 1.20e1  average prob: 10.5%  overall_prob: 1.65e-8%  average tok time: 32876 
 1830:  T-Rex: Have you lied about liking a sport and now you're being called out on that lie? Okay. Lucky f... And he's a one-man team that prefers collective pronouns? I'm surprised you missed it; it was in all the papers.
 T-Rex: So!
 T-Rex (punchline): ...You
@@ -99,4 +99,154 @@ pfx scr        34.848%      5.663%      0.310%      0.064%      0.109%      0.00
 tok ahd              5          27           7           2           0           4           0           1           2           0           1           4           0
 val ahd              4          15           6           2           0           2           0           1           0           0           1           0           0
 prb ahd         40.66%      86.92%      79.53%      71.92%       0.00%      87.80%       0.00%      26.24%      91.28%       0.00%      39.28%      89.63%       0.00%
-min score: 0.0038%  optimistic cost: 2.02e4  average prob: 8.0%  overall_prob: 5.20e-13%  average tok time: 34195 
+min score: 0.0038%  optimistic cost: 2.02e4  average prob: 8.0%  overall_prob: 5.20e-13%  average tok time: 32812 
+1234:  Narrator: JOKES FOR OFFICE WORKERS
+T-Rex: What is the deal with accidentally hitting "reply all" whe... oh god
+T-Rex: Maybe they could send us chocolates instead of email! Because we all hate spam!
+Off panel: T-Rex, this is -
+T-Rex (punchline): Laughing
+                    in recognition          is         fun           !          We         all      should          do          it       right         now           !
+prb             2.476%      0.271%     12.063%      0.293%     23.052%      0.652%     30.048%      1.022%     66.526%     77.608%      0.885%     95.557%     64.409%
+rln scr        95.363%     78.024%     81.498%     81.727%     80.729%     61.830%     77.734%     83.054%     82.195%     79.473%     71.996%    100.000%    100.000%
+pfx scr        13.391%      4.699%      1.559%      0.021%      0.008%      0.000%      0.000%      0.000%      0.001%      0.006%      0.030%      2.372%      7.114%
+tok ahd              6          23           2          41           1           7           0          11           0           0          12           0           0
+val ahd              4          11           1          12           0           0           0           1           0           0           1           0           0
+prb ahd         53.27%      82.45%      43.16%      82.05%      44.50%      86.91%       0.00%      83.05%       0.00%       0.00%      87.56%       0.00%       0.00%
+min score: 0.0001%  optimistic cost: 6.24e3  average prob: 6.4%  overall_prob: 3.09e-14%  average tok time: 32597 
+1825:  T-Rex: Dromiceiomimus, we've been friends for over 10 years!
+T-Rex: When you think about it, we've b...ered by our platonic love and also sometimes our sexytimes love too! He says only one thing: "ERROR: I'M GLAD I'M SO AWESOME"
+T-Rex (punchline): Let's
+                 spend     another      decade      making          it          so          it         can         say       other       stuff         too           ,        okay           ?
+prb             0.434%      6.047%      1.896%     12.070%      5.086%      2.087%     12.800%     19.011%     35.968%      6.699%      6.798%     45.346%      8.209%     37.255%     75.813%
+rln scr        97.959%     89.745%     78.625%     67.915%     62.746%     74.047%     48.855%     51.522%     26.255%     18.006%     30.389%     76.367%     79.879%    100.000%    100.000%
+pfx scr         9.952%     14.411%      3.810%      7.095%      0.916%      0.063%      0.016%      0.016%      0.020%      0.056%      0.768%     17.554%      5.436%    643.622%   2272.012%
+tok ahd             33           4           2           2           1           5           2           1           0           3           1           0           4           0           0
+val ahd             22           4           1           0           0           1           2           1           0           1           0           0           0           0           0
+prb ahd         71.41%      71.65%      87.60%      32.03%      68.01%      65.33%      47.40%      38.25%       0.00%      62.41%      89.59%       0.00%      88.43%       0.00%       0.00%
+min score: 0.0158%  optimistic cost: 5.52e3  average prob: 9.2%  overall_prob: 2.67e-14%  average tok time: 32408 
+1766:  T-Rex: On their wedding day, my dad got cold feet, almost standing my mother up until someone talked...r a best friend who can tell interesting stories without making them science fiction author insertion epics?
+T-Rex: Amazing!
+T-Rex (punchline): You've
+               somehow     managed          to         say        that        like          it           '           s           a         bad       thing           !
+prb             0.148%     26.792%     98.094%      3.989%      6.083%      0.187%     46.558%     91.234%     99.801%     67.317%     52.675%     99.116%     46.595%
+rln scr        60.612%     51.899%     44.895%     52.853%     83.871%     62.407%     59.878%     65.328%     72.607%     67.992%     78.497%    100.000%    100.000%
+pfx scr         4.791%     31.039%     74.785%     16.537%     14.014%      0.454%      1.335%      3.460%     10.284%     19.931%    411.690% 485537.181%1053403.091%
+tok ahd             90           0           0           3           4          57           0           0           0           0           0           0           0
+val ahd             30           0           0           1           1          10           0           0           0           0           0           0           0
+prb ahd         84.53%       0.00%       0.00%      26.81%      60.91%      87.22%       0.00%       0.00%       0.00%       0.00%       0.00%       0.00%       0.00%
+min score: 0.4537%  optimistic cost: 1.36e3  average prob: 17.3%  overall_prob: 1.23e-8%  average tok time: 32440 
+1085:  T-Rex: The best part of my mystery story was obviously the chase scene. Therefore, I've written a ne...h our spacesuits rapidly heating up! Will this fight end in victory... or in fiery death for us both? FIND OUT IN MY NEXT BOOK!
+T-Rex (punchline): The
+                  book          is      called           ,           "           A       Plane       Saved        Them           ,         And         You      Should        Have        Seen          It          ."
+prb             5.775%     37.635%     69.085%      6.686%     78.500%      2.009%      0.059%      0.012%      2.096%      8.137%      7.102%      1.120%      6.744%      6.760%     22.501%      6.241%      5.909%
+rln scr         9.108%      2.018%      4.244%      5.929%      6.188%     11.672%     31.061%     46.627%     23.403%     32.593%     43.360%     70.090%     75.890%     73.504%     78.355%    100.000%    100.000%
+pfx scr        13.223%      9.867%    124.361%     14.142%     17.927%      0.703%      0.008%      0.000%      0.000%      0.000%      0.000%      0.000%      0.000%      0.000%      0.000%      0.000%      0.000%
+tok ahd              2           0           0           1           0           4         212         381           5           3           2          11           4           3           0           3           4
+val ahd              1           0           0           1           0           2          11          33           1           2           1           2           0           0           0           0           1
+prb ahd         20.50%       0.00%       0.00%      83.05%       0.00%      18.75%      76.81%      94.88%      75.79%      44.33%      37.81%      73.82%      68.49%      38.04%       0.00%      70.54%      62.04%
+min score: 0.0000%  optimistic cost: 3.53e5  average prob: 4.3%  overall_prob: 5.82e-22%  average tok time: 32251 
+1567:  T-Rex: Attention everyone! I have some terrible news!
+T-Rex: It turns out that we never get good at... paid the bill perfectly!
+Off panel: Holy crap!
+T-Rex: I know! AND they get to be referred to by the mass noun "elderlies"!
+T-Rex (punchline): TOTALLY
+               looking     forward          to       being          an         old         guy        over        here           !
+prb             0.005%     89.531%     99.771%     14.543%     22.093%      3.093%      9.827%      0.028%     77.024%     28.458%
+rln scr        94.634%     93.462%     84.553%     84.257%     31.647%     35.088%     71.420%     69.209%    100.000%    100.000%
+pfx scr         0.243%      5.953%     15.078%     39.287%     22.692%     11.885%     36.517%      1.422%    359.364%    476.187%
+tok ahd            805           0           0           1           0           3           3          78           0           1
+val ahd             51           0           0           0           0           1           0           4           0           0
+prb ahd         97.09%       0.00%       0.00%      40.77%       0.00%      87.55%      59.63%      98.31%       0.00%      35.38%
+min score: 0.2433%  optimistic cost: 5.20e2  average prob: 5.5%  overall_prob: 2.49e-11%  average tok time: 32424 
+177:  Narrator: THINGS I'VE READ ON THE INTERNET COMICS
+Narrator: also featuring: mild anti-vegetarian sen...whole Internet and you look up salads?
+Utahraptor: You don't understand! It's a really good salad!
+T-Rex: Is it meat salad?
+T-Rex (punchline): Because
+                    if         not        then           I       doubt          it       would          be           a        very        good       salad           !
+prb            26.662%      2.983%     14.331%     37.042%      0.115%     52.724%      0.713%     70.060%      9.586%     12.479%     86.910%     91.931%     10.541%
+rln scr        87.973%     79.263%     23.298%     24.838%     43.707%     26.799%     44.007%     29.507%     35.855%     22.399%     52.986%    100.000%    100.000%
+pfx scr       127.749%     13.470%      4.529%      2.806%      0.058%      0.065%      0.013%      0.035%      0.009%      0.053%      6.947%   8395.478%   4120.437%
+tok ahd              0           3           1           0          43           0           8           0           2           2           0           0           2
+val ahd              0           3           0           0           8           0           1           0           1           1           0           0           0
+prb ahd          0.00%      92.20%      70.18%       0.00%      94.26%       0.00%      94.09%       0.00%      29.50%      52.73%       0.00%       0.00%      72.60%
+min score: 0.0088%  optimistic cost: 2.88e2  average prob: 12.2%  overall_prob: 1.28e-10%  average tok time: 32045 
+2169:  Narrator: HOW TO WIN AT CHESS
+T-Rex: First, you start a game of chess with Dromiceiomimus where she... that explicitly says a horse can't play chess, but that doesn't mean -
+T-Rex: UTAHRAPTOR I HAVE TO GO
+T-Rex: TO THE STABLES
+T-Rex (punchline): FOR...
+                   FOR        WHAT           I         CAN        ONLY       DESCR         IBE          AS           "     AWESOME     REASONS           "
+prb             3.163%      0.209%     23.232%      9.049%     90.490%     45.780%     99.836%     96.911%     55.305%      0.072%     29.077%     89.878%
+rln scr        18.351%      3.016%      1.089%      3.093%      9.436%     27.905%     13.260%     30.253%     32.223%     62.421%    100.000%    100.000%
+pfx scr         6.169%      0.055%      0.019%      0.008%      0.067%      0.691%      3.098%     18.185%     23.641%     26.995% 119290.944% 499224.094%
+tok ahd              8          42           0           2           0           0           0           0           0         162           0           0
+val ahd              7          28           0           0           0           0           0           0           0          25           0           0
+prb ahd         50.29%      82.47%       0.00%      24.60%       0.00%       0.00%       0.00%       0.00%       0.00%      82.94%       0.00%       0.00%
+min score: 0.0081%  optimistic cost: 6.03e3  average prob: 14.0%  overall_prob: 5.81e-9%  average tok time: 32233 
+1056:  T-Rex: Ah, what a busy day. Time for me to go to bed and be naked and unconscious for, oh, about eig...techno music stopped!
+T-Rex: KNIFE to meet you, gentlemen!! Sorry if I flew off the HANDLE. And now, I BLADE you adieu!
+Off panel (punchline): Guys!!
+                Nobody         but         the         guy         who         did          it       could        make        such        puns           !
+prb             0.106%      0.380%      2.228%      6.698%     39.964%      1.518%     17.186%      0.715%      3.614%      1.710%      4.012%     24.048%
+rln scr        56.877%     59.164%     29.934%     33.949%     60.555%     49.771%     11.097%     24.837%     11.743%     44.754%    100.000%    100.000%
+pfx scr         2.014%      0.032%      0.002%      0.001%      0.002%      0.000%      0.000%      0.000%      0.000%      0.000%      0.002%      0.002%
+tok ahd             59          49           5           1           0          12           1          24           6           8           5           1
+val ahd              2          33           3           0           0           3           1           4           0           0           0           0
+prb ahd         92.78%      76.91%      83.78%      10.14%       0.00%      53.40%      49.76%      82.21%      62.07%      81.48%      60.34%      45.40%
+min score: 0.0000%  optimistic cost: 1.63e4  average prob: 2.8%  overall_prob: 2.67e-17%  average tok time: 32332 
+698:  T-Rex: Is it possible to have adventures in today's modern world? I mean real adventures, like ones...east part of Everest yourself. Okay, you're right!
+Narrator: MEANWHILE, IN THE UNIVERSE WHERE EVERYONE SNOWBOARDS EVERYWHERE:
+T-Rex (punchline): Guys,
+                     I      REALLY        just         don           '           t       think           I           '           m          as        into snowboarding          as           I        used          to          be           .
+prb            26.613%      0.184%      0.649%      2.144%     99.861%     99.980%      9.704%      9.374%     36.063%     71.927%      0.942%      9.482%     21.791%     93.235%     38.225%     17.757%     99.940%     96.438%     51.626%
+rln scr        78.782%     91.754%     96.772%     96.671%     96.682%     97.135%     87.849%     87.796%     88.789%     83.556%     91.491%     81.486%     79.199%     69.906%     75.631%     78.740%     75.815%    100.000%    100.000%
+pfx scr        70.620%      2.646%      0.121%      0.011%      0.017%      0.027%      0.024%      0.004%      0.002%      0.002%      0.000%      0.000%      0.035%      0.233%      0.272%      6.786%    109.136%   2085.410%   5013.007%
+tok ahd              0          53          22           4           0           0           3           3           0           0          21           3           1           0           0           1           0           0           0
+val ahd              0          32           8           3           0           0           2           2           0           0           6           1           0           0           0           0           0           0           0
+prb ahd          0.00%      89.72%      85.40%      85.26%       0.00%       0.00%      51.28%      44.65%       0.00%       0.00%      76.66%      44.63%      39.11%       0.00%       0.00%      50.20%       0.00%       0.00%       0.00%
+min score: 0.0000%  optimistic cost: 1.50e5  average prob: 16.2%  overall_prob: 9.86e-14%  average tok time: 32115 
+1006:  T-Rex: Here are some things that DEFINITELY won't fit into my mouth. I tried! They won't fit.
+T-Rex:...X EXPLAINS:
+Off panel: Ah, that makes perfect sense! Thanks, T-Rex! Now I know how digital timers work.
+T-Rex: You're welcome!
+T-Rex (punchline): Now,
+                  HERE           '           S         how     putting         the      things          in          my       mouth        ties          in        with   existence         ...
+prb             0.023%     31.108%     89.030%      3.613%      0.008%      2.156%      0.467%     17.975%     49.988%     93.568%      0.515%     33.678%     16.648%      0.049%      3.039%
+rln scr        48.224%     61.655%     56.995%     26.215%     41.682%     50.854%     55.178%     71.789%     78.607%     53.949%     61.922%     79.729%     86.278%    100.000%    100.000%
+pfx scr         0.145%      0.093%      0.122%      0.009%      0.000%      0.000%      0.000%      0.000%      0.000%      0.000%      0.000%      0.000%      0.000%      0.000%      0.000%
+tok ahd            196           1           0           5         455           6          33           1           0           0          35           1           2          65           5
+val ahd             53           0           0           3          73           4           4           0           0           0           4           0           0           2           1
+prb ahd         95.76%      44.94%       0.00%      69.62%      93.49%      49.09%      53.33%      22.78%       0.00%       0.00%      75.58%      54.47%      42.03%      94.85%      82.82%
+min score: 0.0000%  optimistic cost: 1.20e7  average prob: 2.9%  overall_prob: 6.66e-22%  average tok time: 32112 
+2406:  T-Rex: In today's society, knowing a little about computers can go a long way! They're not magic box...we literally cannot fully understand them, and engineers work in teams where each only understands a little bit at a time!!
+T-Rex (punchline): BECAUSE
+             OTHERWISE           ,          AS           I         SAY           ,          WE         ARE         ALL         TOT        ALLY        DOOM          ED
+prb             3.036%     10.092%      0.147%     20.422%     10.383%     91.172%     85.713%     16.596%      8.287%      0.211%     99.625%     75.223%     99.967%
+rln scr         8.661%     19.802%     39.135%     16.530%     20.996%     48.808%     51.663%     47.733%     59.174%     52.648%     60.671%     73.587%    100.000%
+pfx scr        82.044%     18.141%      0.108%      0.023%      0.013%      0.034%      0.091%      0.115%      0.142%      0.006%      0.698%    145.478%   3110.691%
+tok ahd              6           2          55           1           2           0           0           1           1           5           0           0           0
+val ahd              4           1          14           0           0           0           0           0           1           2           0           0           0
+prb ahd         67.89%      33.83%      86.63%      21.54%      65.74%       0.00%       0.00%      78.99%      83.82%      95.77%       0.00%       0.00%       0.00%
+min score: 0.0058%  optimistic cost: 9.00e2  average prob: 12.4%  overall_prob: 1.62e-10%  average tok time: 32157 
+1216:  T-Rex: It turns out there actually is a disease where you cry all the time! Dacryorrhea! I made it u... how come we live in a world where all these awful diseases exist?
+God: T-REX HOW COME YOU WALK AROUND THE DOWNTOWN CORE NAKED
+T-Rex (punchline): Man!
+                 These         two   questions      better         not        have         the        same      answer          !!
+prb             0.341%      2.740%     26.358%      0.004%     38.009%      5.411%     47.546%     94.669%     93.470%     21.673%
+rln scr        71.664%     65.704%     61.168%     80.550%     52.502%     75.984%     73.514%     72.634%    100.000%    100.000%
+pfx scr         5.293%      0.532%      9.348%      0.010%      0.014%      0.016%      0.113%      7.621%  23028.119% 103697.353%
+tok ahd             29           3           0         279           0           1           0           0           0           1
+val ahd              4           2           0          35           0           0           0           0           0           1
+prb ahd         77.17%      67.19%       0.00%      99.31%       0.00%      81.68%       0.00%       0.00%       0.00%      47.03%
+min score: 0.0099%  optimistic cost: 1.08e3  average prob: 6.6%  overall_prob: 1.68e-10%  average tok time: 32281 
+1562:  T-Rex: Maslow was a dude who put all of our needs and desires into a hierarchy! The whole idea was t... used by some guy decades down the line to crack wise about poopin', I'll count myself as one lucky dude with one awesome legacy.
+T-Rex (punchline): I
+                   set           '          em          up           ,      future generations       knock           '          em        down           !
+prb             0.002%      0.323%     81.444%     92.150%     53.943%      0.026%     39.124%     23.542%     96.640%     99.966%     97.874%     72.527%
+rln scr         3.071%      7.927%     12.346%     31.885%     44.672%     55.060%      8.526%     42.899%     68.217%     66.433%    100.000%    100.000%
+pfx scr         0.003%      0.000%      0.000%      0.000%      0.000%      0.000%      0.000%      0.031%      0.117%      1.547%    501.167%   1692.463%
+tok ahd            413          21           0           0           0         144           0           0           0           0           0           0
+val ahd            132           8           0           0           0          29           0           0           0           0           0           0
+prb ahd         99.33%      90.61%       0.00%       0.00%       0.00%      94.00%       0.00%       0.00%       0.00%       0.00%       0.00%       0.00%
+min score: 0.0000%  optimistic cost: 3.59e4  average prob: 9.5%  overall_prob: 5.28e-11%  average tok time: 32344 

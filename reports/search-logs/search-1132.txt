@@ -16,7 +16,7 @@ Step     11,713 (remaining mass 0.289%): Next token is ' good', score is 2.07197
 Step     11,714 (remaining mass 0.289%): Next token is ' times', score is 0.21680% (0.007%, 100.000%, 46)
 ' because i don't like being fat and pooping is good times' (0.22%)
 Search successful after 11,715 steps. Deepest node accessed: 0
-Search time: 495s.  (Non-ML: 39s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 31ms  Truncate: 0ms.
+Search time: 499s.  (Non-ML: 39s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 31ms  Truncate: 0ms.
 
          0 0* 95.83422% (92.741%) ( 55%)  because                                                                                                                      aabdddeeefgggiiiiiiklmnnnnoooooppssttt'
          1 0* 19.18128% (95.316%) ( 59%)  because it                                                                                                                   aabdddeeefgggiiiiiklmnnnnoooooppsstt'

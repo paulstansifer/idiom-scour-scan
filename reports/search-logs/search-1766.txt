@@ -1,382 +1,353 @@
 somehow managed to say that like it's a bad thing!
-Step          0 (remaining mass 40.623%): Next token is ' somehow', score is 4.35060% (0.134%, 60.612%, 7)
-Step         41 (remaining mass 9.773%): Next token is ' managed', score is 28.20840% (26.813%, 51.899%, 14)
-Step         42 (remaining mass 9.702%): Next token is ' to', score is 67.93290% (98.048%, 44.895%, 16)
-Step         43 (remaining mass 9.695%): Next token is ' say', score is 15.12756% (4.017%, 52.853%, 19)
-Step         44 (remaining mass 9.672%): Next token is ' that', score is 13.00455% (6.171%, 83.871%, 23)
-Step         46 (remaining mass 9.669%): Next token is ' like', score is 0.40810% (0.181%, 62.407%, 27)
-Step        359 (remaining mass 2.882%): Next token is ' it', score is 1.19693% (46.424%, 59.878%, 29)
-Step        360 (remaining mass 2.882%): Next token is ''', score is 3.10993% (91.427%, 65.328%, 30)
-Step        361 (remaining mass 2.882%): Next token is 's', score is 9.24272% (99.797%, 72.607%, 31)
-Step        362 (remaining mass 2.882%): Next token is ' a', score is 17.94278% (67.430%, 67.992%, 32)
-Step        363 (remaining mass 2.882%): Next token is ' bad', score is 353.63142% (50.261%, 78.497%, 35)
-Step        364 (remaining mass 2.882%): Next token is ' thing', score is 417196.08194% (99.147%, 100.000%, 40)
-' somehow managed to say that like it's a bad thing' (417196.08%)
-Search successful after 365 steps. Deepest node accessed: 0
-Search time: 14s.  (Non-ML: 1s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 28ms  Truncate: 0ms.
+Step          0 (remaining mass 41.595%): Next token is ' somehow', score is 4.79099% (0.148%, 60.612%, 7)
+Step         37 (remaining mass 10.848%): Next token is ' managed', score is 31.03930% (26.792%, 51.899%, 14)
+Step         38 (remaining mass 10.771%): Next token is ' to', score is 74.77802% (98.084%, 44.895%, 16)
+Step         39 (remaining mass 10.763%): Next token is ' say', score is 16.54079% (3.991%, 52.853%, 19)
+Step         40 (remaining mass 10.737%): Next token is ' that', score is 14.71359% (6.385%, 83.871%, 23)
+Step         42 (remaining mass 10.734%): Next token is ' like', score is 0.47966% (0.188%, 62.407%, 27)
+Step        330 (remaining mass 3.158%): Next token is ' it', score is 1.41687% (46.756%, 59.878%, 29)
+Step        331 (remaining mass 3.158%): Next token is ''', score is 3.68316% (91.471%, 65.328%, 30)
+Step        332 (remaining mass 3.158%): Next token is 's', score is 10.94615% (99.795%, 72.607%, 31)
+Step        333 (remaining mass 3.158%): Next token is ' a', score is 20.89968% (66.320%, 67.992%, 32)
+Step        334 (remaining mass 3.158%): Next token is ' bad', score is 411.43638% (50.203%, 78.497%, 35)
+Step        335 (remaining mass 3.158%): Next token is ' thing', score is 485949.67003% (99.261%, 100.000%, 40)
+' somehow managed to say that like it's a bad thing' (485949.67%)
+Search successful after 336 steps. Deepest node accessed: 0
+Search time: 13s.  (Non-ML: 1s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 28ms  Truncate: 0ms.
 
-         0 0* 30.53864% (72.182%) ( 62%)  nailed                                                                                                                       -------aaaaabdegghhiikmnossttttty'!
-         1 0* 53.96228% (72.268%) ( 59%)  nailed it                                                                                                                    -------aaaaabdegghhikmnosstttty'!
-         2 0* 35.82283% (72.788%) ( 60%)  nailed it!                                                                                                                   -------aaaaabdegghhikmnosstttty'
-         3 0* 30.44882% (73.228%) ( 58%)  made                                                                                                                         -------aaaaabdegghhiiiklnnossttttty'!
-         4 0* 23.91223% (76.009%) ( 41%)  got                                                                                                                          -------aaaaaabddeeghhiiiklmnnsstttty'!
-         5 0* 21.77419% (79.189%) ( 52%)  managed                                                                                                                      -------aaaabdeghhiiiklnossttttty'!
-         6 0* 47.35444% (79.198%) ( 45%)  managed to                                                                                                                   -------aaaabdeghhiiiklnsstttty'!
-         7 0* 15.90196% (79.837%) ( 72%)  said                                                                                                                         -------aaaaabdeegghhiiklmnnosttttty'!
-         8 0* 17.85263% (80.286%) ( 68%)  said the                                                                                                                     -------aaaaabdegghiiklmnnostttty'!
-         9 0* 11.98228% (80.668%) ( 30%)  done                                                                                                                         -------aaaaaabdegghhiiiklmnssttttty'!
-        10 0* 29.07030% (80.823%) ( 34%)  done it                                                                                                                      -------aaaaaabdegghhiiklmnsstttty'!
-        11 0* 96.20039% (81.700%) ( 20%)  done it again                                                                                                                -------aaaabdeghhiklmsstttty'!
-        12 0* 35.13000% (82.491%) ( 19%)  done it again!                                                                                                               -------aaaabdeghhiklmsstttty'
-        13 0* 11.31162% (82.727%) ( 71%)  said it                                                                                                                      -------aaaaabdeegghhiklmnnostttty'!
-        14 0* 10.07607% (83.056%) ( 53%)  managed to say                                                                                                               -------aaabdeghhiiiklnstttt'!
-        15 0* 9.29268% (83.083%) ( 57%)  taken                                                                                                                        -------aaaaabddegghhiiilmnosstttty'!
-        16 0* 8.31666% (83.294%) ( 46%)  got it                                                                                                                       -------aaaaaabddeeghhiiklmnnssttty'!
-        17 0* 8.28075% (83.852%) ( 45%)  been                                                                                                                         -------aaaaaaddgghhiiiklmnossttttty'!
-        18 0* 7.69137% (84.935%) ( 17%)  nailed it again                                                                                                              -------aaabdeghhkmosstttty'!
-        19 0* 7.28625% (84.959%) ( 26%)  done it!                                                                                                                     -------aaaaaabdegghhiiklmnsstttty'
-        20 0* 6.87478% (85.407%) ( 84%)  managed to say that                                                                                                          -------aabdeghiiiklnstt'!
-        21 0* 6.72216% (85.409%) ( 45%)  taken the                                                                                                                    -------aaaaabddgghiiilmnossttty'!
-        22 0* 6.66247% (85.575%) ( 53%)  got that                                                                                                                     -------aaaaabddeeghiiiklmnnsstty'!
-        23 0* 6.45774% (85.789%) ( 63%)  hit                                                                                                                          -------aaaaaabddeegghiiklmnnosstttty'!
-        24 0* 10.73685% (85.945%) ( 49%)  hit the                                                                                                                      -------aaaaaabddeggiiklmnnossttty'!
-        25 0* 40.54205% (86.077%) ( 34%)  hit the nail                                                                                                                 -------aaaaabddeggikmnossttty'!
-        26 0* 40.06561% (86.201%) (  7%)  hit the nail on                                                                                                              -------aaaaabddeggikmssttty'!
-        27 0* 6.33851% (86.562%) ( 46%)  managed to be                                                                                                                -------aaaadghhiiiklnsstttty'!
-        28 0* 6.30778% (86.598%) ( 58%)  made a                                                                                                                       -------aaaabdegghhiiiklnnossttttty'!
-        29 0* 6.01874% (87.088%) ( 51%)  got a                                                                                                                        -------aaaaabddeeghhiiiklmnnsstttty'!
-        30 0* 5.91000% (87.900%) ( 50%)  made the                                                                                                                     -------aaaaabdgghiiiklnnosstttty'!
-        31 0* 5.67567% (88.115%) ( 71%)  made it                                                                                                                      -------aaaaabdegghhiiklnnosstttty'!
-        32 0* 5.55059% (88.278%) ( 45%)  taken my                                                                                                                     -------aaaaabddegghhiiilnosstttt'!
-        33 0* 5.35696% (88.472%) ( 61%)  said the most                                                                                                                -------aaaaabdegghiiklnnttty'!
-        34 0* 5.16515% (88.497%) ( 29%)  gotten                                                                                                                       -------aaaaaabddeghhiiiklmnssttty'!
-        35 0* 5.07728% (88.795%) ( 44%)  nailed the                                                                                                                   -------aaaaabdgghiikmnosstttty'!
-        36 0* 5.06094% (88.875%) ( 28%)  got the                                                                                                                      -------aaaaaabddeghiiiklmnnssttty'!
-        37 0* 4.78023% (89.229%) ( 40%)  seen                                                                                                                         -------aaaaaabddgghhiiiklmnosttttty'!
-        38 0* 4.73190% (89.872%) ( 64%)  almost                                                                                                                       -------aaaaabddeegghhiiiknnstttty'!
-        39 0* 4.66079% (90.084%) ( 17%)  got the best                                                                                                                 -------aaaaaaddghiiiklmnnstty'!
-        40 0* 4.65041% (90.169%) ( 53%)  managed to say the                                                                                                           -------aaabdghiiiklnsttt'!
-        41 0* 4.35060% (90.173%) ( 61%)  somehow                                                                                                                      aaaaaabddeegghhiiiklmnnossttttty'!
-        42 0* 28.20840% (90.243%) ( 52%)  somehow managed                                                                                                              aaaabdeghhiiiklnossttttty'!
-        43 0* 67.93290% (90.243%) ( 45%)  somehow managed to                                                                                                           aaaabdeghhiiiklnsstttty'!
-        44 0* 15.12756% (90.273%) ( 53%)  somehow managed to say                                                                                                       aaabdeghhiiiklnstttt'!
-        45 0* 14.10757% (90.274%) ( 46%)  somehow managed to be                                                                                                        aaaadghhiiiklnsstttty'!
-        46 0* 13.00455% (90.276%) ( 84%)  somehow managed to say that                                                                                                  aabdeghiiiklnstt'!
-        47 0* 8.50591% (90.277%) ( 53%)  somehow managed to say the                                                                                                   aaabdghiiiklnsttt'!
-        48 0* 6.72428% (90.277%) ( 39%)  somehow managed to take                                                                                                      aaabdghhiiilnssttty'!
-        49 0* 6.04062% (90.277%) ( 53%)  somehow managed to say that and                                                                                              abeghiiiklstt'!
-        50 0* 5.42460% (90.277%) ( 56%)  somehow managed to say that in                                                                                               aabdeghiiklstt'!
-        51 0* 6.84833% (90.277%) ( 36%)  somehow managed to say that in the                                                                                           aabdgiiklst'!
-        52 0* 4.74985% (90.277%) ( 30%)  somehow managed to say that in a                                                                                             abdeghiiklstt'!
-        53 0* 4.34016% (90.277%) ( 50%)  nailed my                                                                                                                    -------aaaaabdegghhiiknossttttt'!
-        54 0* 4.28036% (90.372%) ( 58%)  said the thing                                                                                                               -------aaaaabdegiklmnosttty'!
-        55 0* 4.13112% (90.383%) ( 67%)  said it!                                                                                                                     -------aaaaabdeegghhiklmnnostttty'
-        56 0* 3.89258% (90.499%) ( 39%)  managed to take                                                                                                              -------aaabdghhiiilnssttty'!
-        57 0* 3.87003% (90.507%) ( 28%)  got me                                                                                                                       -------aaaaaabddeghhiiiklnnsstttty'!
-        58 0* 3.80693% (90.981%) ( 60%)  made it easy                                                                                                                 -------aaaabdgghhiiklnnostttt'!
-        59 0* 3.76104% (91.004%) ( 57%)  somehow managed to steal                                                                                                     aaabdghhiiiknsttty'!
-        60 0* 3.75465% (91.004%) ( 19%)  nailed it again!                                                                                                             -------aaabdeghhkmosstttty'
-        61 0* 3.61301% (91.013%) ( 89%)  said that                                                                                                                    -------aaaabdeegghiiklmnnosttty'!
-        62 0* 3.45122% (91.048%) ( 66%)  made this                                                                                                                    -------aaaaabdegghiiklnnostttty'!
-        63 0* 3.43521% (91.089%) ( 58%)  somehow managed to take this                                                                                                 aaabdghiilnstty'!
-        64 0* 3.31120% (91.089%) ( 55%)  somehow managed to talk                                                                                                      aaabdeghhiiinssttty'!
-        65 0* 3.23010% (91.089%) ( 31%)  got my                                                                                                                       -------aaaaaabddeeghhiiiklnnsstttt'!
-        66 0* 3.22684% (91.534%) ( 33%)  stolen                                                                                                                       -------aaaaaabddegghhiiikmnstttty'!
-        67 0* 5.12978% (91.565%) ( 24%)  stolen my                                                                                                                    -------aaaaaabddegghhiiiknstttt'!
-        68 0* 3.01250% (91.754%) ( 45%)  managed to somehow                                                                                                           aaaabdeghhiiiklnsstttty'!
-        69 0* 2.96264% (91.756%) ( 80%)  stated                                                                                                                       -------aaaaabdegghhiiiklmnnosttty'!
-        70 0* 2.90302% (91.785%) ( 33%)  got it!                                                                                                                      -------aaaaaabddeeghhiiklmnnssttty'
-        71 0* 2.83793% (92.030%) ( 62%)  gotta                                                                                                                        -------aaaaabddeeghhiiiklmnnssttty'!
-        72 0* 5.15581% (92.147%) ( 81%)  gotta admit                                                                                                                  -------aaaabdeeghhiiklnnsstty'!
-        73 0* 5.14000% (92.168%) ( 77%)  gotta admit that                                                                                                             -------aaabdeeghiiklnnssy'!
-        74 0* 4.43243% (92.171%) ( 84%)  gotta admit that'                                                                                                            -------aaabdeeghiiklnnssy!
-        75 0* 6.90326% (92.171%) ( 82%)  gotta admit that's                                                                                                           -------aaabdeeghiiklnnsy!
-        76 0* 3.03511% (92.172%) ( 89%)  gotta admit that's a                                                                                                         -------aabdeeghiiklnnsy!
-        77 0* 2.83347% (92.172%) ( 51%)  both                                                                                                                         -------aaaaaaddeegghiiiklmnnsstttty'!
-        78 0* 2.79938% (92.543%) ( 75%)  nailed that                                                                                                                  -------aaaabdegghiikmnossttty'!
-        79 0* 2.66391% (92.547%) ( 58%)  said the same                                                                                                                -------aaaabdgghiiklnnotttty'!
-        80 0* 21.58792% (92.550%) ( 47%)  said the same thing                                                                                                          -------aaaabdgiklnottty'!
-        81 0* 2.53855% (92.559%) ( 44%)  said the same thing to                                                                                                       -------aaaabdgiklntty'!
-        82 0* 2.49214% (92.560%) ( 15%)  nailed that one                                                                                                              -------aaaabdgghiikmssttty'!
-        83 0* 2.46989% (92.569%) ( 69%)  talked                                                                                                                       -------aaaaabdegghhiiimnnosstttty'!
-        84 0* 2.45151% (92.611%) ( 58%)  somehow made                                                                                                                 aaaaabdegghhiiiklnnossttttty'!
-        85 0* 2.34573% (92.620%) ( 15%)  nailed it on                                                                                                                 -------aaaaabdegghhikmsstttty'!
-        86 0* 7.44054% (92.623%) (  7%)  nailed it on the                                                                                                             -------aaaaabdgghikmssttty'!
-        87 0* 2.33992% (92.665%) ( 48%)  somehow managed to say that last                                                                                             abdeghiiiknt'!
-        88 0* 3.28706% (92.665%) ( 48%)  somehow managed to say that last bit                                                                                         adeghiikn'!
-        89 0* 5.16777% (92.665%) ( 20%)  somehow managed to say that last bit in                                                                                      adeghik'!
-        90 0* 7.94332% (92.665%) (  4%)  somehow managed to say that last bit in a                                                                                    deghik'!
-        91 0* 2.32327% (92.665%) ( 62%)  said the best                                                                                                                -------aaaaadgghiiklmnnottty'!
-        92 0* 9.51391% (92.670%) ( 40%)  said the best thing                                                                                                          -------aaaaadgiklmnotty'!
-        93 0* 2.30757% (92.675%) ( 56%)  talked me                                                                                                                    -------aaaaabdgghhiiinnosstttty'!
-        94 0* 4.48282% (92.699%) ( 27%)  talked me into                                                                                                               -------aaaaabdgghhiinssttty'!
-        95 0* 3.82957% (92.710%) ( 19%)  talked me into it                                                                                                            -------aaaaabdgghhinsstty'!
-        96 0* 3.87236% (92.714%) ( 18%)  talked me into it!                                                                                                           -------aaaaabdgghhinsstty'
-        97 0* 2.62861% (92.720%) ( 31%)  talked me into this                                                                                                          -------aaaaabdgghinstty'!
-        98 0* 2.28355% (92.721%) ( 67%)  said both                                                                                                                    -------aaaaadeegghiiklmnnstttty'!
-        99 0* 3.88000% (92.740%) ( 52%)  said both things                                                                                                             -------aaaaadeegiklmnttty'!
-       100 0* 2.18596% (92.744%) ( 56%)  managed to say that in                                                                                                       -------aabdeghiiklstt'!
-       101 0* 2.12332% (92.745%) ( 38%)  somehow managed to think                                                                                                     aaaabdeghiilssttty'!
-       102 0* 2.11602% (92.745%) ( 59%)  said the things                                                                                                              -------aaaaabdegiklmnottty'!
-       103 0* 2.08822% (92.748%) ( 67%)  had                                                                                                                          -------aaaaabdeegghiiiklmnnossttttty'!
-       104 0* 2.07595% (92.857%) ( 33%)  nailed me                                                                                                                    -------aaaaabdgghhiiknossttttty'!
-       105 0* 2.04739% (92.889%) ( 43%)  taken my best                                                                                                                -------aaaaaddgghhiiilnosttt'!
-       106 0* 2.03794% (92.902%) ( 49%)  lost                                                                                                                         -------aaaaaabddeegghhiiikmnnstttty'!
-       107 0* 2.03171% (93.038%) ( 61%)  named                                                                                                                        -------aaaaabdegghhiiiklnossttttty'!
-       108 0* 2.03031% (93.142%) ( 62%)  made an                                                                                                                      -------aaaabdegghhiiiklnossttttty'!
-       109 0* 2.02796% (93.239%) ( 55%)  somehow managed to hit                                                                                                       aaaabdeghiiklnssttty'!
-       110 0* 2.00018% (93.239%) ( 57%)  managed to steal                                                                                                             -------aaabdghhiiiknsttty'!
-       111 0* 1.98371% (93.241%) ( 69%)  stated my                                                                                                                    -------aaaaabdegghhiiiklnnosttt'!
-       112 0* 1.97273% (93.274%) ( 63%)  nailed this                                                                                                                  -------aaaaabdegghikmnostttty'!
-       113 0* 1.96526% (93.281%) ( 48%)  sold                                                                                                                         -------aaaaaabdeegghhiiikmnnsttttty'!
-       114 0* 3.36354% (93.316%) ( 38%)  sold me                                                                                                                      -------aaaaaabdegghhiiiknnsttttty'!
-       115 0* 1.95901% (93.461%) ( 55%)  managed to talk                                                                                                              -------aaabdeghhiiinssttty'!
-       116 0* 1.91971% (93.465%) ( 60%)  stated the                                                                                                                   -------aaaaabdgghiiiklmnnostty'!
-       117 0* 1.83765% (93.488%) ( 52%)  asked                                                                                                                        -------aaaaabdegghhiiilmnnosttttty'!
-       118 0* 2.98448% (93.514%) ( 53%)  asked the                                                                                                                    -------aaaaabdgghiiilmnnostttty'!
-       119 0* 1.82119% (93.573%) ( 27%)  sold me!                                                                                                                     -------aaaaaabdegghhiiiknnsttttty'
-       120 0* 1.82003% (93.682%) ( 30%)  done it this                                                                                                                 -------aaaaaabdegghiklmnsttty'!
-       121 0* 7.10987% (93.682%) (  6%)  done it this time                                                                                                            -------aaaaaabdgghklnstty'!
-       122 0* 1.81765% (93.704%) ( 67%)  somehow managed to beat                                                                                                      aaadghhiiiklnssttty'!
-       123 0* 1.67452% (93.704%) ( 11%)  stolen my best                                                                                                               -------aaaaaaddgghhiiiknttt'!
-       124 0* 1.65137% (93.718%) ( 63%)  met                                                                                                                          -------aaaaaabddegghhiiiklnnosstttty'!
-       125 0* 1.64700% (93.963%) ( 41%)  nailed it this                                                                                                               -------aaaaabdegghkmnosttty'!
-       126 0* 1.63378% (93.970%) ( 72%)  said things                                                                                                                  -------aaaaabdeeghiklmnotttty'!
-       127 0* 4.45347% (93.975%) ( 76%)  said things that                                                                                                             -------aaaabdeegiklmnotty'!
-       128 0* 3.95868% (93.978%) ( 78%)  said things that make                                                                                                        -------aaabdegilnotty'!
-       129 0* 1.62946% (93.978%) ( 81%)  made that                                                                                                                    -------aaaabdegghiiiklnnossttty'!
-       130 0* 1.60772% (93.999%) ( 48%)  somehow managed to hate                                                                                                      aaabdghiiiklnssttty'!
-       131 0* 1.55894% (93.999%) ( 18%)  gotten me                                                                                                                    -------aaaaaabddghhiiiklnssttty'!
-       132 0* 1.55098% (94.063%) ( 23%)  said the same thing in                                                                                                       -------aaaabdgklottty'!
-       133 0* 1.54829% (94.063%) ( 72%)  taken this                                                                                                                   -------aaaaabddegghiilmnosttty'!
-       134 0* 1.54089% (94.076%) ( 63%)  somehow managed to take that                                                                                                 aabdghiiilnssty'!
-       135 0* 1.51937% (94.076%) ( 55%)  managed to hit                                                                                                               -------aaaabdeghiiklnssttty'!
-       136 0* 1.48354% (94.079%) ( 38%)  managed to think                                                                                                             -------aaaabdeghiilssttty'!
-       137 0* 1.48242% (94.082%) ( 53%)  got it made                                                                                                                  -------aaaaabdeghhiiklnnssttty'!
-       138 0* 1.47514% (94.093%) ( 33%)  talked me into that                                                                                                          -------aaaabdgghiinssty'!
-       139 0* 1.46818% (94.094%) ( 31%)  only                                                                                                                         -------aaaaaabddeegghhiiikmnssttttt'!
-       140 0* 1.46281% (94.355%) ( 67%)  gotta be                                                                                                                     -------aaaaaddeghhiiiklmnnssttty'!
-       141 0* 1.44247% (94.381%) (  7%)  hit the nail on my                                                                                                           -------aaaaabddeggikssttt'!
-       142 0* 1.42462% (94.386%) ( 29%)  seen my                                                                                                                      -------aaaaaabddgghhiiiklnosttttt'!
-       143 0* 1.39636% (94.513%) ( 32%)  been saying                                                                                                                  -------aaaaaddghhiiklmosttttt'!
-       144 0* 6.75684% (94.520%) ( 50%)  been saying that                                                                                                             -------aaaaddghiiklmosttt'!
-       145 0* 1.47303% (94.527%) ( 51%)  been saying that a                                                                                                           -------aaaddghiiklmosttt'!
-       146 0* 4.92336% (94.528%) ( 38%)  been saying that a lot                                                                                                       -------aaaddghiikmstt'!
-       147 0* 1.37392% (94.529%) ( 56%)  got that nailed                                                                                                              -------aaaabdeghiikmnsstty'!
-       148 0* 1.35450% (94.531%) ( 60%)  somehow managed to state                                                                                                     aaabdghhiiiklnstty'!
-       149 0* 1.34403% (94.531%) (  7%)  somehow managed to say that in the last                                                                                      abdgiik'!
-       150 0* 1.33527% (94.531%) ( 53%)  managed to say that and                                                                                                      -------abeghiiiklstt'!
-       151 0* 1.31225% (94.531%) ( 34%)  somehow managed to hit the                                                                                                   aaaabdgiiklnsstty'!
-       152 0* 9.13383% (94.531%) ( 17%)  somehow managed to hit the nail                                                                                              aaabdgiksstty'!
-       153 0* 1.30897% (94.531%) ( 48%)  also                                                                                                                         -------aaaaabddeegghhiiikmnnsttttty'!
-       154 0* 1.30640% (94.708%) (  7%)  done it this time!                                                                                                           -------aaaaaabdgghklnstty'
-       155 0* 1.30506% (94.710%) ( 66%)  got a best                                                                                                                   -------aaaaaddeghhiiiklmnnsttty'!
-       156 0* 1.29196% (94.733%) ( 81%)  gotta admit that's kinda                                                                                                     -------aabeeghilnsy!
-       157 0* 1.28432% (94.733%) ( 42%)  somehow managed to say that and be                                                                                           aghiiiklstt'!
-       158 0* 1.27214% (94.733%) (  5%)  hit the nail on its                                                                                                          -------aaaaabddeggkmstty'!
-       159 0* 1.27202% (94.736%) ( 43%)  asked the most                                                                                                               -------aaaaabdgghiiilnnttty'!
-       160 0* 1.26722% (94.741%) ( 57%)  somehow managed to diss                                                                                                      aaaabeghhiiklntttty'!
-       161 0* 1.25987% (94.741%) ( 58%)  made this easy                                                                                                               -------aaaabdgghiiklnnotttt'!
-       162 0* 1.25825% (94.744%) ( 49%)  named both                                                                                                                   -------aaaaadegghiiiklnsstttty'!
-       163 0* 1.25605% (94.758%) ( 58%)  managed to take this                                                                                                         -------aaabdghiilnstty'!
-       164 0* 1.24564% (94.758%) ( 24%)  talked me into this!                                                                                                         -------aaaaabdgghinstty'
-       165 0* 1.22656% (94.759%) ( 30%)  somehow managed to nail                                                                                                      aaabdeghhiiksstttty'!
-       166 0* 1.21380% (94.759%) (  3%)  somehow managed to say that and that                                                                                         begiiikls'!
-       167 0* 1.20794% (94.759%) ( 66%)  somehow managed to say this                                                                                                  aaabdeghiiklnttt'!
-       168 0* 1.20783% (94.759%) ( 40%)  got the same                                                                                                                 -------aaaaabddghiiiklnnsttty'!
-       169 0* 1.20305% (94.772%) ( 15%)  nailed this one                                                                                                              -------aaaaabdgghikmstttty'!
-       170 0* 1.19342% (94.777%) ( 66%)  somehow managed to say that the                                                                                              aabdgiiiklnst'!
-       171 0* 1.19274% (94.777%) ( 68%)  said this                                                                                                                    -------aaaaabdeegghiklmnnotttty'!
-       172 0* 1.17279% (94.794%) ( 36%)  somehow managed to take a                                                                                                    aabdghhiiilnssttty'!
-       173 0* 1.16993% (94.794%) ( 52%)  said the name                                                                                                                -------aaaabdgghiiklnostttty'!
-       174 0* 1.14451% (94.800%) ( 53%)  missed                                                                                                                       -------aaaaaabdegghhiiklnnottttty'!
-       175 0* 1.97751% (94.824%) ( 38%)  missed the                                                                                                                   -------aaaaaabdgghiiklnnotttty'!
-       176 0* 1.13371% (94.858%) ( 78%)  said the least                                                                                                               -------aaaabdgghiikmnnottty'!
-       177 0* 1.12596% (94.861%) ( 34%)  hit on                                                                                                                       -------aaaaaabddeegghiiklmnsstttty'!
-       178 0* 1.15944% (94.910%) ( 20%)  hit on the                                                                                                                   -------aaaaaabddeggiiklmnssttty'!
-       179 0* 1.09170% (94.956%) ( 39%)  said the one                                                                                                                 -------aaaaabdgghiiklmnstttty'!
-       180 0* 5.86642% (94.960%) ( 20%)  said the one thing                                                                                                           -------aaaaabdgiklmsttty'!
-       181 0* 1.08330% (94.968%) ( 66%)  somehow managed to steal this                                                                                                aaabdghiikntty'!
-       182 0* 1.07959% (94.968%) ( 67%)  said my                                                                                                                      -------aaaaabdeegghhiiklnnosttttt'!
-       183 0* 1.07121% (95.012%) ( 66%)  set                                                                                                                          -------aaaaaabddegghhiiiklmnnostttty'!
-       184 0* 1.07040% (95.063%) ( 51%)  got taste                                                                                                                    -------aaaaabddeghhiiiklmnnstty'!
-       185 0* 1.05261% (95.075%) ( 51%)  made it easy to                                                                                                              -------aaaabdgghhiiklnnsttt'!
-       186 0* 1.05079% (95.079%) ( 60%)  somehow managed to take this and                                                                                             aabghiilstty'!
-       187 0* 1.04798% (95.079%) ( 65%)  listed                                                                                                                       -------aaaaaabdegghhiikmnnostttty'!
-       188 0* 1.04738% (95.102%) ( 49%)  said the single                                                                                                              -------aaaaabdghikmnotttty'!
-       189 0* 1.04277% (95.104%) ( 56%)  beaten                                                                                                                       -------aaaaaddgghhiiiklmnosstttty'!
-       190 0* 1.03708% (95.156%) ( 48%)  nailed both                                                                                                                  -------aaaaadegghiikmnsstttty'!
-       191 0* 1.03605% (95.162%) ( 58%)  nailed my best                                                                                                               -------aaaaadgghhiiknostttt'!
-       192 0* 1.03248% (95.165%) ( 34%)  done this                                                                                                                    -------aaaaaabdegghiiklmnstttty'!
-       193 0* 1.03025% (95.196%) ( 40%)  got this                                                                                                                     -------aaaaaabddeeghiiklmnnsttty'!
-       194 0* 1.02356% (95.238%) ( 50%)  said it again                                                                                                                -------aaabdeeghhklmnostttty'!
-       195 0* 1.02005% (95.241%) ( 34%)  asked me                                                                                                                     -------aaaaabdgghhiiilnnosttttty'!
-       196 0* 1.01239% (95.272%) ( 48%)  got me at                                                                                                                    -------aaaaabddeghhiiiklnnssttty'!
-       197 0* 1.01034% (95.304%) ( 36%)  nailed me!                                                                                                                   -------aaaaabdgghhiiknossttttty'
-       198 0* 1.01002% (95.323%) ( 30%)  managed to say that in a                                                                                                     -------abdeghiiklstt'!
-       199 0* 0.97585% (95.324%) ( 38%)  lost me                                                                                                                      -------aaaaaabddegghhiiiknnstttty'!
-       200 0* 0.97214% (95.369%) ( 82%)  gotta admit that's an                                                                                                        -------aabdeeghiiklnsy!
-       201 0* 0.97109% (95.369%) ( 53%)  made it so                                                                                                                   -------aaaaabdegghhiiklnnstttty'!
-       202 0* 1.43338% (95.382%) ( 37%)  made it so easy                                                                                                              -------aaaabdgghhiiklnntttt'!
-       203 0* 0.97067% (95.388%) ( 35%)  only made                                                                                                                    -------aaaaabdegghhiiiknssttttt'!
-       204 0* 0.95068% (95.414%) ( 64%)  said both things at                                                                                                          -------aaaadeegiklmntty'!
-       205 0* 0.94972% (95.414%) ( 67%)  managed to beat                                                                                                              -------aaadghhiiiklnssttty'!
-       206 0* 0.94604% (95.416%) ( 52%)  somehow managed to state that                                                                                                aabdghiiiklnsy'!
-       207 0* 0.94217% (95.416%) ( 46%)  got an                                                                                                                       -------aaaaabddeeghhiiiklmnsstttty'!
-       208 0* 0.92509% (95.508%) ( 35%)  been my                                                                                                                      -------aaaaaaddgghhiiiklnossttttt'!
-       209 0* 0.90533% (95.583%) ( 56%)  taken a                                                                                                                      -------aaaabddegghhiiilmnosstttty'!
-       210 0* 0.90140% (95.625%) ( 46%)  been a                                                                                                                       -------aaaaaddgghhiiiklmnossttttty'!
-       211 0* 0.90064% (95.714%) ( 36%)  managed to say that in the                                                                                                   -------aabdgiiklst'!
-       212 0* 0.89407% (95.714%) ( 66%)  taken my last                                                                                                                -------aaaabddegghhiiinosttt'!
-       213 0* 0.85880% (95.718%) ( 51%)  got a deal                                                                                                                   -------aaaabdeghhiiikmnnsstttty'!
-       214 0* 0.85767% (95.725%) ( 21%)  done the                                                                                                                     -------aaaaaabdgghiiiklmnsstttty'!
-       215 0* 0.85684% (95.781%) ( 53%)  both made                                                                                                                    -------aaaaadegghiiiklnnsstttty'!
-       216 0* 0.85640% (95.797%) ( 37%)  listed both                                                                                                                  -------aaaaaadegghiikmnnsttty'!
-       217 0* 0.85453% (95.803%) ( 60%)  managed to state                                                                                                             -------aaabdghhiiiklnstty'!
-       218 0* 0.85227% (95.804%) ( 24%)  done it again this                                                                                                           -------aaaabdeghklmsttty'!
-       219 0* 0.85128% (95.805%) (  3%)  somehow managed to say that last bit and                                                                                     eghiik'!
-       220 0* 0.85063% (95.805%) ( 53%)  managed to say that and somehow                                                                                              abeghiiiklstt'!
-       221 0* 0.85039% (95.805%) ( 77%)  made it so that                                                                                                              -------aaaabdegghiiklnnstty'!
-       222 0* 0.84706% (95.807%) ( 33%)  stolen my idea                                                                                                               -------aaaaabdgghhiiknstttt'!
-       223 0* 0.84129% (95.810%) ( 51%)  hit me                                                                                                                       -------aaaaaabddegghiiklnnosstttty'!
-       224 0* 0.82969% (95.877%) ( 52%)  said both the                                                                                                                -------aaaaadeggiiklmnnsttty'!
-       225 0* 0.82808% (95.881%) ( 33%)  hit the nail so                                                                                                              -------aaaaabddeggikmnsttty'!
-       226 0* 0.82365% (95.885%) ( 46%)  named the                                                                                                                    -------aaaaabdgghiiiklnosstttty'!
-       227 0* 0.82207% (95.904%) ( 50%)  somehow managed to nail that                                                                                                 aabdeghiiksstty'!
-       228 0* 0.81981% (95.904%) ( 34%)  managed to hit the                                                                                                           -------aaaabdgiiklnsstty'!
-       229 0* 1.96514% (95.905%) ( 17%)  managed to hit the nail                                                                                                      -------aaabdgiksstty'!
-       230 0* 0.81587% (95.905%) ( 45%)  said the only                                                                                                                -------aaaaabdegghiikmnstttt'!
-       231 0* 2.93324% (95.907%) ( 19%)  said the only thing                                                                                                          -------aaaaabdegikmsttt'!
-       232 0* 0.80757% (95.910%) ( 71%)  gotta admit it                                                                                                               -------aaaabdeeghhiklnnssty'!
-       233 0* 0.80406% (95.911%) ( 36%)  managed to take a                                                                                                            -------aabdghhiiilnssttty'!
-       234 0* 0.79908% (95.912%) ( 47%)  told                                                                                                                         -------aaaaaabdeegghhiiikmnnsstttty'!
-       235 0* 1.19700% (95.933%) ( 37%)  told me                                                                                                                      -------aaaaaabdegghhiiiknnsstttty'!
-       236 0* 0.79030% (95.999%) ( 23%)  somehow managed to nail the                                                                                                  aaabdghiikssttty'!
-       237 0* 0.78989% (95.999%) ( 16%)  nailed that one!                                                                                                             -------aaaabdgghiikmssttty'
-       238 0* 0.78930% (96.001%) ( 45%)  set the                                                                                                                      -------aaaaaabddgghiiiklmnnosttty'!
-       239 0* 0.78535% (96.053%) ( 77%)  gotta admit it'                                                                                                              -------aaaabdeeghhiklnnssty!
-       240 0* 1.17449% (96.053%) ( 76%)  gotta admit it's                                                                                                             -------aaaabdeeghhiklnnsty!
-       241 0* 0.78429% (96.053%) ( 73%)  somehow managed to say that this                                                                                             aabdegiiklnt'!
-       242 0* 1.08092% (96.053%) ( 49%)  somehow managed to say that this idea                                                                                        abgiklnt'!
-       243 0* 0.78415% (96.053%) ( 57%)  hit my                                                                                                                       -------aaaaaabddeegghiiklnnosstttt'!
-       244 0* 0.78359% (96.113%) ( 30%)  managed to nail                                                                                                              -------aaabdeghhiiksstttty'!
-       245 0* 0.77513% (96.115%) ( 47%)  done that                                                                                                                    -------aaaaabdegghiiiklmnssttty'!
-       246 0* 0.77136% (96.130%) ( 73%)  had a                                                                                                                        -------aaaabdeegghiiiklmnnossttttty'!
-       247 0* 0.77034% (96.189%) ( 46%)  got a deal!                                                                                                                  -------aaaabdeghhiiikmnnsstttty'
-       248 0* 0.76891% (96.201%) ( 75%)  taken that                                                                                                                   -------aaaabddegghiiilmnosstty'!
-       249 0* 0.76810% (96.206%) ( 32%)  somehow managed to nail it                                                                                                   aaabdeghhikssttty'!
-       250 0* 0.76769% (96.206%) ( 70%)  hit it                                                                                                                       -------aaaaaabddeegghiklmnnossttty'!
-       251 0* 0.76335% (96.240%) ( 42%)  got it made!                                                                                                                 -------aaaaabdeghhiiklnnssttty'
-       252 0* 0.76329% (96.248%) ( 27%)  lost the                                                                                                                     -------aaaaaabddegghiiikmnnsttty'!
-       253 0* 0.76233% (96.289%) ( 50%)  managed the                                                                                                                  -------aaaabdghiiiklnosstttty'!
-       254 0* 0.76107% (96.296%) ( 34%)  talked some                                                                                                                  -------aaaaabdgghhiiinnstttty'!
-       255 0* 0.75309% (96.305%) ( 40%)  told me that                                                                                                                 -------aaaaabdegghiiiknnsstty'!
-       256 0* 0.74984% (96.313%) ( 50%)  missed the boat                                                                                                              -------aaaaadgghiiklnnttty'!
-       257 0* 0.74754% (96.314%) ( 45%)  seen this                                                                                                                    -------aaaaaabddgghiiklmnotttty'!
-       258 0* 0.74215% (96.332%) ( 53%)  somehow managed to take that last                                                                                            abdghiiinsy'!
-       259 0* 0.74194% (96.332%) ( 71%)  somehow managed to stay                                                                                                      aaabdeghhiiiklnsttt'!
-       260 0* 0.73806% (96.332%) ( 53%)  somehow made both                                                                                                            aaaaadegghiiiklnnsstttty'!
-       261 0* 0.74536% (96.333%) ( 38%)  somehow made both things                                                                                                     aaaaadegiiklnsttty'!
-       262 0* 0.72955% (96.333%) ( 60%)  said the best thing a                                                                                                        -------aaaadgiklmnotty'!
-       263 0* 0.72906% (96.333%) ( 43%)  somehow managed to be a                                                                                                      aaadghhiiiklnsstttty'!
-       264 0* 0.72834% (96.333%) ( 66%)  somehow made this                                                                                                            aaaaabdegghiiklnnostttty'!
-       265 0* 0.72048% (96.333%) ( 19%)  gone                                                                                                                         -------aaaaaabddeghhiiiklmnssttttty'!
-       266 0* 0.91697% (96.490%) ( 24%)  gone and                                                                                                                     -------aaaaabdeghhiiiklmssttttty'!
-       267 0* 0.71178% (96.541%) ( 67%)  said the same thing at                                                                                                       -------aaabdgiklnotty'!
-       268 0* 0.71043% (96.541%) ( 49%)  somehow managed to land                                                                                                      aaabeghhiiiksstttty'!
-       269 0* 0.70911% (96.541%) ( 54%)  said the thing!                                                                                                              -------aaaaabdegiklmnosttty'
-       270 0* 0.70815% (96.542%) ( 29%)  talked me into that!                                                                                                         -------aaaabdgghiinssty'
-       271 0* 0.70647% (96.543%) ( 16%)  stolen the                                                                                                                   -------aaaaaabddgghiiikmnsttty'!
-       272 0* 0.68040% (96.564%) ( 45%)  said the best thing any                                                                                                      -------aaaadgiklmott'!
-       273 0* 0.65811% (96.564%) ( 31%)  taken me                                                                                                                     -------aaaaabddgghhiiilnosstttty'!
-       274 0* 0.64740% (96.585%) ( 20%)  gotten my                                                                                                                    -------aaaaaabddeghhiiiklnssttt'!
-       275 0* 0.64320% (96.610%) ( 71%)  managed to stay                                                                                                              -------aaabdeghhiiiklnsttt'!
-       276 0* 0.64062% (96.611%) ( 52%)  got me beat                                                                                                                  -------aaaaaddghhiiiklnnssttty'!
-       277 0* 0.63781% (96.618%) ( 51%)  somehow managed to say this in                                                                                               aaabdeghiklttt'!
-       278 0* 0.82753% (96.618%) ( 33%)  somehow managed to say this in the                                                                                           aaabdgikltt'!
-       279 0* 0.69105% (96.618%) ( 31%)  somehow managed to say this in a                                                                                             aabdeghiklttt'!
-       280 0* 0.63117% (96.618%) ( 48%)  managed to hate                                                                                                              -------aaabdghiiiklnssttty'!
-       281 0* 0.62994% (96.619%) ( 48%)  said it again!                                                                                                               -------aaabdeeghhklmnostttty'
-       282 0* 0.62024% (96.621%) ( 81%)  somehow made that                                                                                                            aaaabdegghiiiklnnossttty'!
-       283 0* 0.60687% (96.621%) ( 29%)  taken my idea                                                                                                                -------aaaabdgghhiilnosstttt'!
-       284 0* 1.34380% (96.623%) ( 21%)  taken my idea and                                                                                                            -------aaabgghhiilosstttt'!
-       285 0* 0.60574% (96.626%) ( 14%)  somehow managed to say that and take                                                                                         bghiiilst'!
-       286 0* 0.59924% (96.626%) ( 58%)  got that last                                                                                                                -------aaaabddeeghiiikmnnsty'!
-       287 0* 0.58858% (96.629%) ( 39%)  got taste!                                                                                                                   -------aaaaabddeghhiiiklmnnstty'
-       288 0* 0.58814% (96.640%) ( 12%)  gotten the                                                                                                                   -------aaaaaabddghiiiklmnsstty'!
-       289 0* 0.57920% (96.659%) ( 66%)  managed to say this                                                                                                          -------aaabdeghiiklnttt'!
-       290 0* 0.57156% (96.660%) ( 57%)  seen that                                                                                                                    -------aaaaabddgghiiiklmnosttty'!
-       291 0* 0.56894% (96.670%) ( 58%)  somehow managed both                                                                                                         aaaadeghiiiklnsstttty'!
-       292 0* 0.56203% (96.670%) ( 46%)  gotta be the                                                                                                                 -------aaaaaddghiiiklmnnsstty'!
-       293 0* 0.55848% (96.676%) ( 60%)  made things                                                                                                                  -------aaaaabdeghiiklnostttty'!
-       294 0* 0.55775% (96.679%) ( 77%)  said things that make it                                                                                                     -------aaabdeglnoty'!
-       295 0* 0.55616% (96.679%) (  8%)  gotten inside                                                                                                                -------aaaaaabdghhiklmsttty'!
-       296 0* 1.33149% (96.679%) (  5%)  gotten inside my                                                                                                             -------aaaaaabdghhiklsttt'!
-       297 0* 0.55169% (96.684%) ( 36%)  been saying this                                                                                                             -------aaaaaddghiklmotttt'!
-       298 0* 0.54982% (96.685%) ( 52%)  made this so                                                                                                                 -------aaaaabdegghiiklnntttty'!
-       299 0* 0.54639% (96.690%) ( 37%)  nailed it to                                                                                                                 -------aaaaabdegghhikmnssttty'!
-       300 0* 1.19474% (96.690%) ( 16%)  nailed it to the                                                                                                             -------aaaaabdgghikmnsstty'!
-       301 0* 0.54633% (96.695%) ( 79%)  made a list                                                                                                                  -------aaaabdegghhiiknnostttty'!
-       302 0* 0.53913% (96.699%) ( 25%)  nailed it yet                                                                                                                -------aaaaabdgghhikmnossttt'!
-       303 0* 4.21265% (96.699%) (  7%)  nailed it yet again                                                                                                          -------aaabdghhkmossttt'!
-       304 0* 2.27087% (96.703%) (  7%)  nailed it yet again!                                                                                                         -------aaabdghhkmossttt'
-       305 0* 0.53773% (96.704%) ( 49%)  managed to land                                                                                                              -------aaabeghhiiiksstttty'!
-       306 0* 0.53674% (96.705%) ( 37%)  met both                                                                                                                     -------aaaaaaddegghiiiklnnssttty'!
-       307 0* 0.53342% (96.724%) ( 44%)  got it nailed                                                                                                                -------aaaaabdeghhikmnssttty'!
-       308 0* 0.51814% (96.726%) ( 40%)  taken my side                                                                                                                -------aaaaabdgghhiilnostttt'!
-       309 0* 0.51656% (96.727%) ( 84%)  said the last                                                                                                                -------aaaabdegghiikmnnottty'!
-       310 0* 1.49880% (96.729%) ( 68%)  said the last thing                                                                                                          -------aaaabdegikmnotty'!
-       311 0* 0.51416% (96.729%) ( 50%)  somehow managed the                                                                                                          aaaabdghiiiklnosstttty'!
-       312 0* 0.51263% (96.729%) ( 25%)  somehow managed to sneak                                                                                                     aaabdghhiiilstttty'!
-       313 0* 0.60338% (96.729%) ( 49%)  somehow managed to sneak that                                                                                                aabdghiiilstty'!
-       314 0* 0.50944% (96.729%) ( 78%)  had that                                                                                                                     -------aaaabdeeggiiiklmnnossttty'!
-       315 0* 0.50701% (96.738%) ( 72%)  gotta admit that's kind                                                                                                      -------aaabeeghilnsy!
-       316 0* 0.50082% (96.738%) ( 63%)  said both!                                                                                                                   -------aaaaadeegghiiklmnnstttty'
-       317 0* 0.49801% (96.744%) ( 30%)  asked me to                                                                                                                  -------aaaaabdgghhiiilnnstttty'!
-       318 0* 0.49509% (96.754%) ( 46%)  managed to somehow be                                                                                                        aaaadghhiiiklnsstttty'!
-       319 0* 0.49406% (96.754%) ( 46%)  got that nailed!                                                                                                             -------aaaabdeghiikmnsstty'
-       320 0* 0.49390% (96.755%) ( 54%)  somehow managed to hate this                                                                                                 aaabdgiiklnstty'!
-       321 0* 0.49366% (96.755%) ( 63%)  managed to take that                                                                                                         -------aabdghiiilnssty'!
-       322 0* 0.48400% (96.755%) ( 14%)  gone and made                                                                                                                -------aaaabghhiiiklssttttty'!
-       323 0* 0.48290% (96.760%) ( 12%)  somehow managed to say that and take this                                                                                    bgiil'!
-       324 0* 0.47794% (96.760%) ( 48%)  somehow managed to think that                                                                                                aaabdegiilssty'!
-       325 0* 0.47716% (96.760%) ( 75%)  hit a                                                                                                                        -------aaaaabddeegghiiklmnnosstttty'!
-       326 0* 0.47188% (96.795%) ( 89%)  stated a                                                                                                                     -------aaaabdegghhiiiklmnnosttty'!
-       327 0* 0.47180% (96.804%) ( 30%)  met both kinds                                                                                                               -------aaaaaadegghiilnsttty'!
-       328 0* 0.47175% (96.806%) (  6%)  nailed me again                                                                                                              -------aaabdghhikossttttty'!
-       329 0* 0.47001% (96.808%) ( 80%)  somehow managed to stab                                                                                                      aaadeghhiiiklnsttty'!
-       330 0* 0.46194% (96.808%) (  8%)  seen into                                                                                                                    -------aaaaaabddgghhiiklmstttty'!
-       331 0* 0.78225% (96.817%) (  6%)  seen into my                                                                                                                 -------aaaaaabddgghhiiklstttt'!
-       332 0* 0.46138% (96.837%) ( 54%)  had the                                                                                                                      -------aaaaabdeggiiiklmnnosstttty'!
-       333 0* 0.46072% (96.852%) ( 74%)  got a taste                                                                                                                  -------aaaabddeghhiiiklmnnstty'!
-       334 0* 0.45596% (96.856%) ( 59%)  stated both                                                                                                                  -------aaaaadegghiiiklmnnstty'!
-       335 0* 0.45560% (96.859%) ( 48%)  single                                                                                                                       -------aaaaaabddeghhiikmnosttttty'!
-       336 0* 0.45548% (96.885%) ( 58%)  made it easy!                                                                                                                -------aaaabdgghhiiklnnostttt'
-       337 0* 0.44766% (96.888%) ( 39%)  lost this                                                                                                                    -------aaaaaabddeegghiikmnnttty'!
-       338 0* 0.68774% (96.899%) ( 43%)  lost this debate                                                                                                             -------aaaaadgghiikmnntty'!
-       339 0* 0.44454% (96.900%) ( 65%)  taken the last                                                                                                               -------aaaabddgghiiimnostty'!
-       340 0* 0.44243% (96.901%) ( 38%)  got the last                                                                                                                 -------aaaaabddeghiiikmnnstty'!
-       341 0* 0.44240% (96.906%) ( 32%)  been so                                                                                                                      -------aaaaaaddgghhiiiklmnsttttty'!
-       342 0* 0.44173% (96.943%) ( 38%)  said some                                                                                                                    -------aaaaabdegghhiiklnnttttty'!
-       343 0* 0.43987% (96.956%) ( 46%)  said the line                                                                                                                -------aaaaabdgghikmnostttty'!
-       344 0* 0.47821% (96.958%) ( 57%)  said the line that                                                                                                           -------aaaabdggikmnostty'!
-       345 0* 0.43775% (96.958%) ( 57%)  had the best                                                                                                                 -------aaaaadggiiiklmnnosttty'!
-       346 0* 0.43738% (96.962%) ( 25%)  managed to sneak                                                                                                             -------aaabdghhiiilstttty'!
-       347 0* 0.42708% (96.962%) ( 32%)  managed to nail it                                                                                                           -------aaabdeghhikssttty'!
-       348 0* 0.42598% (96.963%) ( 19%)  somehow managed to take an                                                                                                   aabdghhiiilssttty'!
-       349 0* 0.42479% (96.963%) ( 76%)  hit that                                                                                                                     -------aaaaabddeeggiiklmnnosstty'!
-       350 0* 0.52222% (96.967%) ( 57%)  hit that nail                                                                                                                -------aaaabddeeggikmnosstty'!
-       351 0* 0.42467% (96.969%) ( 56%)  made this easy!                                                                                                              -------aaaabdgghiiklnnotttt'
-       352 0* 0.41998% (96.970%) ( 57%)  managed to diss                                                                                                              -------aaaabeghhiiklntttty'!
-       353 0* 0.41647% (96.970%) ( 49%)  set me                                                                                                                       -------aaaaaabddgghhiiiklnnostttty'!
-       354 0* 0.41390% (97.004%) ( 32%)  hit on my                                                                                                                    -------aaaaaabddeegghiiklnsstttt'!
-       355 0* 0.41272% (97.025%) ( 52%)  somehow managed both!                                                                                                        aaaadeghiiiklnsstttty'
-       356 0* 0.41124% (97.025%) ( 29%)  somehow gotten                                                                                                               aaaaaabddeghhiiiklmnssttty'!
-       357 0* 0.41027% (97.026%) ( 28%)  got my best                                                                                                                  -------aaaaaaddeghhiiiklnnsttt'!
-       358 0* 0.40924% (97.035%) ( 47%)  met the                                                                                                                      -------aaaaaabddgghiiiklnnossttty'!
-       359 0* 0.40810% (97.060%) ( 62%)  somehow managed to say that like                                                                                             aabdghiinstt'!
-       360 0* 1.19693% (97.060%) ( 60%)  somehow managed to say that like it                                                                                          aabdghinst'!
-       361 0* 3.10993% (97.060%) ( 65%)  somehow managed to say that like it'                                                                                         aabdghinst!
-       362 0* 9.24272% (97.060%) ( 73%)  somehow managed to say that like it's                                                                                        aabdghint!
-       363 0* 17.94278% (97.060%) ( 68%)  somehow managed to say that like it's a                                                                                      abdghint!
-       364 0* 353.63142% (97.060%) ( 78%)  somehow managed to say that like it's a bad                                                                                  ghint!
+         0 0* 30.43794% (72.292%) ( 58%)  made                                                                                                                         -------aaaaabdegghhiiiklnnossttttty'!
+         1 0* 28.20936% (75.059%) ( 62%)  nailed                                                                                                                       -------aaaaabdegghhiikmnossttttty'!
+         2 0* 49.38312% (75.141%) ( 59%)  nailed it                                                                                                                    -------aaaaabdegghhikmnosstttty'!
+         3 0* 32.49957% (75.616%) ( 60%)  nailed it!                                                                                                                   -------aaaaabdegghhikmnosstttty'
+         4 0* 23.75618% (76.015%) ( 52%)  managed                                                                                                                      -------aaaabdeghhiiiklnossttttty'!
+         5 0* 51.68167% (76.025%) ( 45%)  managed to                                                                                                                   -------aaaabdeghhiiiklnsstttty'!
+         6 0* 22.43950% (76.723%) ( 41%)  got                                                                                                                          -------aaaaaabddeeghhiiiklmnnsstttty'!
+         7 0* 16.88084% (79.689%) ( 72%)  said                                                                                                                         -------aaaaabdeegghhiiklmnnosttttty'!
+         8 0* 19.15890% (80.178%) ( 68%)  said the                                                                                                                     -------aaaaabdegghiiklmnnostttty'!
+         9 0* 14.33001% (80.588%) ( 30%)  done                                                                                                                         -------aaaaaabdegghhiiiklmnssttttty'!
+        10 0* 34.85407% (80.769%) ( 34%)  done it                                                                                                                      -------aaaaaabdegghhiiklmnsstttty'!
+        11 0* 120.35138% (81.779%) ( 20%)  done it again                                                                                                                -------aaaabdeghhiklmsstttty'!
+        12 0* 45.88357% (82.755%) ( 19%)  done it again!                                                                                                               -------aaaabdeghhiklmsstttty'
+        13 0* 11.57381% (83.063%) ( 71%)  said it                                                                                                                      -------aaaaabdeegghhiklmnnostttty'!
+        14 0* 10.77423% (83.399%) ( 53%)  managed to say                                                                                                               -------aaabdeghhiiiklnstttt'!
+        15 0* 9.76231% (83.427%) ( 57%)  taken                                                                                                                        -------aaaaabddegghhiiilmnosstttty'!
+        16 0* 8.52542% (83.650%) ( 26%)  done it!                                                                                                                     -------aaaaaabdegghhiiklmnsstttty'
+        17 0* 8.28961% (84.175%) ( 46%)  got it                                                                                                                       -------aaaaaabddeeghhiiklmnnssttty'!
+        18 0* 7.53600% (84.743%) ( 17%)  nailed it again                                                                                                              -------aaabdeghhkmosstttty'!
+        19 0* 7.40755% (84.766%) ( 45%)  been                                                                                                                         -------aaaaaaddgghhiiiklmnossttttty'!
+        20 0* 7.16676% (85.736%) ( 84%)  managed to say that                                                                                                          -------aabdeghiiiklnstt'!
+        21 0* 6.96358% (85.738%) ( 45%)  taken the                                                                                                                    -------aaaaabddgghiiilmnossttty'!
+        22 0* 6.67307% (85.911%) ( 46%)  managed to be                                                                                                                -------aaaadghhiiiklnsstttty'!
+        23 0* 6.45898% (85.948%) ( 53%)  got that                                                                                                                     -------aaaaabddeeghiiiklmnnsstty'!
+        24 0* 6.33589% (86.156%) ( 63%)  hit                                                                                                                          -------aaaaaabddeegghiiklmnnosstttty'!
+        25 0* 10.72288% (86.303%) ( 49%)  hit the                                                                                                                      -------aaaaaabddeggiiklmnnossttty'!
+        26 0* 40.82307% (86.430%) ( 34%)  hit the nail                                                                                                                 -------aaaaabddeggikmnossttty'!
+        27 0* 40.72379% (86.552%) (  7%)  hit the nail on                                                                                                              -------aaaaabddeggikmssttty'!
+        28 0* 6.20867% (86.919%) ( 58%)  made a                                                                                                                       -------aaaabdegghhiiiklnnossttttty'!
+        29 0* 6.07871% (87.401%) ( 50%)  made the                                                                                                                     -------aaaaabdgghiiiklnnosstttty'!
+        30 0* 5.88628% (87.623%) ( 45%)  taken my                                                                                                                     -------aaaaabddegghhiiilnosstttt'!
+        31 0* 5.85047% (87.830%) ( 71%)  made it                                                                                                                      -------aaaaabdegghhiiklnnosstttty'!
+        32 0* 5.46750% (87.998%) ( 51%)  got a                                                                                                                        -------aaaaabddeeghhiiiklmnnsstttty'!
+        33 0* 5.46640% (88.738%) ( 61%)  said the most                                                                                                                -------aaaaabdegghiiklnnttty'!
+        34 0* 5.44805% (88.764%) ( 29%)  gotten                                                                                                                       -------aaaaaabddeghhiiiklmnssttty'!
+        35 0* 5.07436% (89.081%) ( 53%)  managed to say the                                                                                                           -------aaabdghiiiklnsttt'!
+        36 0* 4.81935% (89.085%) ( 58%)  said the thing                                                                                                               -------aaaaabdegiklmnosttty'!
+        37 0* 4.79099% (89.098%) ( 61%)  somehow                                                                                                                      aaaaaabddeegghhiiiklmnnossttttty'!
+        38 0* 31.03930% (89.175%) ( 52%)  somehow managed                                                                                                              aaaabdeghhiiiklnossttttty'!
+        39 0* 74.77802% (89.176%) ( 45%)  somehow managed to                                                                                                           aaaabdeghhiiiklnsstttty'!
+        40 0* 16.54079% (89.208%) ( 53%)  somehow managed to say                                                                                                       aaabdeghhiiiklnstttt'!
+        41 0* 15.09663% (89.209%) ( 46%)  somehow managed to be                                                                                                        aaaadghhiiiklnsstttty'!
+        42 0* 14.71359% (89.212%) ( 84%)  somehow managed to say that                                                                                                  aabdeghiiiklnstt'!
+        43 0* 9.01731% (89.212%) ( 53%)  somehow managed to say the                                                                                                   aaabdghiiiklnsttt'!
+        44 0* 7.55077% (89.212%) ( 39%)  somehow managed to take                                                                                                      aaabdghhiiilnssttty'!
+        45 0* 7.00018% (89.213%) ( 53%)  somehow managed to say that and                                                                                              abeghiiiklstt'!
+        46 0* 6.12484% (89.213%) ( 56%)  somehow managed to say that in                                                                                               aabdeghiiklstt'!
+        47 0* 7.78088% (89.213%) ( 36%)  somehow managed to say that in the                                                                                           aabdgiiklst'!
+        48 0* 5.35948% (89.213%) ( 30%)  somehow managed to say that in a                                                                                             abdeghiiklstt'!
+        49 0* 4.79080% (89.213%) ( 44%)  nailed the                                                                                                                   -------aaaaabdgghiikmnosstttty'!
+        50 0* 4.78872% (89.288%) ( 28%)  got the                                                                                                                      -------aaaaaabddeghiiiklmnnssttty'!
+        51 0* 4.64332% (89.625%) ( 64%)  almost                                                                                                                       -------aaaaabddeegghhiiiknnstttty'!
+        52 0* 4.62540% (89.833%) ( 40%)  seen                                                                                                                         -------aaaaaabddgghhiiiklmnosttttty'!
+        53 0* 4.30392% (90.458%) ( 17%)  got the best                                                                                                                 -------aaaaaaddghiiiklmnnstty'!
+        54 0* 4.25496% (90.536%) ( 39%)  managed to take                                                                                                              -------aaabdghhiiilnssttty'!
+        55 0* 4.24650% (90.545%) ( 67%)  said it!                                                                                                                     -------aaaaabdeegghhiklmnnostttty'
+        56 0* 4.07656% (90.664%) ( 57%)  somehow managed to steal                                                                                                     aaabdghhiiiknsttty'!
+        57 0* 4.06753% (90.664%) ( 50%)  nailed my                                                                                                                    -------aaaaabdegghhiiknossttttt'!
+        58 0* 3.87418% (90.753%) ( 58%)  somehow managed to take this                                                                                                 aaabdghiilnstty'!
+        59 0* 3.78759% (90.753%) ( 19%)  nailed it again!                                                                                                             -------aaabdeghhkmosstttty'
+        60 0* 3.76641% (90.763%) ( 89%)  said that                                                                                                                    -------aaaabdeegghiiklmnnosttty'!
+        61 0* 3.70234% (90.799%) ( 60%)  made it easy                                                                                                                 -------aaaabdgghhiiklnnostttt'!
+        62 0* 3.66815% (90.820%) ( 28%)  got me                                                                                                                       -------aaaaaabddeghhiiiklnnsstttty'!
+        63 0* 3.61822% (91.271%) ( 66%)  made this                                                                                                                    -------aaaaabdegghiiklnnostttty'!
+        64 0* 3.60457% (91.314%) ( 55%)  somehow managed to talk                                                                                                      aaabdeghhiiinssttty'!
+        65 0* 3.56960% (91.314%) ( 80%)  stated                                                                                                                       -------aaaaabdegghhiiiklmnnosttty'!
+        66 0* 3.46787% (91.348%) ( 45%)  managed to somehow                                                                                                           aaaabdeghhiiiklnsstttty'!
+        67 0* 2.83049% (91.350%) ( 31%)  got my                                                                                                                       -------aaaaaabddeeghhiiiklnnsstttt'!
+        68 0* 2.80925% (91.740%) ( 33%)  stolen                                                                                                                       -------aaaaaabddegghhiiikmnstttty'!
+        69 0* 4.43775% (91.767%) ( 24%)  stolen my                                                                                                                    -------aaaaaabddegghhiiiknstttt'!
+        70 0* 2.80738% (91.931%) ( 58%)  said the same                                                                                                                -------aaaabdgghiiklnnotttty'!
+        71 0* 22.65435% (91.934%) ( 47%)  said the same thing                                                                                                          -------aaaabdgiklnottty'!
+        72 0* 2.77503% (91.944%) ( 33%)  got it!                                                                                                                      -------aaaaaabddeeghhiiklmnnssttty'
+        73 0* 2.72373% (92.178%) ( 58%)  somehow made                                                                                                                 aaaaabdegghhiiiklnnossttttty'!
+        74 0* 2.71721% (92.188%) ( 51%)  both                                                                                                                         -------aaaaaaddeegghiiiklmnnsstttty'!
+        75 0* 2.66951% (92.542%) ( 75%)  nailed that                                                                                                                  -------aaaabdegghiikmnossttty'!
+        76 0* 2.63760% (92.546%) ( 67%)  said both                                                                                                                    -------aaaaadeegghiiklmnnstttty'!
+        77 0* 4.48458% (92.569%) ( 52%)  said both things                                                                                                             -------aaaaadeegiklmnttty'!
+        78 0* 2.63730% (92.574%) ( 62%)  gotta                                                                                                                        -------aaaaabddeeghhiiiklmnnssttty'!
+        79 0* 4.51256% (92.684%) ( 81%)  gotta admit                                                                                                                  -------aaaabdeeghhiiklnnsstty'!
+        80 0* 4.53255% (92.702%) ( 77%)  gotta admit that                                                                                                             -------aaabdeeghiiklnnssy'!
+        81 0* 3.90492% (92.704%) ( 84%)  gotta admit that'                                                                                                            -------aaabdeeghiiklnnssy!
+        82 0* 6.08365% (92.704%) ( 82%)  gotta admit that's                                                                                                           -------aaabdeeghiiklnnsy!
+        83 0* 2.63418% (92.705%) ( 89%)  gotta admit that's a                                                                                                         -------aabdeeghiiklnnsy!
+        84 0* 2.61632% (92.706%) ( 44%)  said the same thing to                                                                                                       -------aaaabdgiklntty'!
+        85 0* 2.48462% (92.706%) ( 69%)  stated my                                                                                                                    -------aaaaabdegghhiiiklnnosttt'!
+        86 0* 2.43562% (92.747%) ( 48%)  somehow managed to say that last                                                                                             abdeghiiiknt'!
+        87 0* 3.43014% (92.747%) ( 48%)  somehow managed to say that last bit                                                                                         adeghiikn'!
+        88 0* 5.26068% (92.747%) ( 20%)  somehow managed to say that last bit in                                                                                      adeghik'!
+        89 0* 8.00237% (92.747%) (  4%)  somehow managed to say that last bit in a                                                                                    deghik'!
+        90 0* 2.39614% (92.747%) ( 62%)  said the best                                                                                                                -------aaaaadgghiiklmnnottty'!
+        91 0* 9.89813% (92.753%) ( 40%)  said the best thing                                                                                                          -------aaaaadgiklmnotty'!
+        92 0* 2.39054% (92.758%) ( 15%)  nailed that one                                                                                                              -------aaaabdgghiikmssttty'!
+        93 0* 2.37958% (92.766%) ( 56%)  managed to say that in                                                                                                       -------aabdeghiiklstt'!
+        94 0* 2.31934% (92.767%) ( 38%)  somehow managed to think                                                                                                     aaaabdeghiilssttty'!
+        95 0* 2.27760% (92.767%) ( 60%)  stated the                                                                                                                   -------aaaaabdgghiiiklmnnostty'!
+        96 0* 2.26690% (92.794%) ( 61%)  named                                                                                                                        -------aaaaabdegghhiiiklnossttttty'!
+        97 0* 2.26526% (92.910%) ( 30%)  done it this                                                                                                                 -------aaaaaabdegghiklmnsttty'!
+        98 0* 8.84915% (92.910%) (  6%)  done it this time                                                                                                            -------aaaaaabdgghklnstty'!
+        99 0* 2.24226% (92.937%) ( 55%)  somehow managed to hit                                                                                                       aaaabdeghiiklnssttty'!
+       100 0* 2.18335% (92.938%) ( 69%)  talked                                                                                                                       -------aaaaabdegghhiiimnnosstttty'!
+       101 0* 2.18040% (92.975%) ( 15%)  nailed it on                                                                                                                 -------aaaaabdegghhikmsstttty'!
+       102 0* 6.89929% (92.978%) (  7%)  nailed it on the                                                                                                             -------aaaaabdgghikmssttty'!
+       103 0* 2.15052% (93.017%) ( 59%)  said the things                                                                                                              -------aaaaabdegiklmnottty'!
+       104 0* 2.13202% (93.021%) ( 57%)  managed to steal                                                                                                             -------aaabdghhiiiknsttty'!
+       105 0* 2.12237% (93.023%) ( 55%)  managed to talk                                                                                                              -------aaabdeghhiiinssttty'!
+       106 0* 2.04262% (93.027%) ( 43%)  taken my best                                                                                                                -------aaaaaddgghhiiilnosttt'!
+       107 0* 2.03645% (93.040%) ( 67%)  somehow managed to beat                                                                                                      aaadghhiiiklnssttty'!
+       108 0* 2.02798% (93.040%) ( 62%)  made an                                                                                                                      -------aaaabdegghhiiiklnossttttty'!
+       109 0* 2.01386% (93.137%) ( 56%)  talked me                                                                                                                    -------aaaaabdgghhiiinnosstttty'!
+       110 0* 3.72752% (93.159%) ( 27%)  talked me into                                                                                                               -------aaaaabdgghhiinssttty'!
+       111 0* 3.09083% (93.169%) ( 19%)  talked me into it                                                                                                            -------aaaaabdgghhinsstty'!
+       112 0* 3.10083% (93.172%) ( 18%)  talked me into it!                                                                                                           -------aaaaabdgghhinsstty'
+       113 0* 2.12886% (93.176%) ( 31%)  talked me into this                                                                                                          -------aaaaabdgghinstty'!
+       114 0* 1.98134% (93.177%) ( 52%)  asked                                                                                                                        -------aaaaabdegghhiiilmnnosttttty'!
+       115 0* 3.18777% (93.206%) ( 53%)  asked the                                                                                                                    -------aaaaabdgghiiilmnnostttty'!
+       116 0* 1.98121% (93.269%) ( 49%)  lost                                                                                                                         -------aaaaaabddeegghhiiikmnnstttty'!
+       117 0* 1.97092% (93.402%) ( 33%)  nailed me                                                                                                                    -------aaaaabdgghhiiknossttttty'!
+       118 0* 1.96818% (93.432%) ( 63%)  nailed this                                                                                                                  -------aaaaabdegghikmnostttty'!
+       119 0* 1.84544% (93.439%) ( 67%)  had                                                                                                                          -------aaaaabdeegghiiiklmnnossttttty'!
+       120 0* 1.82243% (93.535%) ( 48%)  somehow managed to hate                                                                                                      aaabdghiiiklnssttty'!
+       121 0* 1.80982% (93.536%) ( 81%)  made that                                                                                                                    -------aaaabdegghiiiklnnossttty'!
+       122 0* 1.75122% (93.558%) ( 55%)  managed to hit                                                                                                               -------aaaabdeghiiklnssttty'!
+       123 0* 1.71613% (93.562%) (  7%)  done it this time!                                                                                                           -------aaaaaabdgghklnstty'
+       124 0* 1.68719% (93.566%) ( 63%)  somehow managed to take that                                                                                                 aabdghiiilnssty'!
+       125 0* 1.68160% (93.566%) ( 72%)  said things                                                                                                                  -------aaaaabdeeghiklmnotttty'!
+       126 0* 4.58885% (93.571%) ( 76%)  said things that                                                                                                             -------aaaabdeegiklmnotty'!
+       127 0* 4.20586% (93.574%) ( 78%)  said things that make                                                                                                        -------aaabdegilnotty'!
+       128 0* 1.67104% (93.575%) ( 60%)  somehow managed to state                                                                                                     aaabdghhiiiklnstty'!
+       129 0* 1.64643% (93.575%) ( 72%)  taken this                                                                                                                   -------aaaaabddegghiilmnosttty'!
+       130 0* 1.63313% (93.588%) ( 41%)  nailed it this                                                                                                               -------aaaaabdegghkmnosttty'!
+       131 0* 1.62924% (93.594%) ( 23%)  said the same thing in                                                                                                       -------aaaabdgklottty'!
+       132 0* 1.60214% (93.595%) ( 18%)  gotten me                                                                                                                    -------aaaaaabddghhiiiklnssttty'!
+       133 0* 1.53378% (93.661%) ( 63%)  met                                                                                                                          -------aaaaaabddegghhiiiklnnosstttty'!
+       134 0* 1.52790% (93.889%) ( 31%)  only                                                                                                                         -------aaaaaabddeegghhiiikmnssttttt'!
+       135 0* 1.50459% (94.160%) ( 38%)  managed to think                                                                                                             -------aaaabdeghiilssttty'!
+       136 0* 1.47950% (94.163%) ( 48%)  sold                                                                                                                         -------aaaaaabdeegghhiiikmnnsttttty'!
+       137 0* 2.52152% (94.190%) ( 38%)  sold me                                                                                                                      -------aaaaaabdegghhiiiknnsttttty'!
+       138 0* 1.47318% (94.299%) ( 42%)  somehow managed to say that and be                                                                                           aghiiiklstt'!
+       139 0* 1.46845% (94.299%) (  7%)  somehow managed to say that in the last                                                                                      abdgiik'!
+       140 0* 1.43464% (94.299%) ( 11%)  stolen my best                                                                                                               -------aaaaaaddgghhiiiknttt'!
+       141 0* 1.42476% (94.311%) ( 34%)  somehow managed to hit the                                                                                                   aaaabdgiiklnsstty'!
+       142 0* 10.16939% (94.311%) ( 17%)  somehow managed to hit the nail                                                                                              aaabdgiksstty'!
+       143 0* 1.42029% (94.311%) (  7%)  hit the nail on my                                                                                                           -------aaaaabddeggikssttt'!
+       144 0* 1.38415% (94.316%) ( 36%)  somehow managed to take a                                                                                                    aabdghhiiilnssttty'!
+       145 0* 1.38241% (94.316%) (  3%)  somehow managed to say that and that                                                                                         begiiikls'!
+       146 0* 1.37618% (94.316%) ( 57%)  somehow managed to diss                                                                                                      aaaabeghhiiklntttty'!
+       147 0* 1.37578% (94.316%) ( 66%)  somehow managed to say this                                                                                                  aaabdeghiiklnttt'!
+       148 0* 1.37028% (94.316%) ( 30%)  somehow managed to nail                                                                                                      aaabdeghhiiksstttty'!
+       149 0* 1.36680% (94.316%) ( 33%)  talked me into that                                                                                                          -------aaaabdgghiinssty'!
+       150 0* 1.36328% (94.317%) ( 67%)  gotta be                                                                                                                     -------aaaaaddeghhiiiklmnnssttty'!
+       151 0* 1.35339% (94.341%) ( 56%)  got that nailed                                                                                                              -------aaaabdeghiikmnsstty'!
+       152 0* 1.34619% (94.342%) ( 27%)  sold me!                                                                                                                     -------aaaaaabdegghhiiiknnsttttty'
+       153 0* 1.31923% (94.423%) ( 43%)  asked the most                                                                                                               -------aaaaabdgghiiilnnttty'!
+       154 0* 1.31751% (94.428%) ( 29%)  seen my                                                                                                                      -------aaaaaabddgghhiiiklnosttttt'!
+       155 0* 1.31716% (94.546%) ( 58%)  managed to take this                                                                                                         -------aaabdghiilnstty'!
+       156 0* 1.30270% (94.546%) ( 49%)  named both                                                                                                                   -------aaaaadegghiiiklnsstttty'!
+       157 0* 1.30105% (94.560%) ( 66%)  somehow managed to say that the                                                                                              aabdgiiiklnst'!
+       158 0* 1.28884% (94.560%) ( 53%)  managed to say that and                                                                                                      -------abeghiiiklstt'!
+       159 0* 1.28084% (94.560%) ( 34%)  done this                                                                                                                    -------aaaaaabdegghiiklmnstttty'!
+       160 0* 1.26272% (94.599%) ( 52%)  said the name                                                                                                                -------aaaabdgghiiklnostttty'!
+       161 0* 1.25586% (94.605%) ( 68%)  said this                                                                                                                    -------aaaaabdeegghiklmnnotttty'!
+       162 0* 1.24101% (94.623%) ( 53%)  got it made                                                                                                                  -------aaaaabdeghhiiklnnssttty'!
+       163 0* 1.23093% (94.633%) ( 78%)  said the least                                                                                                               -------aaaabdgghiikmnnottty'!
+       164 0* 1.21580% (94.635%) ( 81%)  gotta admit that's kinda                                                                                                     -------aabeeghilnsy!
+       165 0* 1.20013% (94.635%) ( 58%)  made this easy                                                                                                               -------aaaabdgghiiklnnotttt'!
+       166 0* 1.19943% (94.638%) ( 60%)  somehow managed to take this and                                                                                             aabghiilstty'!
+       167 0* 1.19361% (94.638%) ( 39%)  said the one                                                                                                                 -------aaaaabdgghiiklmnstttty'!
+       168 0* 6.48205% (94.642%) ( 20%)  said the one thing                                                                                                           -------aaaaabdgiklmsttty'!
+       169 0* 1.18055% (94.651%) ( 32%)  been saying                                                                                                                  -------aaaaaddghhiiklmosttttt'!
+       170 0* 5.72991% (94.657%) ( 50%)  been saying that                                                                                                             -------aaaaddghiiklmosttt'!
+       171 0* 1.18678% (94.663%) ( 51%)  been saying that a                                                                                                           -------aaaddghiiklmosttt'!
+       172 0* 3.95254% (94.664%) ( 38%)  been saying that a lot                                                                                                       -------aaaddghiikmstt'!
+       173 0* 1.17516% (94.664%) ( 15%)  nailed this one                                                                                                              -------aaaaabdgghikmstttty'!
+       174 0* 1.17249% (94.669%) ( 66%)  got a best                                                                                                                   -------aaaaaddeghhiiiklmnnsttty'!
+       175 0* 1.16912% (94.690%) ( 66%)  somehow managed to steal this                                                                                                aaabdghiikntty'!
+       176 0* 1.14344% (94.690%) ( 52%)  somehow managed to state that                                                                                                aabdghiiiklnsy'!
+       177 0* 1.14143% (94.690%) (  5%)  hit the nail on its                                                                                                          -------aaaaabddeggkmstty'!
+       178 0* 1.12945% (94.692%) ( 56%)  beaten                                                                                                                       -------aaaaaddgghhiiiklmnosstttty'!
+       179 0* 1.12751% (94.749%) ( 40%)  got the same                                                                                                                 -------aaaaabddghiiiklnnsttty'!
+       180 0* 1.12251% (94.761%) ( 67%)  said my                                                                                                                      -------aaaaabdeegghhiiklnnosttttt'!
+       181 0* 1.11679% (94.806%) ( 66%)  set                                                                                                                          -------aaaaaabddegghhiiiklmnnostttty'!
+       182 0* 1.11299% (94.861%) ( 50%)  said it again                                                                                                                -------aaabdeeghhklmnostttty'!
+       183 0* 1.10950% (94.864%) ( 34%)  asked me                                                                                                                     -------aaaaabdgghhiiilnnosttttty'!
+       184 0* 1.10793% (94.898%) ( 48%)  also                                                                                                                         -------aaaaabddeegghhiiikmnnsttttty'!
+       185 0* 1.10596% (95.047%) ( 53%)  missed                                                                                                                       -------aaaaaabdegghhiiklnnottttty'!
+       186 0* 1.95664% (95.070%) ( 38%)  missed the                                                                                                                   -------aaaaaabdgghiiklnnotttty'!
+       187 0* 1.10449% (95.104%) ( 65%)  listed                                                                                                                       -------aaaaaabdegghhiikmnnostttty'!
+       188 0* 1.10103% (95.129%) ( 24%)  done it again this                                                                                                           -------aaaabdeghklmsttty'!
+       189 0* 1.08676% (95.130%) ( 30%)  managed to say that in a                                                                                                     -------abdeghiiklstt'!
+       190 0* 1.08098% (95.130%) ( 64%)  said both things at                                                                                                          -------aaaadeegiklmntty'!
+       191 0* 1.06287% (95.131%) ( 51%)  made it easy to                                                                                                              -------aaaabdgghhiiklnnsttt'!
+       192 0* 1.06019% (95.134%) ( 53%)  made it so                                                                                                                   -------aaaaabdegghhiiklnnstttty'!
+       193 0* 1.51067% (95.148%) ( 37%)  made it so easy                                                                                                              -------aaaabdgghhiiklnntttt'!
+       194 0* 1.05611% (95.154%) ( 34%)  hit on                                                                                                                       -------aaaaaabddeegghiiklmnsstttty'!
+       195 0* 1.06979% (95.202%) ( 20%)  hit on the                                                                                                                   -------aaaaaabddeggiiklmnssttty'!
+       196 0* 1.03620% (95.244%) ( 21%)  done the                                                                                                                     -------aaaaaabdgghiiiklmnsstttty'!
+       197 0* 1.03604% (95.311%) ( 67%)  managed to beat                                                                                                              -------aaadghhiiiklnssttty'!
+       198 0* 1.02982% (95.313%) ( 47%)  done that                                                                                                                    -------aaaaabdegghiiiklmnssttty'!
+       199 0* 1.02774% (95.333%) ( 49%)  said the single                                                                                                              -------aaaaabdghikmnotttty'!
+       200 0* 1.02586% (95.335%) ( 40%)  got this                                                                                                                     -------aaaaaabddeeghiiklmnnsttty'!
+       201 0* 1.01099% (95.377%) ( 24%)  talked me into this!                                                                                                         -------aaaaabdgghinstty'
+       202 0* 0.99679% (95.378%) ( 36%)  managed to say that in the                                                                                                   -------aabdgiiklst'!
+       203 0* 0.98543% (95.378%) ( 77%)  made it so that                                                                                                              -------aaaabdegghiiklnnstty'!
+       204 0* 0.98214% (95.380%) ( 35%)  only made                                                                                                                    -------aaaaabdegghhiiiknssttttt'!
+       205 0* 0.98103% (95.406%) ( 52%)  said both the                                                                                                                -------aaaaadeggiiklmnnsttty'!
+       206 0* 0.96584% (95.411%) ( 48%)  got me at                                                                                                                    -------aaaaabddeghhiiiklnnssttty'!
+       207 0* 0.95467% (95.441%) ( 36%)  nailed me!                                                                                                                   -------aaaaabdgghhiiknossttttty'
+       208 0* 0.95280% (95.460%) ( 48%)  nailed both                                                                                                                  -------aaaaadegghiikmnsstttty'!
+       209 0* 0.94962% (95.465%) ( 58%)  nailed my best                                                                                                               -------aaaaadgghhiiknostttt'!
+       210 0* 0.94748% (95.468%) (  3%)  somehow managed to say that last bit and                                                                                     eghiik'!
+       211 0* 0.94311% (95.468%) ( 38%)  lost me                                                                                                                      -------aaaaaabddegghhiiiknnstttty'!
+       212 0* 0.93902% (95.511%) ( 56%)  taken a                                                                                                                      -------aaaabddegghhiiilmnosstttty'!
+       213 0* 0.92968% (95.555%) ( 34%)  managed to hit the                                                                                                           -------aaaabdgiiklnsstty'!
+       214 0* 2.29498% (95.555%) ( 17%)  managed to hit the nail                                                                                                      -------aaabdgiksstty'!
+       215 0* 0.92914% (95.556%) ( 50%)  somehow managed to nail that                                                                                                 aabdeghiiksstty'!
+       216 0* 0.92794% (95.556%) ( 46%)  named the                                                                                                                    -------aaaaabdgghiiiklnosstttty'!
+       217 0* 0.92293% (95.577%) ( 66%)  taken my last                                                                                                                -------aaaabddegghhiiinosttt'!
+       218 0* 0.92289% (95.581%) ( 60%)  managed to state                                                                                                             -------aaabdghhiiiklnstty'!
+       219 0* 0.90577% (95.582%) ( 45%)  said the only                                                                                                                -------aaaaabdegghiikmnstttt'!
+       220 0* 3.29317% (95.585%) ( 19%)  said the only thing                                                                                                          -------aaaaabdegikmsttt'!
+       221 0* 0.89453% (95.588%) ( 53%)  somehow managed to take that last                                                                                            abdghiiinsy'!
+       222 0* 0.88333% (95.588%) ( 36%)  managed to take a                                                                                                            -------aabdghhiiilnssttty'!
+       223 0* 0.88319% (95.589%) ( 51%)  got taste                                                                                                                    -------aaaaabddeghhiiiklmnnstty'!
+       224 0* 0.88028% (95.599%) ( 66%)  somehow made this                                                                                                            aaaaabdegghiiklnnostttty'!
+       225 0* 0.87823% (95.599%) ( 47%)  told                                                                                                                         -------aaaaaabdeegghhiiikmnnsstttty'!
+       226 0* 1.32197% (95.622%) ( 37%)  told me                                                                                                                      -------aaaaaabdegghhiiiknnsstttty'!
+       227 0* 0.87674% (95.694%) ( 23%)  somehow managed to nail the                                                                                                  aaabdghiikssttty'!
+       228 0* 0.86987% (95.694%) ( 33%)  hit the nail so                                                                                                              -------aaaaabddeggikmnsttty'!
+       229 0* 0.86757% (95.699%) ( 30%)  managed to nail                                                                                                              -------aaabdeghhiiksstttty'!
+       230 0* 0.86497% (95.700%) ( 37%)  listed both                                                                                                                  -------aaaaaadegghiikmnnsttty'!
+       231 0* 0.86259% (95.707%) ( 46%)  got an                                                                                                                       -------aaaaabddeeghhiiiklmnsstttty'!
+       232 0* 0.85829% (95.792%) ( 75%)  taken that                                                                                                                   -------aaaabddegghiiilmnosstty'!
+       233 0* 0.83991% (95.798%) ( 73%)  somehow managed to say that this                                                                                             aabdegiiklnt'!
+       234 0* 1.09862% (95.798%) ( 49%)  somehow managed to say that this idea                                                                                        abgiklnt'!
+       235 0* 0.83834% (95.798%) ( 49%)  somehow managed to land                                                                                                      aaabeghhiiiksstttty'!
+       236 0* 0.83577% (95.798%) ( 40%)  told me that                                                                                                                 -------aaaaabdegghiiiknnsstty'!
+       237 0* 0.83206% (95.806%) ( 32%)  somehow managed to nail it                                                                                                   aaabdeghhikssttty'!
+       238 0* 0.82981% (95.806%) ( 45%)  set the                                                                                                                      -------aaaaaabddgghiiiklmnnosttty'!
+       239 0* 0.82123% (95.861%) ( 82%)  gotta admit that's an                                                                                                        -------aabdeeghiiklnsy!
+       240 0* 0.81585% (95.861%) ( 50%)  managed the                                                                                                                  -------aaaabdghiiiklnosstttty'!
+       241 0* 0.81393% (95.868%) ( 35%)  been my                                                                                                                      -------aaaaaaddgghhiiiklnossttttt'!
+       242 0* 0.81205% (95.934%) ( 53%)  somehow made both                                                                                                            aaaaadegghiiiklnnsstttty'!
+       243 0* 0.83326% (95.935%) ( 38%)  somehow made both things                                                                                                     aaaaadegiiklnsttty'!
+       244 0* 0.80939% (95.935%) ( 53%)  both made                                                                                                                    -------aaaaadegghiiiklnnsstttty'!
+       245 0* 0.80205% (95.950%) ( 46%)  been a                                                                                                                       -------aaaaaddgghhiiiklmnossttttty'!
+       246 0* 0.80033% (96.030%) ( 54%)  said the thing!                                                                                                              -------aaaaabdegiklmnosttty'
+       247 0* 0.79188% (96.031%) ( 71%)  somehow managed to stay                                                                                                      aaabdeghhiiiklnsttt'!
+       248 0* 0.78821% (96.031%) ( 70%)  hit it                                                                                                                       -------aaaaaabddeegghiklmnnossttty'!
+       249 0* 0.78769% (96.066%) ( 51%)  hit me                                                                                                                       -------aaaaaabddegghiiklnnosstttty'!
+       250 0* 0.78385% (96.129%) ( 43%)  somehow managed to be a                                                                                                      aaadghhiiiklnsstttty'!
+       251 0* 0.77837% (96.129%) ( 53%)  managed to say that and somehow                                                                                              abeghiiiklstt'!
+       252 0* 0.76034% (96.129%) ( 57%)  hit my                                                                                                                       -------aaaaaabddeegghiiklnnosstttt'!
+       253 0* 0.75924% (96.187%) ( 60%)  said the best thing a                                                                                                        -------aaaadgiklmnotty'!
+       254 0* 0.74980% (96.187%) ( 45%)  seen this                                                                                                                    -------aaaaaabddgghiiklmnotttty'!
+       255 0* 0.74784% (96.205%) ( 16%)  nailed that one!                                                                                                             -------aaaabdgghiikmssttty'
+       256 0* 0.73267% (96.207%) ( 51%)  somehow managed to say this in                                                                                               aaabdeghiklttt'!
+       257 0* 0.96820% (96.207%) ( 33%)  somehow managed to say this in the                                                                                           aaabdgikltt'!
+       258 0* 0.78597% (96.207%) ( 31%)  somehow managed to say this in a                                                                                             aabdeghiklttt'!
+       259 0* 0.73105% (96.207%) ( 67%)  said the same thing at                                                                                                       -------aaabdgiklnotty'!
+       260 0* 0.72733% (96.207%) ( 27%)  lost the                                                                                                                     -------aaaaaabddegghiiikmnnsttty'!
+       261 0* 0.71539% (96.246%) ( 45%)  said the best thing any                                                                                                      -------aaaadgiklmott'!
+       262 0* 0.71120% (96.246%) ( 14%)  somehow managed to say that and take                                                                                         bghiiilst'!
+       263 0* 0.70681% (96.246%) (  8%)  gotten inside                                                                                                                -------aaaaaabdghhiklmsttty'!
+       264 0* 1.68857% (96.247%) (  5%)  gotten inside my                                                                                                             -------aaaaaabdghhiklsttt'!
+       265 0* 0.70204% (96.253%) ( 19%)  gone                                                                                                                         -------aaaaaabddeghhiiiklmnssttttty'!
+       266 0* 0.94187% (96.402%) ( 24%)  gone and                                                                                                                     -------aaaaabdeghhiiiklmssttttty'!
+       267 0* 0.70068% (96.454%) ( 71%)  gotta admit it                                                                                                               -------aaaabdeeghhiklnnssty'!
+       268 0* 0.69650% (96.455%) ( 48%)  managed to hate                                                                                                              -------aaabdghiiiklnssttty'!
+       269 0* 0.69325% (96.456%) ( 50%)  missed the boat                                                                                                              -------aaaaadgghiiklnnttty'!
+       270 0* 0.68739% (96.458%) ( 31%)  taken me                                                                                                                     -------aaaaabddgghhiiilnosstttty'!
+       271 0* 0.68634% (96.479%) ( 51%)  got a deal                                                                                                                   -------aaaabdeghhiiikmnnsstttty'!
+       272 0* 0.68475% (96.485%) ( 48%)  said it again!                                                                                                               -------aaabdeeghhklmnostttty'
+       273 0* 0.67771% (96.488%) ( 81%)  somehow made that                                                                                                            aaaabdegghiiiklnnossttty'!
+       274 0* 0.67689% (96.488%) ( 77%)  gotta admit it'                                                                                                              -------aaaabdeeghhiklnnssty!
+       275 0* 1.01964% (96.488%) ( 76%)  gotta admit it's                                                                                                             -------aaaabdeeghhiklnnsty!
+       276 0* 0.67015% (96.488%) ( 34%)  talked some                                                                                                                  -------aaaaabdgghhiiinnstttty'!
+       277 0* 0.66557% (96.497%) ( 33%)  stolen my idea                                                                                                               -------aaaaabdgghhiiknstttt'!
+       278 0* 0.66358% (96.499%) ( 71%)  managed to stay                                                                                                              -------aaabdeghhiiiklnsttt'!
+       279 0* 0.66140% (96.500%) ( 20%)  gotten my                                                                                                                    -------aaaaaabddeghhiiiklnssttt'!
+       280 0* 0.66091% (96.526%) ( 73%)  had a                                                                                                                        -------aaaabdeegghiiiklmnnossttttty'!
+       281 0* 0.64118% (96.576%) ( 29%)  talked me into that!                                                                                                         -------aaaabdgghiinssty'
+       282 0* 0.63860% (96.576%) ( 58%)  somehow managed both                                                                                                         aaaadeghiiiklnsstttty'!
+       283 0* 0.62831% (96.576%) ( 42%)  got it made!                                                                                                                 -------aaaaabdeghhiiklnnssttty'
+       284 0* 0.61883% (96.583%) ( 16%)  stolen the                                                                                                                   -------aaaaaabddgghiiikmnsttty'!
+       285 0* 0.61231% (96.602%) ( 66%)  managed to say this                                                                                                          -------aaabdeghiiklnttt'!
+       286 0* 0.61011% (96.602%) ( 46%)  got a deal!                                                                                                                  -------aaaabdeghhiiikmnnsstttty'
+       287 0* 0.60702% (96.611%) ( 12%)  gotten the                                                                                                                   -------aaaaaabddghiiiklmnsstty'!
+       288 0* 0.60276% (96.632%) ( 25%)  somehow managed to sneak                                                                                                     aaabdghhiiilstttty'!
+       289 0* 0.71429% (96.632%) ( 49%)  somehow managed to sneak that                                                                                                aabdghiiilstty'!
+       290 0* 0.59336% (96.632%) ( 49%)  managed to land                                                                                                              -------aaabeghhiiiksstttty'!
+       291 0* 0.58869% (96.633%) ( 29%)  taken my idea                                                                                                                -------aaaabdgghhiilnosstttt'!
+       292 0* 1.31700% (96.634%) ( 21%)  taken my idea and                                                                                                            -------aaabgghhiilosstttt'!
+       293 0* 0.58412% (96.637%) ( 77%)  said things that make it                                                                                                     -------aaabdeglnoty'!
+       294 0* 0.58306% (96.637%) ( 12%)  somehow managed to say that and take this                                                                                    bgiil'!
+       295 0* 0.58145% (96.637%) ( 46%)  managed to somehow be                                                                                                        aaaadghhiiiklnsstttty'!
+       296 0* 0.57886% (96.638%) ( 58%)  got that last                                                                                                                -------aaaabddeeghiiikmnnsty'!
+       297 0* 0.57697% (96.640%) ( 44%)  got it nailed                                                                                                                -------aaaaabdeghhikmnssttty'!
+       298 0* 0.57646% (96.642%) ( 57%)  seen that                                                                                                                    -------aaaaabddgghiiiklmnosttty'!
+       299 0* 0.57628% (96.653%) ( 50%)  somehow managed the                                                                                                          aaaabdghiiiklnosstttty'!
+       300 0* 0.57618% (96.653%) ( 30%)  asked me to                                                                                                                  -------aaaaabdgghhiiilnnstttty'!
+       301 0* 0.57526% (96.666%) ( 52%)  got me beat                                                                                                                  -------aaaaaddghhiiiklnnssttty'!
+       302 0* 0.57023% (96.671%) ( 84%)  said the last                                                                                                                -------aaaabdegghiikmnnottty'!
+       303 0* 1.68621% (96.673%) ( 68%)  said the last thing                                                                                                          -------aaaabdegikmnotty'!
+       304 0* 0.56991% (96.673%) ( 63%)  said both!                                                                                                                   -------aaaaadeegghiiklmnnstttty'
+       305 0* 0.56836% (96.680%) ( 60%)  made things                                                                                                                  -------aaaaabdeghiiklnostttty'!
+       306 0* 0.56561% (96.683%) ( 52%)  made this so                                                                                                                 -------aaaaabdegghiiklnntttty'!
+       307 0* 0.56261% (96.688%) ( 79%)  made a list                                                                                                                  -------aaaabdegghhiiknnostttty'!
+       308 0* 0.56137% (96.692%) ( 54%)  somehow managed to hate this                                                                                                 aaabdgiiklnstty'!
+       309 0* 0.55149% (96.692%) ( 89%)  stated a                                                                                                                     -------aaaabdegghhiiiklmnnosttty'!
+       310 0* 0.54893% (96.703%) ( 59%)  stated both                                                                                                                  -------aaaaadegghiiiklmnnstty'!
+       311 0* 0.52500% (96.706%) ( 63%)  managed to take that                                                                                                         -------aabdghiiilnssty'!
+       312 0* 0.52377% (96.706%) ( 37%)  nailed it to                                                                                                                 -------aaaaabdegghhikmnssttty'!
+       313 0* 1.14327% (96.707%) ( 16%)  nailed it to the                                                                                                             -------aaaaabdgghikmnsstty'!
+       314 0* 0.51929% (96.712%) ( 37%)  met both                                                                                                                     -------aaaaaaddegghiiiklnnssttty'!
+       315 0* 0.51841% (96.730%) ( 48%)  somehow managed to think that                                                                                                aaabdegiilssty'!
+       316 0* 0.51612% (96.730%) ( 46%)  gotta be the                                                                                                                 -------aaaaaddghiiiklmnnsstty'!
+       317 0* 0.51125% (96.735%) ( 25%)  nailed it yet                                                                                                                -------aaaaabdgghhikmnossttt'!
+       318 0* 3.99241% (96.735%) (  7%)  nailed it yet again                                                                                                          -------aaabdghhkmossttt'!
+       319 0* 2.15188% (96.738%) (  7%)  nailed it yet again!                                                                                                         -------aaabdghhkmossttt'
+       320 0* 0.50660% (96.739%) ( 46%)  got that nailed!                                                                                                             -------aaaabdeghiikmnsstty'
+       321 0* 0.50573% (96.740%) ( 25%)  managed to sneak                                                                                                             -------aaabdghhiiilstttty'!
+       322 0* 0.49170% (96.741%) ( 17%)  somehow managed to sneak that last                                                                                           abdghiiity'!
+       323 0* 0.98211% (96.741%) ( 24%)  somehow managed to sneak that last bit                                                                                       adghiiy'!
+       324 0* 0.49008% (96.741%) ( 32%)  managed to nail it                                                                                                           -------aaabdeghhikssttty'!
+       325 0* 0.48852% (96.741%) ( 14%)  gone and made                                                                                                                -------aaaabghhiiiklssttttty'!
+       326 0* 0.48790% (96.747%) ( 40%)  taken my side                                                                                                                -------aaaaabdgghhiilnostttt'!
+       327 0* 0.48720% (96.748%) ( 75%)  hit a                                                                                                                        -------aaaaabddeegghiiklmnnosstttty'!
+       328 0* 0.48591% (96.783%) ( 80%)  somehow managed to stab                                                                                                      aaadeghhiiiklnsttty'!
+       329 0* 0.48443% (96.783%) ( 19%)  somehow managed to take an                                                                                                   aabdghhiiilssttty'!
+       330 0* 0.47966% (96.783%) ( 62%)  somehow managed to say that like                                                                                             aabdghiinstt'!
+       331 0* 1.41687% (96.783%) ( 60%)  somehow managed to say that like it                                                                                          aabdghinst'!
+       332 0* 3.68316% (96.783%) ( 65%)  somehow managed to say that like it'                                                                                         aabdghinst!
+       333 0* 10.94615% (96.783%) ( 73%)  somehow managed to say that like it's                                                                                        aabdghint!
+       334 0* 20.89968% (96.783%) ( 68%)  somehow managed to say that like it's a                                                                                      abdghint!
+       335 0* 411.43638% (96.783%) ( 78%)  somehow managed to say that like it's a bad                                                                                  ghint!

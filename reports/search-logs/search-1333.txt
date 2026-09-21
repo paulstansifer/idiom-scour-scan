@@ -17,7 +17,7 @@ Step     11,805 (remaining mass 0.021%): Next token is ' so', score is 187.84779
 Step     11,806 (remaining mass 0.021%): Next token is ' little', score is 1131643.98383% (93.888%, 100.000%, 44)
 ' has one man sucked on his fingers so much for so little' (1131643.98%)
 Search successful after 11,807 steps. Deepest node accessed: 0
-Search time: 465s.  (Non-ML: 36s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 28ms  Truncate: 0ms.
+Search time: 465s.  (Non-ML: 35s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 28ms  Truncate: 0ms.
 
          0 0* 605.51018% (1.724%) ( 63%) mind                                                                                                                          -------aacceeefhhhikllmnnooooorsssssttuu
          1 0* 210.55269% (73.901%) ( 63%)  mind                                                                                                                         -------aacceeefhhhikllmnnooooorsssssttuu

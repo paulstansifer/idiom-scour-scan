@@ -12,7 +12,7 @@ Step     18,641 (remaining mass 0.322%): Next token is ' I', score is 0.00262% (
 Step     18,642 (remaining mass 0.322%): Next token is ' was', score is 0.00041% (3.940%, 38.553%, 28)
 ' the best part is that's what I was ALREADY planning to do anyway' (43.08%)
 Search successful after 26,650 steps. Deepest node accessed: 0
-Search time: 1088s.  (Non-ML: 82s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 30ms  Truncate: 0ms.
+Search time: 1086s.  (Non-ML: 81s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 30ms  Truncate: 0ms.
 
          0 0* 47.76334% (81.432%) ( 44%)  that                                                                                                                         --------aaaaabdeehhinooprsssstttttwwwyy:'IAALREDY!
          1 0* 15.17020% (84.521%) ( 53%)  that'                                                                                                                        --------aaaaabdeehhinooprsssstttttwwwyy:IAALREDY!
