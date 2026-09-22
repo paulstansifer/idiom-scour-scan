@@ -7,7 +7,8 @@ reports/     - records of experiments and searches; some huge files
 runner/      - Dockerfile and related stuff intended for running on rented machines
 utils/       - currently just a tool for converting models to .gguf
 src/
-  main.rs    - entry point, and cost calibration
+  main.rs    - entry point
+  cost_cal.rs - cost estimation and practice searches
   corpus.rs  - minor tools for dealing with fixed data
   llm.rs     - llama.cpp interface; context management
   pool.rs    - letter pool management (and some word-level rule enforcement, too)
