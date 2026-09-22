@@ -1,76 +1,60 @@
 Wow! No wonder people like capitalism so much!!
-Step          0 (remaining mass 55.645%): Next token is ' Wow', score is 2.73136% (1.525%, 15.065%, 3)
-Step          0 (remaining mass 1.875%): Next token is '!', score is 1.98916% (37.652%, 21.491%, 4)
-Step          1 (remaining mass 1.158%): Next token is ' No', score is 0.01332% (0.235%, 25.054%, 6)
-Step         53 (remaining mass 0.177%): Next token is ' wonder', score is 0.15563% (72.010%, 21.345%, 12)
-Step         54 (remaining mass 0.176%): Next token is ' people', score is 0.30735% (5.251%, 49.096%, 18)
-Step         58 (remaining mass 0.176%): Next token is ' like', score is 0.23307% (11.021%, 26.201%, 22)
-Step         59 (remaining mass 0.176%): Next token is ' capitalism', score is 101.04619% (3.126%, 26.201%, 32)
-Step         60 (remaining mass 0.176%): Next token is ' so', score is 701.03016% (59.624%, 12.195%, 34)
-Step         61 (remaining mass 0.176%): Next token is ' much', score is 256864.92507% (99.128%, 100.000%, 38)
-' Wow! No wonder people like capitalism so much' (256864.93%)
-Search successful after 62 steps. Deepest node accessed: 0
-Search time: 2s.  (Non-ML: 0s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 30ms  Truncate: 0ms.
+Step          0 (remaining mass 57.098%): Next token is ' Wow', score is 2.00961% (1.122%, 15.065%, 3)
+Step          0 (remaining mass 1.532%): Next token is '!', score is 1.07451% (27.644%, 21.491%, 4)
+Step          1 (remaining mass 1.016%): Next token is ' No', score is 0.00549% (0.179%, 25.054%, 6)
+Step         35 (remaining mass 0.071%): Next token is ' wonder', score is 0.01152% (12.932%, 21.345%, 12)
+Step         36 (remaining mass 0.071%): Next token is ' people', score is 0.04340% (10.020%, 49.096%, 18)
+Step         37 (remaining mass 0.071%): Next token is ' like', score is 0.00783% (2.622%, 26.201%, 22)
+Step         43 (remaining mass 0.071%): Next token is ' capitalism', score is 0.13820% (0.127%, 26.201%, 32)
+Step         44 (remaining mass 0.071%): Next token is ' so', score is 0.31605% (19.654%, 12.195%, 34)
+Step         45 (remaining mass 0.071%): Next token is ' much', score is 114.90204% (98.357%, 100.000%, 38)
+' Wow! No wonder people like capitalism so much' (114.90%)
+Search successful after 46 steps. Deepest node accessed: 0
+Search time: 1s.  (Non-ML: 0s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 13ms  Truncate: 0ms.
 
-         0 0* 2.73136% (97.405%) ( 15%)  Wow                                                                                                                          ----------cdeeeehikllmnoooopprsuw!!!N
-         1 0* 1.98916% (98.328%) ( 21%)  Wow!                                                                                                                         ----------cdeeeehikllmnoooopprsuw!!N
-         2 0* 0.36187% (98.900%) ( 14%)  No                                                                                                                           ----------cdeeeehikllmnoooopprsuwwW!!!
-         3 0* 0.30536% (99.178%) ( 17%)  No wonder                                                                                                                    ----------ceeehikllmoooppsuwW!!!
-         4 0* 0.80035% (99.192%) ( 17%)  No wonder capitalism                                                                                                         ceeehikllmoooppsuwW!!!
-         5 0* 0.84005% (99.192%) (  2%)  No wonder capitalism is                                                                                                      ceeehkllmoooppuwW!!!
-         6 0* 0.34058% (99.192%) ( 13%)  No wonder capitalism keeps                                                                                                   cehillmooopuwW!!!
-         7 0* 0.31365% (99.192%) ( 30%)  No wonder people                                                                                                             ----------cehiklmoosuwW!!!
-         8 0* 0.22340% (99.192%) ( 11%)  No wonder people like                                                                                                        ----------chmoosuwW!!!
-         9 0* 13.57977% (99.192%) ( 11%)  No wonder people like capitalism                                                                                             chmoosuwW!!!
-        10 0* 58.66052% (99.192%) (  5%)  No wonder people like capitalism so                                                                                          chmouwW!!!
-        11 0* 11.52739% (99.192%) ( 21%)  No wonder people like capitalism!                                                                                            chmoosuwW!!
-        12 0* 6.23714% (99.192%) ( 37%)  No wonder people like capitalism!!                                                                                           chmoosuwW!
-        13 0* 0.34245% (99.192%) ( 12%)  No wonder people like capitalism so!                                                                                         chmouwW!!
-        14 0* 0.24587% (99.192%) (  8%)  No wonder people like capitalism so mu                                                                                       chowW!!!
-        15 0* 0.14671% (99.192%) ( 28%)  Wow!!                                                                                                                        ----------cdeeeehikllmnoooopprsuw!N
-        16 0* 0.13665% (99.215%) (  7%)  W                                                                                                                            ----------cdeeeehikllmnooooopprsuww!!!N
-        17 0* 0.10073% (99.471%) ( 19%)  wow                                                                                                                          ----------cdeeeehikllmnoooopprsuW!!!N
-        18 0* 0.09661% (99.512%) (  9%)  capitalism                                                                                                                   cdeeeehikllmnooooopprsuwwW!!!N
-        19 0* 0.08320% (99.513%) ( 20%)  woo                                                                                                                          ----------cdeeeehikllmnooopprsuwW!!!N
-        20 0* 0.07269% (99.539%) ( 26%)  No wonder people like capitalism! Wow                                                                                        chmosu!!
-        21 0* 0.15816% (99.539%) ( 45%)  No wonder people like capitalism! Wow!                                                                                       chmosu!
-        22 0* 0.06773% (99.539%) ( 15%)  Wow capitalism                                                                                                               cdeeeehikllmnoooopprsuw!!!N
-        23 0* 0.06072% (99.539%) (  6%)  Wow capitalism sure                                                                                                          cdeeehikllmnooooppw!!!N
-        24 0* 0.06066% (99.539%) ( 26%)  No wonder people like capitalism so!!                                                                                        chmouwW!
-        25 0* 0.05713% (99.539%) (  3%)  Wow capitalism is                                                                                                            cdeeeehkllmnooooppruw!!!N
-        26 0* 0.05552% (99.539%) (  1%)  capitalism is                                                                                                                cdeeeehkllmnoooooppruwwW!!!N
-        27 0* 0.04792% (99.539%) (  8%)  No more                                                                                                                      ----------cdeeehikllnoooppsuwwW!!!
-        28 0* 0.04679% (99.547%) ( 10%)  N                                                                                                                            ----------cdeeeehikllmnooooopprsuwwW!!!
-        29 0* 0.04568% (99.627%) ( 27%)  woo!                                                                                                                         ----------cdeeeehikllmnooopprsuwW!!N
-        30 0* 0.04342% (99.638%) ( 59%)  No wonder people like capitalism! Wow!!                                                                                      chmosu
-        31 0* 0.03863% (99.638%) ( 18%)  No!                                                                                                                          ----------cdeeeehikllmnoooopprsuwwW!!
-        32 0* 0.02987% (99.658%) (  5%)  No one                                                                                                                       ----------cdeeehikllmooopprsuwwW!!!
-        33 0* 0.03067% (99.664%) (  5%)  No one will                                                                                                                  ----------cdeeehkmooopprsuwW!!!
-        34 0* 0.02661% (99.665%) ( 19%)  wow capitalism                                                                                                               cdeeeehikllmnoooopprsuW!!!N
-        35 0* 0.02532% (99.665%) (  5%)  wow capitalism is                                                                                                            cdeeeehkllmnooooppruW!!!N
-        36 0* 0.02137% (99.665%) (  8%)  or                                                                                                                           ----------cdeeeehikllmnooooppsuwwW!!!N
-        37 0* 0.02059% (99.687%) ( 12%)  o                                                                                                                            ----------cdeeeehikllmnoooopprsuwwW!!!N
-        38 0* 0.01935% (99.718%) ( 22%)  wow!                                                                                                                         ----------cdeeeehikllmnoooopprsuW!!N
-        39 0* 0.01891% (99.723%) (  8%)  wow capitalism sure                                                                                                          cdeeehikllmnooooppW!!!N
-        40 0* 0.01776% (99.723%) ( 15%)  No wonder we                                                                                                                 ----------ceehikllmoooppsuW!!!
-        41 0* 0.01730% (99.723%) (  3%)  capitalism rules                                                                                                             cdeeehiklmnoooooppwwW!!!N
-        42 0* 0.01710% (99.723%) ( 18%)  wo                                                                                                                           ----------cdeeeehikllmnoooopprsuwW!!!N
-        43 0* 0.01696% (99.737%) (  4%)  No wonder capitalism is cool                                                                                                 eeehklmoppuwW!!!
-        44 0* 0.02406% (99.737%) (  8%)  No wonder capitalism is cool!                                                                                                eeehklmoppuwW!!
-        45 0* 0.01611% (99.737%) (  4%)  No need                                                                                                                      ----------ceehikllmoooopprsuwwW!!!
-        46 0* 0.01569% (99.740%) ( 22%)  No one could                                                                                                                 ----------eeehiklmoopprswwW!!!
-        47 0* 0.01561% (99.741%) ( 35%)  Wow people                                                                                                                   ----------cdeehiklmnooorsuw!!!N
-        48 0* 0.01528% (99.741%) ( 10%)  No wonder capitalism will                                                                                                    ceeehkmoooppsuW!!!
-        49 0* 0.01505% (99.741%) (  3%)  capitalism sure                                                                                                              cdeeehikllmnoooooppwwW!!!N
-        50 0* 0.01431% (99.741%) ( 15%)  woo woo                                                                                                                      ----------cdeeeehikllmnopprsuW!!!N
-        51 0* 0.01386% (99.742%) (  9%)                                                                                                                               ----------cdeeeehikllmnooooopprsuwwW!!!N
-        52 0* 0.01385% (99.782%) (  9%)  No wonder people like capitalism so m                                                                                        chouwW!!!
-        53 0* 0.01332% (99.782%) ( 25%)  Wow! No                                                                                                                      ----------cdeeeehikllmnooopprsuw!!
-        54 0* 0.15563% (99.782%) ( 21%)  Wow! No wonder                                                                                                               ----------ceeehikllmooppsu!!
-        55 0* 0.47497% (99.783%) ( 21%)  Wow! No wonder capitalism                                                                                                    ceeehikllmooppsu!!
-        56 0* 0.77404% (99.783%) (  4%)  Wow! No wonder capitalism is                                                                                                 ceeehkllmooppu!!
-        57 0* 0.61910% (99.783%) ( 30%)  Wow! No wonder capitalism keeps                                                                                              cehillmoopu!!
-        58 0* 0.30735% (99.783%) ( 49%)  Wow! No wonder people                                                                                                        ----------cehiklmosu!!
-        59 0* 0.23307% (99.783%) ( 26%)  Wow! No wonder people like                                                                                                   ----------chmosu!!
-        60 0* 101.04619% (99.783%) ( 26%)  Wow! No wonder people like capitalism                                                                                        chmosu!!
-        61 0* 701.03016% (99.783%) ( 12%)  Wow! No wonder people like capitalism so                                                                                     chmu!!
+         0 0* 2.00961% (97.908%) ( 15%)  Wow                                                                                                                          ----------cdeeeehikllmnoooopprsuw!!!N
+         1 0* 1.07451% (98.696%) ( 21%)  Wow!                                                                                                                         ----------cdeeeehikllmnoooopprsuw!!N
+         2 0* 0.67536% (99.005%) ( 14%)  No                                                                                                                           ----------cdeeeehikllmnoooopprsuwwW!!!
+         3 0* 0.14677% (99.547%) ( 28%)  Wow!!                                                                                                                        ----------cdeeeehikllmnoooopprsuw!N
+         4 0* 0.14475% (99.569%) ( 18%)  No!                                                                                                                          ----------cdeeeehikllmnoooopprsuwwW!!
+         5 0* 0.06019% (99.644%) ( 17%)  No wonder                                                                                                                    ----------ceeehikllmoooppsuwW!!!
+         6 0* 0.10840% (99.646%) ( 30%)  No wonder people                                                                                                             ----------cehiklmoosuwW!!!
+         7 0* 0.06827% (99.646%) ( 17%)  No wonder capitalism                                                                                                         ceeehikllmoooppsuwW!!!
+         8 0* 0.07551% (99.646%) (  2%)  No wonder capitalism is                                                                                                      ceeehkllmoooppuwW!!!
+         9 0* 0.05251% (99.646%) (  7%)  W                                                                                                                            ----------cdeeeehikllmnooooopprsuww!!!N
+        10 0* 0.02839% (99.745%) ( 10%)  N                                                                                                                            ----------cdeeeehikllmnooooopprsuwwW!!!
+        11 0* 0.02669% (99.793%) ( 19%)  wow                                                                                                                          ----------cdeeeehikllmnoooopprsuW!!!N
+        12 0* 0.02170% (99.805%) ( 13%)  No wonder capitalism keeps                                                                                                   cehillmooopuwW!!!
+        13 0* 0.01859% (99.805%) ( 11%)  No wonder people like                                                                                                        ----------chmoosuwW!!!
+        14 0* 0.04842% (99.805%) ( 11%)  No wonder people like capitalism                                                                                             chmoosuwW!!!
+        15 0* 0.06914% (99.805%) (  5%)  No wonder people like capitalism so                                                                                          chmouwW!!!
+        16 0* 0.05224% (99.805%) ( 21%)  No wonder people like capitalism!                                                                                            chmoosuwW!!
+        17 0* 0.03825% (99.805%) ( 37%)  No wonder people like capitalism!!                                                                                           chmoosuwW!
+        18 0* 0.01600% (99.805%) (  4%)  No need                                                                                                                      ----------ceehikllmoooopprsuwwW!!!
+        19 0* 0.01556% (99.808%) ( 11%)  well                                                                                                                         ----------cdeeehikmnooooopprsuwW!!!N
+        20 0* 0.01541% (99.814%) ( 12%)  o                                                                                                                            ----------cdeeeehikllmnoooopprsuwwW!!!N
+        21 0* 0.01222% (99.836%) (  9%)  capitalism                                                                                                                   cdeeeehikllmnooooopprsuwwW!!!N
+        22 0* 0.01110% (99.836%) (  6%)  No wonder capitalism keeps me                                                                                                chillooopuwW!!!
+        23 0* 0.02123% (99.836%) ( 13%)  No wonder capitalism keeps me up                                                                                             chillooowW!!!
+        24 0* 0.01096% (99.836%) (  9%)                                                                                                                               ----------cdeeeehikllmnooooopprsuwwW!!!N
+        25 0* 0.01030% (99.867%) (  4%)  No wonder capitalism is cool                                                                                                 eeehklmoppuwW!!!
+        26 0* 0.00965% (99.867%) ( 20%)  woo                                                                                                                          ----------cdeeeehikllmnooopprsuwW!!!N
+        27 0* 0.00956% (99.870%) (  5%)  No second                                                                                                                    ----------eeehikllmoooppruwwW!!!
+        28 0* 0.00944% (99.871%) ( 15%)  No wonder we                                                                                                                 ----------ceehikllmoooppsuW!!!
+        29 0* 0.00887% (99.871%) (  5%)  No one                                                                                                                       ----------cdeeehikllmooopprsuwwW!!!
+        30 0* 0.01317% (99.873%) (  5%)  No one will                                                                                                                  ----------cdeeehkmooopprsuwW!!!
+        31 0* 0.00802% (99.873%) (  8%)  or                                                                                                                           ----------cdeeeehikllmnooooppsuwwW!!!N
+        32 0* 0.00578% (99.882%) ( 13%)  No words                                                                                                                     ----------ceeeehikllmnoooppuwW!!!
+        33 0* 0.00565% (99.882%) ( 12%)  um                                                                                                                           ----------cdeeeehikllnooooopprswwW!!!N
+        34 0* 0.00552% (99.888%) ( 20%)  No one would                                                                                                                 ----------ceeehiklmoopprswW!!!
+        35 0* 0.00549% (99.888%) ( 25%)  Wow! No                                                                                                                      ----------cdeeeehikllmnooopprsuw!!
+        36 0* 0.01152% (99.888%) ( 21%)  Wow! No wonder                                                                                                               ----------ceeehikllmooppsu!!
+        37 0* 0.04340% (99.888%) ( 49%)  Wow! No wonder people                                                                                                        ----------cehiklmosu!!
+        38 0* 0.01461% (99.888%) ( 21%)  Wow! No wonder capitalism                                                                                                    ceeehikllmooppsu!!
+        39 0* 0.02571% (99.888%) (  4%)  Wow! No wonder capitalism is                                                                                                 ceeehkllmooppu!!
+        40 0* 0.01531% (99.888%) ( 30%)  Wow! No wonder capitalism keeps                                                                                              cehillmoopu!!
+        41 0* 0.00878% (99.888%) ( 14%)  Wow! No wonder capitalism keeps me                                                                                           chilloopu!!
+        42 0* 0.01985% (99.888%) ( 25%)  Wow! No wonder capitalism keeps me up                                                                                        chilloo!!
+        43 0* 0.00783% (99.888%) ( 26%)  Wow! No wonder people like                                                                                                   ----------chmosu!!
+        44 0* 0.13820% (99.888%) ( 26%)  Wow! No wonder people like capitalism                                                                                        chmosu!!
+        45 0* 0.31605% (99.888%) ( 12%)  Wow! No wonder people like capitalism so                                                                                     chmu!!

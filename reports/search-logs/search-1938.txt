@@ -1,155 +1,365 @@
 has an analogy been so accurate and personally damaging
-Step          0 (remaining mass 26.765%): Next token is ' has', score is 0.24250% (0.196%, 5.015%, 3)
-Step         23 (remaining mass 3.529%): Next token is ' an', score is 0.05602% (6.671%, 13.986%, 5)
-Step        133 (remaining mass 1.874%): Next token is ' analogy', score is 1.99116% (74.602%, 34.343%, 12)
-Step        134 (remaining mass 1.872%): Next token is ' been', score is 4.83017% (42.057%, 26.868%, 16)
-Step        135 (remaining mass 1.868%): Next token is ' so', score is 2.53267% (28.142%, 11.770%, 18)
-Step        137 (remaining mass 1.865%): Next token is ' accurate', score is 26.74140% (7.090%, 48.077%, 26)
-Step        138 (remaining mass 1.864%): Next token is ' and', score is 22.69570% (11.393%, 69.175%, 29)
-Step        139 (remaining mass 1.864%): Next token is ' personally', score is 63.23073% (0.028%, 69.175%, 39)
-Step        140 (remaining mass 1.864%): Next token is ' damaging', score is 152715.35518% (3.535%, 100.000%, 47)
-' has an analogy been so accurate and personally damaging' (152715.36%)
-Search successful after 141 steps. Deepest node accessed: 0
-Search time: 5s.  (Non-ML: 1s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 27ms  Truncate: 0ms.
+Step          0 (remaining mass 28.563%): Next token is ' has', score is 0.14433% (0.116%, 5.015%, 3)
+Step         24 (remaining mass 3.081%): Next token is ' an', score is 0.01961% (3.924%, 13.986%, 5)
+Step        305 (remaining mass 1.704%): Next token is ' analogy', score is 0.16968% (18.160%, 34.343%, 12)
+Step        306 (remaining mass 1.701%): Next token is ' been', score is 0.06452% (6.593%, 26.868%, 16)
+Step        308 (remaining mass 1.700%): Next token is ' so', score is 0.01769% (14.717%, 11.770%, 18)
+Step        347 (remaining mass 1.637%): Next token is ' accurate', score is 0.03251% (1.234%, 48.077%, 26)
+Step        348 (remaining mass 1.637%): Next token is ' and', score is 0.02093% (8.643%, 69.175%, 29)
+Step        349 (remaining mass 1.637%): Next token is ' personally', score is 0.03635% (0.018%, 69.175%, 39)
+Step        350 (remaining mass 1.637%): Next token is ' damaging', score is 21.14221% (0.851%, 100.000%, 47)
+' has an analogy been so accurate and personally damaging' (21.14%)
+Search successful after 351 steps. Deepest node accessed: 0
+Search time: 9s.  (Non-ML: 3s)  Per-step times: Score: 8ms  Advance: 0ms  Predict: 10ms  Truncate: 0ms.
 
-         0 0* 6.55757% (90.197%) (  3%) mind                                                                                                                          ----------aaaaaaaaabccdeeeggghlnnnnoorsstuy
-         1 0* 2.47937% (93.586%) (  3%)  mind                                                                                                                         ----------aaaaaaaaabccdeeeggghlnnnnoorsstuy
-         2 0* 0.73432% (94.872%) (  4%)  said                                                                                                                         ----------aaaaaaaabccdeeeggghlmnnnnnoorstuy
-         3 0* 0.64866% (95.057%) (  2%) mind you                                                                                                                      ----------aaaaaaaaabccdeeeggghlnnnnorsst
-         4 0* 0.58728% (95.144%) ( 10%)  said a                                                                                                                       ----------aaaaaaabccdeeeggghlmnnnnnoorstuy
-         5 0* 0.44341% (95.244%) (  3%)  let                                                                                                                          ----------aaaaaaaaabccddeeggghimnnnnnoorssuy
-         6 0* 0.60215% (95.367%) (  2%)  let me                                                                                                                       ----------aaaaaaaaabccddeggghinnnnnoorssuy
-         7 0* 0.49940% (95.527%) (  2%)  let me hear                                                                                                                  ----------aaaaaaaabccddggginnnnnoossuy
-         8 0* 1.03361% (95.539%) (  1%)  let me hear you                                                                                                              ----------aaaaaaaabccddggginnnnnoss
-         9 0* 0.43657% (95.552%) (  1%)  mentioned                                                                                                                    ----------aaaaaaaaabccdeggghlnnnorssuy
-        10 0* 0.35314% (95.574%) ( 19%)  again                                                                                                                        ----------aaaaaaabccddeeegghlmnnnnoorsstuy
-        11 0* 0.35124% (95.643%) ( 29%)  said a man                                                                                                                   ----------aaaaaabccdeeeggghlnnnnoorstuy
-        12 0* 0.34757% (95.655%) (  1%) mentioned                                                                                                                     ----------aaaaaaaaabccdeggghlnnnorssuy
-        13 0* 0.33777% (95.673%) ( 12%)  said a sad                                                                                                                   ----------aaaaaabcceeeggghlmnnnnnoortuy
-        14 0* 0.32449% (95.692%) (  4%)  say                                                                                                                          ----------aaaaaaaabccddeeeggghilmnnnnnoorstu
-        15 0* 0.28138% (95.923%) (  2%)  the                                                                                                                          ----------aaaaaaaaabccddeegggilmnnnnnoorssuy
-        16 0* 1.19264% (95.987%) (  0%)  the less                                                                                                                     ----------aaaaaaaaabccddegggimnnnnnooruy
-        17 0* 0.27727% (96.149%) (  0%)  the less you                                                                                                                 ----------aaaaaaaaabccddegggimnnnnnor
-        18 0* 0.26748% (96.158%) (  1%) mind the                                                                                                                      ----------aaaaaaaaabccdeeggglnnnnoorssuy
-        19 0* 0.73759% (96.189%) (  4%) mind the analogy                                                                                                              ----------aaaaaaabccdeeggnnnorssu
-        20 0* 0.33401% (96.192%) ( 10%) mind the language                                                                                                             ----------aaaaaaabccdegnnnoorssy
-        21 0* 0.25228% (96.193%) (  2%)  did                                                                                                                          ----------aaaaaaaaabcceeeggghlmnnnnnoorsstuy
-        22 0* 0.24890% (96.376%) (  4%)  said a more                                                                                                                  ----------aaaaaaabccdeeggghlnnnnnostuy
-        23 0* 0.24250% (96.388%) (  5%)  has                                                                                                                          ----------aaaaaaaabccddeeegggilmnnnnnoorstuy
-        24 0* 0.36005% (96.487%) (  6%)  has anyone                                                                                                                   ----------aaaaaaabccddeegggilmnnnorstu
-        25 0* 0.68900% (96.499%) (  1%)  has anyone described                                                                                                         ----------aaaaaaacggglmnnnotu
-        26 0* 0.23409% (96.500%) (  2%)  mind you                                                                                                                     ----------aaaaaaaaabccdeeeggghlnnnnorsst
-        27 0* 0.20952% (96.531%) (  3%)  use                                                                                                                          ----------aaaaaaaaabccddeeggghilmnnnnnoorsty
-        28 0* 0.20129% (96.633%) (  1%)  let anyone                                                                                                                   ----------aaaaaaaabccddeggghimnnnorssu
-        29 0* 0.16919% (96.642%) (  2%)  you                                                                                                                          ----------aaaaaaaaabccddeeeggghilmnnnnnorsst
-        30 0* 0.16650% (96.764%) (  3%)  use analogies                                                                                                                ----------aaaaaaabccddegghmnnnnorty
-        31 0* 0.16578% (96.766%) (  3%)  said a sentence                                                                                                              ----------aaaaaaabcdggghlmnnnooruy
-        32 0* 0.16441% (96.767%) (  4%)  in                                                                                                                           ----------aaaaaaaaabccddeeeggghlmnnnnoorsstuy
-        33 0* 0.17090% (96.797%) (  9%)  in a                                                                                                                         ----------aaaaaaaabccddeeeggghlmnnnnoorsstuy
-        34 0* 0.16190% (96.913%) (  3%)  buy                                                                                                                          ----------aaaaaaaaaccddeeeggghilmnnnnnoorsst
-        35 0* 0.19984% (96.975%) (  2%)  buy another                                                                                                                  ----------aaaaaaaaccddeegggilmnnnnoss
-        36 0* 0.15909% (96.980%) (  4%)  said anyone                                                                                                                  ----------aaaaaaabccdeeggghlmnnnorstu
-        37 0* 0.15449% (96.985%) (  0%)  say something                                                                                                                ----------aaaaaaaabccddeegglnnnnoru
-        38 0* 0.15443% (96.987%) (  7%)  in a thousand                                                                                                                ----------aaaaaaabccdeeeggglmnnnorsy
-        39 0* 1.12936% (96.987%) (  3%)  in a thousand years                                                                                                          ----------aaaaaabccdeeggglmnnno
-        40 0* 0.15223% (96.989%) (  1%)  use the                                                                                                                      ----------aaaaaaaaabccddegggilmnnnnnoorsy
-        41 0* 0.15180% (97.022%) (  3%)  use the analogy                                                                                                              ----------aaaaaaabccddeggimnnnnors
-        42 0* 0.14557% (97.023%) (  4%)  heard                                                                                                                        ----------aaaaaaaabccdeegggilmnnnnnoosstuy
-        43 0* 0.14156% (97.058%) (  2%)  is                                                                                                                           ----------aaaaaaaaabccddeeeggghlmnnnnnoorstuy
-        44 0* 0.14000% (97.165%) (  0%)  let me hear you diss                                                                                                         ----------aaaaaaaabccdgggnnnnno
-        45 0* 0.13133% (97.166%) (  6%)  are                                                                                                                          ----------aaaaaaaabccddeeggghilmnnnnnoosstuy
-        46 0* 0.17471% (97.195%) (  1%)  are they                                                                                                                     ----------aaaaaaaabccddegggilmnnnnnoossu
-        47 0* 0.13083% (97.217%) (  3%)  do                                                                                                                           ----------aaaaaaaaabccdeeeggghilmnnnnnorsstuy
-        48 0* 0.13034% (97.347%) (  1%)  mind the                                                                                                                     ----------aaaaaaaaabccdeeggglnnnnoorssuy
-        49 0* 0.53168% (97.361%) (  4%)  mind the analogy                                                                                                             ----------aaaaaaabccdeeggnnnorssu
-        50 0* 0.13518% (97.364%) ( 10%)  mind the language                                                                                                            ----------aaaaaaabccdegnnnoorssy
-        51 0* 0.12441% (97.364%) (  4%)  under                                                                                                                        ----------aaaaaaaaabccdeeggghilmnnnnoossty
-        52 0* 0.30829% (97.380%) (  6%)  under any                                                                                                                    ----------aaaaaaaabccdeeggghilmnnnoosst
-        53 0* 0.12324% (97.403%) (  3%)  has anyone been                                                                                                              ----------aaaaaaaccddgggilmnnorstu
-        54 0* 0.11156% (97.404%) (  1%) mindless                                                                                                                      ----------aaaaaaaaabccdeeggghnnnnoortuy
-        55 0* 0.11126% (97.413%) (  2%) the                                                                                                                           ----------aaaaaaaaabccddeegggilmnnnnnoorssuy
-        56 0* 0.35865% (97.456%) (  0%) the less                                                                                                                      ----------aaaaaaaaabccddegggimnnnnnooruy
-        57 0* 0.11102% (97.506%) ( 17%)  can                                                                                                                          ----------aaaaaaaabcddeeeggghilmnnnnoorsstuy
-        58 0* 0.11076% (97.538%) ( 19%) again                                                                                                                         ----------aaaaaaabccddeeegghlmnnnnoorsstuy
-        59 0* 0.11063% (97.560%) (  8%)  had                                                                                                                          ----------aaaaaaaabccdeeegggilmnnnnnoorsstuy
-        60 0* 0.10539% (97.594%) ( 11%)  has anyone made                                                                                                              ----------aaaaaabccdegggilnnnorstu
-        61 0* 0.10343% (97.594%) (  0%)  is there                                                                                                                     ----------aaaaaaaaabccddeggglmnnnnnoosuy
-        62 0* 0.10244% (97.602%) ( 21%)  are languages                                                                                                                ----------aaaaaabccddeghimnnnnoosty
-        63 0* 0.10172% (97.603%) (  3%)  are you                                                                                                                      ----------aaaaaaaabccddeeggghilmnnnnnosst
-        64 0* 0.18880% (97.617%) (  1%)  are you going                                                                                                                ----------aaaaaaaabccddeeghlmnnnnsst
-        65 0* 0.10070% (97.621%) (  5%)  has anyone said                                                                                                              ----------aaaaaabccdeeggglmnnnortu
-        66 0* 0.09508% (97.621%) (  2%)  did anyone                                                                                                                   ----------aaaaaaaabcceeggghlmnnnorsstu
-        67 0* 0.09321% (97.626%) (  6%)  because                                                                                                                      ----------aaaaaaaacddeggghilmnnnnnoorsty
-        68 0* 0.09313% (97.634%) (  1%)  use this                                                                                                                     ----------aaaaaaaaabccddeeggglmnnnnnoory
-        69 0* 2.05934% (97.638%) (  2%)  use this analogy                                                                                                             ----------aaaaaaabccddeeggmnnnnor
-        70 0* 0.10821% (97.648%) (  1%)  use this analogy on                                                                                                          ----------aaaaaaabccddeeggmnnnr
-        71 0* 0.27653% (97.648%) (  1%)  use this analogy on me                                                                                                       ----------aaaaaaabccddeggnnnr
-        72 0* 0.09296% (97.648%) (  2%)  in my                                                                                                                        ----------aaaaaaaaabccddeeeggghlnnnnoorsstu
-        73 0* 0.09191% (97.699%) (  1%)  has anyone been so                                                                                                           ----------aaaaaaaccddgggilmnnrtu
-        74 0* 0.09074% (97.699%) ( 13%)  has a                                                                                                                        ----------aaaaaaabccddeeegggilmnnnnnoorstuy
-        75 0* 0.11900% (97.723%) ( 57%)  has a language                                                                                                               ----------aaaaabccddeegimnnnnoorsty
-        76 0* 0.25776% (97.723%) ( 42%)  has a language been                                                                                                          ----------aaaaaccddgimnnnoorsty
-        77 0* 0.19778% (97.723%) ( 26%)  has a language been so                                                                                                       ----------aaaaaccddgimnnnorty
-        78 0* 0.11887% (97.723%) ( 26%)  has a language been so personally                                                                                            aaaaaccddgimnnnorty
-        79 0* 0.08894% (97.723%) (  0%)  described                                                                                                                    ----------aaaaaaaaaceggghlmnnnnnoostuy
-        80 0* 0.08747% (97.726%) (  4%) said                                                                                                                          ----------aaaaaaaabccdeeeggghlmnnnnnoorstuy
-        81 0* 0.08659% (97.751%) ( 18%)  had a                                                                                                                        ----------aaaaaaabccdeeegggilmnnnnnoorsstuy
-        82 0* 0.08567% (97.772%) ( 10%)  use the analogy again                                                                                                        ----------aaaaabccddegmnnnors
-        83 0* 0.08525% (97.772%) ( 30%)  abandon                                                                                                                      ----------aaaaaaaccdeeeggghilmnnnorsstuy
-        84 0* 0.08378% (97.776%) ( 13%)  gonna                                                                                                                        ----------aaaaaaaabccddeeegghilmnnnorsstuy
-        85 0* 0.08286% (97.789%) ( 25%)  has anyone made a                                                                                                            ----------aaaaabccdegggilnnnorstu
-        86 0* 0.08277% (97.789%) (  1%)  has someone                                                                                                                  ----------aaaaaaaabccddegggilnnnnrtuy
-        87 0* 0.08271% (97.792%) ( 53%)  has a language been so personally and                                                                                        aaaaccdgimnnorty
-        88 0* 0.08271% (97.792%) (  1%)  did you                                                                                                                      ----------aaaaaaaaabcceeeggghlmnnnnnorsst
-        89 0* 0.07889% (97.809%) (  1%)  describe                                                                                                                     ----------aaaaaaaaacdeggghlmnnnnnoostuy
-        90 0* 0.07777% (97.811%) (  5%) mind the analogy because                                                                                                      ----------aaaaaacdggnnnors
-        91 0* 0.07759% (97.811%) (  5%) mind about                                                                                                                    ----------aaaaaaaaccdeeeggghlnnnnorssy
-        92 0* 0.07732% (97.815%) (  1%)  listen                                                                                                                       ----------aaaaaaaaabccddeeggghmnnnnoorsuy
-        93 0* 0.07585% (97.832%) (  1%)  mention                                                                                                                      ----------aaaaaaaaabccddeeggghlnnnorssuy
-        94 0* 0.07418% (97.843%) (  1%)  say the                                                                                                                      ----------aaaaaaaabccddeegggilmnnnnnoorsu
-        95 0* 0.07173% (97.858%) (  7%)  are you gonna                                                                                                                ----------aaaaaaabccddeegghilmnnnsst
-        96 0* 0.07043% (97.859%) (  0%)  describe my                                                                                                                  ----------aaaaaaaaacdeggghlnnnnnoostu
-        97 0* 1.83021% (97.861%) (  1%)  describe my languages                                                                                                        ----------aaaaaaacdghnnnnoot
-        98 0* 0.38722% (97.861%) (  1%)  describe my languages to                                                                                                     ----------aaaaaaacdghnnnno
-        99 0* 0.13356% (97.861%) (  2%)  describe my language                                                                                                         ----------aaaaaaacdghnnnnoost
-       100 0* 0.07810% (97.861%) (  3%)  describe my language as                                                                                                      ----------aaaaaacdghnnnnoot
-       101 0* 0.07035% (97.861%) (  2%)  describe languages                                                                                                           ----------aaaaaaacdghmnnnnooty
-       102 0* 0.06985% (97.861%) (  2%)  said anyone about                                                                                                            ----------aaaaaaccdeeggghlmnnnrs
-       103 0* 0.06951% (97.862%) (  2%)  get                                                                                                                          ----------aaaaaaaaabccddeegghilmnnnnnoorssuy
-       104 0* 0.06949% (97.901%) (  3%) mind because                                                                                                                  ----------aaaaaaaacdeggghlnnnnoorsty
-       105 0* 0.06772% (97.902%) ( 32%)  has language                                                                                                                 ----------aaaaaabccddeegimnnnnoorsty
-       106 0* 0.18910% (97.902%) ( 20%)  has language been                                                                                                            ----------aaaaaaccddgimnnnoorsty
-       107 0* 0.18620% (97.902%) ( 12%)  has language been so                                                                                                         ----------aaaaaaccddgimnnnorty
-       108 0* 0.20283% (97.902%) ( 12%)  has language been so personally                                                                                              aaaaaaccddgimnnnorty
-       109 0* 0.09000% (97.902%) ( 27%)  has language been so personally and                                                                                          aaaaaccdgimnnorty
-       110 0* 0.06772% (97.902%) (  3%)  said such                                                                                                                    ----------aaaaaaaabcdeeeggglmnnnnnoorty
-       111 0* 0.06832% (97.905%) (  8%)  said such a                                                                                                                  ----------aaaaaaabcdeeeggglmnnnnnoorty
-       112 0* 0.06574% (97.907%) ( 10%) said a                                                                                                                        ----------aaaaaaabccdeeeggghlmnnnnnoorstuy
-       113 0* 0.06480% (97.918%) (  1%)  buy another one                                                                                                              ----------aaaaaaaaccddegggilmnnnss
-       114 0* 0.06461% (97.918%) (  0%)  are they going                                                                                                               ----------aaaaaaaabccddeglmnnnnossu
-       115 0* 0.06140% (97.919%) (  2%)  has anyone described a                                                                                                       ----------aaaaaacggglmnnnotu
-       116 0* 0.06067% (97.919%) (  6%)  buy a                                                                                                                        ----------aaaaaaaaccddeeeggghilmnnnnnoorsst
-       117 0* 0.06026% (97.947%) (  2%)  do anything                                                                                                                  ----------aaaaaaaabccdeeegglmnnnorssu
-       118 0* 0.06010% (97.949%) ( 10%)  change                                                                                                                       ----------aaaaaaaabcddeeggilmnnnnoorsstuy
-       119 0* 0.05873% (97.953%) (  4%) say                                                                                                                           ----------aaaaaaaabccddeeeggghilmnnnnnoorstu
-       120 0* 0.05857% (97.996%) ( 28%)  said a sad man                                                                                                               ----------aaaaabcceeeggghlnnnnoortuy
-       121 0* 0.05845% (97.996%) (  1%) mind your                                                                                                                     ----------aaaaaaaaabccdeeeggghlnnnnosst
-       122 0* 0.05843% (98.001%) (  3%)  go                                                                                                                           ----------aaaaaaaaabccddeeegghilmnnnnnorsstuy
-       123 0* 0.20186% (98.020%) (  2%)  go home                                                                                                                      ----------aaaaaaaaabccddeeggilnnnnnrsstuy
-       124 0* 0.30056% (98.049%) (  2%)  go home sad                                                                                                                  ----------aaaaaaaabccdeeggilnnnnnrstuy
-       125 0* 0.66582% (98.056%) (  8%)  go home sad and                                                                                                              ----------aaaaaaabcceeggilnnnnrstuy
-       126 0* 0.48852% (98.062%) ( 10%)  go home sad again                                                                                                            ----------aaaaaabccdeeglnnnnrstuy
-       127 0* 0.05823% (98.064%) (  0%)  buy something                                                                                                                ----------aaaaaaaaaccddeegglnnnnors
-       128 0* 0.05749% (98.065%) (  2%)  seen                                                                                                                         ----------aaaaaaaaabccddeggghilmnnnnoorstuy
-       129 0* 0.09786% (98.076%) (  0%)  seen anything                                                                                                                ----------aaaaaaaabccddegglmnnoorsu
-       130 0* 0.11805% (98.076%) (  0%)  seen anything more                                                                                                           ----------aaaaaaaabccddgglnnosu
-       131 0* 0.08972% (98.076%) (  0%)  seen anything so                                                                                                             ----------aaaaaaaabccddegglmnnoru
-       132 0* 0.05624% (98.077%) (  1%)  let me be                                                                                                                    ----------aaaaaaaaaccddggghinnnnnoorssuy
-       133 0* 0.05602% (98.082%) ( 14%)  has an                                                                                                                       ----------aaaaaaabccddeeegggilmnnnnoorstuy
-       134 0* 1.99116% (98.084%) ( 34%)  has an analogy                                                                                                               ----------aaaaabccddeeeggimnnnorstu
-       135 0* 4.83017% (98.088%) ( 27%)  has an analogy been                                                                                                          ----------aaaaaccddeggimnnorstu
-       136 0* 10.26906% (98.089%) ( 13%)  has an analogy been more                                                                                                     ----------aaaaaccddgginnstu
-       137 0* 2.53267% (98.090%) ( 12%)  has an analogy been so                                                                                                       ----------aaaaaccddeggimnnrtu
-       138 0* 26.74140% (98.091%) ( 48%)  has an analogy been so accurate                                                                                              ----------aaaddggimnn
-       139 0* 22.69570% (98.092%) ( 69%)  has an analogy been so accurate and                                                                                          ----------aadggimn
-       140 0* 63.23073% (98.092%) ( 69%)  has an analogy been so accurate and personally                                                                               aadggimn
+         0 0* 2.04848% (95.245%) ( 19%) again                                                                                                                         ----------aaaaaaabccddeeegghlmnnnnoorsstuy
+         1 0* 0.88335% (95.651%) ( 19%)  again                                                                                                                        ----------aaaaaaabccddeeegghlmnnnnoorsstuy
+         2 0* 0.52607% (95.824%) ( 14%) and                                                                                                                           ----------aaaaaaaabccdeeeggghilmnnnnoorsstuy
+         3 0* 0.38210% (96.082%) ( 14%)  and                                                                                                                          ----------aaaaaaaabccdeeeggghilmnnnnoorsstuy
+         4 0* 0.27460% (96.272%) (  5%) has                                                                                                                           ----------aaaaaaaabccddeeegggilmnnnnnoorstuy
+         5 0* 2.07317% (96.338%) (  6%) has anyone                                                                                                                    ----------aaaaaaabccddeegggilmnnnorstu
+         6 0* 0.79996% (96.416%) (  2%) has anyone told                                                                                                               ----------aaaaaaabccdeegggimnnnrsu
+         7 0* 0.68899% (96.421%) (  0%) has anyone mentioned                                                                                                          ----------aaaaaaabccdggglnrsu
+         8 0* 0.38059% (96.421%) (  1%) has anyone told me                                                                                                            ----------aaaaaaabccdeggginnnrsu
+         9 0* 0.21874% (96.422%) (  3%) has anyone been                                                                                                               ----------aaaaaaaccddgggilmnnorstu
+        10 0* 0.21590% (96.423%) (  1%) has someone                                                                                                                   ----------aaaaaaaabccddegggilnnnnrtuy
+        11 0* 0.21219% (96.430%) (  5%) has anyone said                                                                                                               ----------aaaaaabccdeeggglmnnnortu
+        12 0* 0.20740% (96.432%) (  0%) has anyone noticed                                                                                                            ----------aaaaaaabcdeggglmnnrsu
+        13 0* 0.18466% (96.432%) (  4%)  say                                                                                                                          ----------aaaaaaaabccddeeeggghilmnnnnnoorstu
+        14 0* 0.17607% (96.558%) ( 11%) has anyone made                                                                                                               ----------aaaaaabccdegggilnnnorstu
+        15 0* 0.46851% (96.558%) ( 37%) has anyone made languages                                                                                                     ----------aaaabccdginnort
+        16 0* 0.17685% (96.558%) ( 47%) has anyone made language                                                                                                      ----------aaaabccdginnorst
+        17 0* 0.17032% (96.558%) (  4%) say                                                                                                                           ----------aaaaaaaabccddeeeggghilmnnnnnoorstu
+        18 0* 0.16997% (96.657%) (  4%)  but                                                                                                                          ----------aaaaaaaaaccddeeeggghilmnnnnnoorssy
+        19 0* 0.16799% (96.777%) (  3%)  let                                                                                                                          ----------aaaaaaaaabccddeeggghimnnnnnoorssuy
+        20 0* 0.29740% (96.848%) (  1%)  let anyone                                                                                                                   ----------aaaaaaaabccddeggghimnnnorssu
+        21 0* 0.16607% (96.863%) (  1%) has anyone tried                                                                                                              ----------aaaaaaabccdeggglmnnnosu
+        22 0* 0.16424% (96.864%) (  1%) has anyone described                                                                                                          ----------aaaaaaacggglmnnnotu
+        23 0* 0.15364% (96.864%) (  6%) because                                                                                                                       ----------aaaaaaaacddeggghilmnnnnnoorsty
+        24 0* 0.14433% (96.878%) (  5%)  has                                                                                                                          ----------aaaaaaaabccddeeegggilmnnnnnoorstuy
+        25 0* 0.91158% (96.911%) (  6%)  has anyone                                                                                                                   ----------aaaaaaabccddeegggilmnnnorstu
+        26 0* 0.37893% (96.946%) (  2%)  has anyone told                                                                                                              ----------aaaaaaabccdeegggimnnnrsu
+        27 0* 0.27431% (96.948%) (  0%)  has anyone mentioned                                                                                                         ----------aaaaaaabccdggglnrsu
+        28 0* 0.18652% (96.948%) (  1%)  has anyone told me                                                                                                           ----------aaaaaaabccdeggginnnrsu
+        29 0* 0.14111% (96.949%) (  4%) but                                                                                                                           ----------aaaaaaaaaccddeeeggghilmnnnnnoorssy
+        30 0* 0.12149% (97.048%) (  2%) has anyone done                                                                                                               ----------aaaaaaabccdegggilmnnrstu
+        31 0* 0.12131% (97.049%) (  1%)  has someone                                                                                                                  ----------aaaaaaaabccddegggilnnnnrtuy
+        32 0* 0.11905% (97.053%) (  3%) another                                                                                                                       ----------aaaaaaaabccddeegggilmnnnnossuy
+        33 0* 0.53581% (97.065%) ( 18%) another language                                                                                                              ----------aaaaaabccddegimnnnossy
+        34 0* 0.11565% (97.066%) (  2%) has anyone else                                                                                                               ----------aaaaaaabccddgggimnnnortu
+        35 0* 0.11498% (97.066%) (  1%) listen                                                                                                                        ----------aaaaaaaaabccddeeggghmnnnnoorsuy
+        36 0* 0.10547% (97.092%) (  0%)  let someone                                                                                                                  ----------aaaaaaaaabccddggghinnnnrsuy
+        37 0* 0.10421% (97.095%) (  4%)  in                                                                                                                           ----------aaaaaaaaabccddeeeggghlmnnnnoorsstuy
+        38 0* 0.10408% (97.153%) ( 25%) has anyone made a                                                                                                             ----------aaaaabccdegggilnnnorstu
+        39 0* 0.81494% (97.153%) ( 68%) has anyone made a language                                                                                                    ----------aaabccdginnorst
+        40 0* 0.09945% (97.153%) (  1%)  listen                                                                                                                       ----------aaaaaaaaabccddeeggghmnnnnoorsuy
+        41 0* 0.09910% (97.175%) (  2%)  let me                                                                                                                       ----------aaaaaaaaabccddeggghinnnnnoorssuy
+        42 0* 0.18355% (97.198%) (  2%)  let me hear                                                                                                                  ----------aaaaaaaabccddggginnnnnoossuy
+        43 0* 0.14820% (97.205%) (  1%)  let me hear you                                                                                                              ----------aaaaaaaabccddggginnnnnoss
+        44 0* 0.09573% (97.207%) (  3%) let                                                                                                                           ----------aaaaaaaaabccddeeggghimnnnnnoorssuy
+        45 0* 0.11623% (97.241%) (  2%) let me                                                                                                                        ----------aaaaaaaaabccddeggghinnnnnoorssuy
+        46 0* 0.12279% (97.270%) (  2%) let me hear                                                                                                                   ----------aaaaaaaabccddggginnnnnoossuy
+        47 0* 0.09283% (97.275%) ( 38%) again am                                                                                                                      ----------aaaaaabccddeeegghlnnnnoorsstuy
+        48 0* 0.09154% (97.280%) (  3%)  has anyone been                                                                                                              ----------aaaaaaaccddgggilmnnorstu
+        49 0* 0.08851% (97.280%) (  1%) because they                                                                                                                  ----------aaaaaaaacddgggilmnnnnnoors
+        50 0* 0.08482% (97.282%) ( 27%) has anyone made an                                                                                                            ----------aaaaabccdegggilnnorstu
+        51 0* 0.36379% (97.282%) (  5%) has anyone made an action                                                                                                     ----------aaaabcdeggglnrsu
+        52 0* 0.08385% (97.282%) (  2%) ending                                                                                                                        ----------aaaaaaaaabccdeegghlmnnnoorsstuy
+        53 0* 0.08312% (97.295%) (  7%)  but also                                                                                                                     ----------aaaaaaaaccddeeeggghimnnnnnorsy
+        54 0* 0.08241% (97.304%) (  2%) share                                                                                                                         ----------aaaaaaaabccddeegggilmnnnnnoostuy
+        55 0* 0.08493% (97.323%) (  9%) share languages                                                                                                               ----------aaaaaabccddegimnnnnooty
+        56 0* 0.07883% (97.323%) (  0%)  has anyone noticed                                                                                                           ----------aaaaaaabcdeggglmnnrsu
+        57 0* 0.07856% (97.324%) (  1%) let me hear you                                                                                                               ----------aaaaaaaabccddggginnnnnoss
+        58 0* 0.07839% (97.325%) (  7%) but also                                                                                                                      ----------aaaaaaaaccddeeeggghimnnnnnorsy
+        59 0* 0.07742% (97.333%) (  5%)  has anyone said                                                                                                              ----------aaaaaabccdeeggglmnnnortu
+        60 0* 0.07612% (97.333%) ( 17%)  can                                                                                                                          ----------aaaaaaaabcddeeeggghilmnnnnoorsstuy
+        61 0* 0.07483% (97.361%) (  0%) say this                                                                                                                      ----------aaaaaaaabccddeeeggglmnnnnnooru
+        62 0* 0.07388% (97.372%) (  3%) should                                                                                                                        ----------aaaaaaaaabccdeeegggimnnnnnorsty
+        63 0* 0.07369% (97.386%) (  1%)  has anyone described                                                                                                         ----------aaaaaaacggglmnnnotu
+        64 0* 0.07082% (97.386%) ( 32%) has language                                                                                                                  ----------aaaaaabccddeegimnnnnoorsty
+        65 0* 0.07056% (97.387%) ( 11%)  has anyone made                                                                                                              ----------aaaaaabccdegggilnnnorstu
+        66 0* 0.17189% (97.387%) ( 37%)  has anyone made languages                                                                                                    ----------aaaabccdginnort
+        67 0* 0.07100% (97.387%) ( 47%)  has anyone made language                                                                                                     ----------aaaabccdginnorst
+        68 0* 0.06798% (97.387%) ( 32%)  has language                                                                                                                 ----------aaaaaabccddeegimnnnnoorsty
+        69 0* 0.08837% (97.387%) ( 20%)  has language been                                                                                                            ----------aaaaaaccddgimnnnoorsty
+        70 0* 0.06722% (97.387%) ( 17%) can                                                                                                                           ----------aaaaaaaabcddeeeggghilmnnnnoorsstuy
+        71 0* 0.06645% (97.412%) (  1%)  has anyone tried                                                                                                             ----------aaaaaaabccdeggglmnnnosu
+        72 0* 0.06455% (97.412%) (  2%)  in my                                                                                                                        ----------aaaaaaaaabccddeeeggghlnnnnoorsstu
+        73 0* 0.06362% (97.447%) (  4%) and certainly                                                                                                                 ----------aaaaaaabcdeeggghmnnnoossu
+        74 0* 0.06117% (97.447%) ( 13%) a                                                                                                                             ----------aaaaaaaabccddeeeggghilmnnnnnoorsstuy
+        75 0* 0.16654% (97.516%) ( 48%) a language                                                                                                                    ----------aaaaaabccddeeghimnnnnoorssty
+        76 0* 0.05720% (97.518%) (  0%) either                                                                                                                        ----------aaaaaaaaabccddeggglmnnnnnoossuy
+        77 0* 0.07137% (97.529%) (  2%) either language                                                                                                               ----------aaaaaaabccddgmnnnnoossy
+        78 0* 0.05625% (97.529%) (  6%)  because                                                                                                                      ----------aaaaaaaacddeggghilmnnnnnoorsty
+        79 0* 0.05486% (97.534%) (  2%) did                                                                                                                           ----------aaaaaaaaabcceeeggghlmnnnnnoorsstuy
+        80 0* 0.10847% (97.569%) (  2%) did anyone                                                                                                                    ----------aaaaaaaabcceeggghlmnnnorsstu
+        81 0* 0.05338% (97.574%) ( 38%)  again am                                                                                                                     ----------aaaaaabccddeeegghlnnnnoorsstuy
+        82 0* 0.05240% (97.577%) (  4%)  and certainly                                                                                                                ----------aaaaaaabcdeeggghmnnnoossu
+        83 0* 0.05079% (97.577%) ( 12%)  has language been so                                                                                                         ----------aaaaaaccddgimnnnorty
+        84 0* 0.04967% (97.577%) (  2%) has anyone reminded                                                                                                           ----------aaaaaaabccggglnnostu
+        85 0* 0.04929% (97.577%) (  2%)  has anyone else                                                                                                              ----------aaaaaaabccddgggimnnnortu
+        86 0* 0.04906% (97.578%) (  0%) has someone tried                                                                                                             ----------aaaaaaaabccdggglnnnnuy
+        87 0* 0.04832% (97.578%) ( 11%)  in my language                                                                                                               ----------aaaaaaabccddeeghnnnoorsst
+        88 0* 0.04830% (97.578%) (  0%)  say something                                                                                                                ----------aaaaaaaabccddeegglnnnnoru
+        89 0* 0.04745% (97.579%) (  1%) has anyone seen                                                                                                               ----------aaaaaaabccddgggilmnnortu
+        90 0* 0.04721% (97.579%) (  3%)  should                                                                                                                       ----------aaaaaaaaabccdeeegggimnnnnnorsty
+        91 0* 0.04708% (97.588%) (  4%) under                                                                                                                         ----------aaaaaaaaabccdeeggghilmnnnnoossty
+        92 0* 0.07128% (97.598%) (  6%) under any                                                                                                                     ----------aaaaaaaabccdeeggghilmnnnoosst
+        93 0* 0.04703% (97.604%) (  3%) not                                                                                                                           ----------aaaaaaaaabccddeeeggghilmnnnnorssuy
+        94 0* 0.11223% (97.628%) ( 10%) not again                                                                                                                     ----------aaaaaaabccddeeegghlmnnnorssuy
+        95 0* 0.04569% (97.635%) (  1%) has anyone said to                                                                                                            ----------aaaaaabccdeeggglmnnnru
+        96 0* 0.10306% (97.635%) (  2%) has anyone said to me                                                                                                         ----------aaaaaabccdeggglnnnru
+        97 0* 0.04540% (97.635%) (  3%) mind                                                                                                                          ----------aaaaaaaaabccdeeeggghlnnnnoorsstuy
+        98 0* 0.04533% (97.652%) (  0%) say these                                                                                                                     ----------aaaaaaaabccddegggilmnnnnnooru
+        99 0* 0.04503% (97.656%) ( 28%) has anyone said language                                                                                                      ----------aaaabccdegmnnort
+       100 0* 0.04498% (97.656%) ( 18%) share language                                                                                                                ----------aaaaaabccddegimnnnnoosty
+       101 0* 0.04474% (97.656%) (  3%) use                                                                                                                           ----------aaaaaaaaabccddeeggghilmnnnnnoorsty
+       102 0* 0.05291% (97.671%) (  1%) use the                                                                                                                       ----------aaaaaaaaabccddegggilmnnnnnoorsy
+       103 0* 0.04469% (97.683%) (  2%) you                                                                                                                           ----------aaaaaaaaabccddeeeggghilmnnnnnorsst
+       104 0* 0.04264% (97.716%) ( 20%) has language been                                                                                                             ----------aaaaaaccddgimnnnoorsty
+       105 0* 0.04252% (97.716%) (  0%)  say this                                                                                                                     ----------aaaaaaaabccddeeeggglmnnnnnooru
+       106 0* 0.04236% (97.722%) (  2%) should anyone                                                                                                                 ----------aaaaaaaabccdeegggimnnnrst
+       107 0* 0.04196% (97.722%) (  6%)  are                                                                                                                          ----------aaaaaaaabccddeeggghilmnnnnnoosstuy
+       108 0* 0.04180% (97.735%) ( 25%)  has anyone made a                                                                                                            ----------aaaaabccdegggilnnnorstu
+       109 0* 0.33791% (97.735%) ( 68%)  has anyone made a language                                                                                                   ----------aaabccdginnorst
+       110 0* 0.04042% (97.735%) (  4%)  has been                                                                                                                     ----------aaaaaaaaccddegggilmnnnnoorstuy
+       111 0* 0.04042% (97.737%) (  6%) are                                                                                                                           ----------aaaaaaaabccddeeggghilmnnnnnoosstuy
+       112 0* 0.04502% (97.749%) (  1%) are they                                                                                                                      ----------aaaaaaaabccddegggilmnnnnnoossu
+       113 0* 0.04017% (97.754%) ( 50%) has anyone made an actual                                                                                                     ----------aaabcdeggginnors
+       114 0* 0.03997% (97.754%) (  1%)  are they                                                                                                                     ----------aaaaaaaabccddegggilmnnnnnoossu
+       115 0* 0.03985% (97.759%) (  1%) something                                                                                                                     ----------aaaaaaaaabccddeegglnnnnorsuy
+       116 0* 0.03974% (97.761%) (  2%) and they                                                                                                                      ----------aaaaaaaabccdeegggilmnnnnoorssu
+       117 0* 0.03968% (97.765%) (  8%) learn                                                                                                                         ----------aaaaaaaabccddeeggghimnnnnoosstuy
+       118 0* 0.05159% (97.769%) (  3%) learn them                                                                                                                    ----------aaaaaaaabccddeggginnnnoossuy
+       119 0* 0.04821% (97.772%) (  2%) learn anything                                                                                                                ----------aaaaaaabccddeeggmnnoossu
+       120 0* 0.03933% (97.772%) ( 13%) has a                                                                                                                         ----------aaaaaaabccddeeegggilmnnnnnoorstuy
+       121 0* 0.13421% (97.783%) ( 57%) has a language                                                                                                                ----------aaaaabccddeegimnnnnoorsty
+       122 0* 0.05361% (97.783%) ( 74%) has a language named                                                                                                          ----------aaaabccdeginnnoorsty
+       123 0* 0.03927% (97.783%) (  2%)  has anyone done                                                                                                              ----------aaaaaaabccdegggilmnnrstu
+       124 0* 0.03865% (97.784%) (  0%) say those                                                                                                                     ----------aaaaaaaabccddeegggilmnnnnnoru
+       125 0* 0.03856% (97.787%) (  2%)  has been more                                                                                                                ----------aaaaaaaaccddgggilnnnnostuy
+       126 0* 0.03794% (97.788%) (  0%) say something                                                                                                                 ----------aaaaaaaabccddeegglnnnnoru
+       127 0* 0.03683% (97.788%) (  2%) unless                                                                                                                        ----------aaaaaaaaabccddeeggghimnnnnoorty
+       128 0* 0.03676% (97.794%) (  2%) either languages                                                                                                              ----------aaaaaaabccddgmnnnnoosy
+       129 0* 0.03656% (97.794%) (  7%) cannot                                                                                                                        ----------aaaaaaaabcddeeeggghilmnnnorssuy
+       130 0* 0.03645% (97.798%) (  2%)  is                                                                                                                           ----------aaaaaaaaabccddeeeggghlmnnnnnoorstuy
+       131 0* 0.06008% (97.822%) (  2%)  is anyone                                                                                                                    ----------aaaaaaaabccddeeggghlmnnnorstu
+       132 0* 0.10581% (97.826%) (  1%)  is anyone gonna                                                                                                              ----------aaaaaaabccddeegghlmnrstu
+       133 0* 0.04538% (97.827%) (  0%)  is there                                                                                                                     ----------aaaaaaaaabccddeggglmnnnnnoosuy
+       134 0* 0.03580% (97.830%) (  4%) has been                                                                                                                      ----------aaaaaaaaccddegggilmnnnnoorstuy
+       135 0* 0.03542% (97.831%) (  6%) could                                                                                                                         ----------aaaaaaaaabcdeeeggghimnnnnnorssty
+       136 0* 0.03524% (97.840%) (  0%) unless they                                                                                                                   ----------aaaaaaaaabccddegggimnnnnoor
+       137 0* 0.03508% (97.841%) (  1%) consider                                                                                                                      ----------aaaaaaaaabcdeeggghlmnnnnostuy
+       138 0* 0.03435% (97.843%) ( 10%)  can you                                                                                                                      ----------aaaaaaaabcddeeeggghilmnnnnorsst
+       139 0* 0.03426% (97.847%) (  3%) a single                                                                                                                      ----------aaaaaaaabccddeegghmnnnnoorstuy
+       140 0* 0.03425% (97.851%) (  1%) mention                                                                                                                       ----------aaaaaaaaabccddeeggghlnnnorssuy
+       141 0* 0.03419% (97.855%) (  7%) and only                                                                                                                      ----------aaaaaaaabccdeeeggghimnnnorsstu
+       142 0* 0.03413% (97.858%) ( 27%)  has anyone made an                                                                                                           ----------aaaaabccdegggilnnorstu
+       143 0* 0.14362% (97.858%) (  5%)  has anyone made an action                                                                                                    ----------aaaabcdeggglnrsu
+       144 0* 0.03397% (97.858%) ( 10%) can you                                                                                                                       ----------aaaaaaaabcddeeeggghilmnnnnorsst
+       145 0* 0.03386% (97.862%) (  4%) once                                                                                                                          ----------aaaaaaaaabcddeeggghilmnnnnorsstuy
+       146 0* 0.12376% (97.871%) ( 16%) once again                                                                                                                    ----------aaaaaaabcddeegghlmnnnorsstuy
+       147 0* 0.04073% (97.875%) ( 40%) once again am                                                                                                                 ----------aaaaaabcddeegghlnnnorsstuy
+       148 0* 0.03348% (97.875%) (  2%) has my                                                                                                                        ----------aaaaaaaabccddeeegggilnnnnnoorstu
+       149 0* 0.09581% (97.885%) ( 10%) has my languages                                                                                                              ----------aaaaaabccddeeginnnnoort
+       150 0* 0.21029% (97.886%) (  7%) has my languages been                                                                                                         ----------aaaaaaccddginnnoort
+       151 0* 0.04571% (97.886%) ( 19%) has my language                                                                                                               ----------aaaaaabccddeeginnnnoorst
+       152 0* 0.09111% (97.886%) ( 12%) has my language been                                                                                                          ----------aaaaaaccddginnnoorst
+       153 0* 0.03289% (97.886%) (  2%) has been more                                                                                                                 ----------aaaaaaaaccddgggilnnnnostuy
+       154 0* 0.03281% (97.886%) (  7%) has my language been so                                                                                                       ----------aaaaaaccddginnnort
+       155 0* 0.03273% (97.886%) (  3%)  another                                                                                                                      ----------aaaaaaaabccddeegggilmnnnnossuy
+       156 0* 0.08570% (97.890%) ( 18%)  another language                                                                                                             ----------aaaaaabccddegimnnnossy
+       157 0* 0.03269% (97.890%) (  3%) buy                                                                                                                           ----------aaaaaaaaaccddeeeggghilmnnnnnoorsst
+       158 0* 0.05356% (97.907%) (  2%) buy another                                                                                                                   ----------aaaaaaaaccddeegggilmnnnnoss
+       159 0* 0.03252% (97.908%) (  1%) smile                                                                                                                         ----------aaaaaaaaabccddeeggghnnnnnoorstuy
+       160 0* 0.03243% (97.918%) (  5%) dream                                                                                                                         ----------aaaaaaaabccdeeggghilnnnnnoosstuy
+       161 0* 0.03646% (97.919%) (  3%) dreamed                                                                                                                       ----------aaaaaaaabcceggghilnnnnnoosstuy
+       162 0* 0.03188% (97.922%) (  1%)  because they                                                                                                                 ----------aaaaaaaacddgggilmnnnnnoors
+       163 0* 0.03180% (97.923%) ( 13%) has anyone named                                                                                                              ----------aaaaaabccdegggilnnorstu
+       164 0* 0.04085% (97.923%) ( 29%) has anyone named languages                                                                                                    ----------aaaabccdginort
+       165 0* 0.03149% (97.923%) (  2%)  in the                                                                                                                       ----------aaaaaaaaabccddeeggglmnnnnoorssuy
+       166 0* 0.03106% (97.934%) (  3%)  are you                                                                                                                      ----------aaaaaaaabccddeeggghilmnnnnnosst
+       167 0* 0.03099% (97.939%) ( 14%) has an                                                                                                                        ----------aaaaaaabccddeeegggilmnnnnoorstuy
+       168 0* 0.34244% (97.943%) ( 34%) has an analogy                                                                                                                ----------aaaaabccddeeeggimnnnorstu
+       169 0* 0.19111% (97.944%) ( 38%) has an analogy about                                                                                                          ----------aaaaccddeeeggimnnnrs
+       170 0* 0.07046% (97.944%) ( 27%) has an analogy been                                                                                                           ----------aaaaaccddeggimnnorstu
+       171 0* 0.09033% (97.944%) ( 13%) has an analogy been more                                                                                                      ----------aaaaaccddgginnstu
+       172 0* 0.03343% (97.944%) ( 14%) has an argument                                                                                                               ----------aaaaaabccddeeggilnnnoosy
+       173 0* 0.03130% (97.944%) ( 54%) has an analogy made                                                                                                           ----------aaaabccdeegginnnorstu
+       174 0* 0.03115% (97.944%) ( 37%) has an analogy as                                                                                                             ----------aaaabccddeeeggimnnnortu
+       175 0* 0.03072% (97.944%) (  0%)  say those                                                                                                                    ----------aaaaaaaabccddeegggilmnnnnnoru
+       176 0* 0.03055% (97.947%) (  0%)  let someone say                                                                                                              ----------aaaaaaaabccddggghinnnnru
+       177 0* 0.03023% (97.947%) ( 10%) learn them again                                                                                                              ----------aaaaaabccddeggnnnoossuy
+       178 0* 0.02979% (97.947%) (  1%) share my                                                                                                                      ----------aaaaaaaabccddeegggilnnnnnoostu
+       179 0* 0.26346% (97.951%) (  5%) share my languages                                                                                                            ----------aaaaaabccddeginnnnoot
+       180 0* 0.04052% (97.951%) ( 10%) share my language                                                                                                             ----------aaaaaabccddeginnnnoost
+       181 0* 0.02921% (97.951%) ( 57%) a language has                                                                                                                ----------aaaaabccddeegimnnnnoorsty
+       182 0* 0.06118% (97.951%) ( 42%) a language has been                                                                                                           ----------aaaaaccddgimnnnoorsty
+       183 0* 0.02913% (97.951%) (  4%) in                                                                                                                            ----------aaaaaaaaabccddeeeggghlmnnnnoorsstuy
+       184 0* 0.02891% (97.966%) (  3%) are you                                                                                                                       ----------aaaaaaaabccddeeggghilmnnnnnosst
+       185 0* 0.02869% (97.971%) (  1%)  is anyone gonna learn                                                                                                        ----------aaaaaabccddegghmstu
+       186 0* 0.10546% (97.971%) (  0%)  is anyone gonna learn them                                                                                                   ----------aaaaaabccddggsu
+       187 0* 0.02854% (97.971%) (  4%) has anyone been sad                                                                                                           ----------aaaaaaccdgggilmnnortu
+       188 0* 0.09183% (97.971%) ( 10%) has anyone been sad and                                                                                                       ----------aaaaaccgggilmnortu
+       189 0* 0.02848% (97.971%) (  3%)  has been said                                                                                                                ----------aaaaaaaccdeggglmnnnnoortuy
+       190 0* 0.02847% (97.971%) (  2%) buy action                                                                                                                    ----------aaaaaaaacddeeeggghlmnnnnorss
+       191 0* 0.02843% (97.973%) ( 13%)  has a                                                                                                                        ----------aaaaaaabccddeeegggilmnnnnnoorstuy
+       192 0* 0.07322% (97.981%) ( 57%)  has a language                                                                                                               ----------aaaaabccddeegimnnnnoorsty
+       193 0* 0.03981% (97.981%) ( 74%)  has a language named                                                                                                         ----------aaaabccdeginnnoorsty
+       194 0* 0.02841% (97.981%) (  2%)  and they                                                                                                                     ----------aaaaaaaabccdeegggilmnnnnoorssu
+       195 0* 0.02833% (97.984%) (  5%) another language comes                                                                                                        ----------aaaaaabcddginnnsy
+       196 0* 0.02812% (97.984%) (  6%)  in any                                                                                                                       ----------aaaaaaaabccddeeeggghlmnnnoorsstu
+       197 0* 0.25796% (97.990%) ( 15%)  in any language                                                                                                              ----------aaaaaabccddeeghmnnoorsst
+       198 0* 0.02889% (97.991%) ( 28%)  in any language can                                                                                                          ----------aaaaabcddeeghmnoorsst
+       199 0* 0.02784% (97.991%) (  2%)  has anyone reminded                                                                                                          ----------aaaaaaabccggglnnostu
+       200 0* 0.02779% (97.992%) (  5%) has anyone learned                                                                                                            ----------aaaaaabccdgggimnnostu
+       201 0* 0.02772% (97.992%) ( 49%)  again can                                                                                                                    ----------aaaaaabcddeeegghlmnnnoorsstuy
+       202 0* 0.02766% (97.992%) (  0%) seriously                                                                                                                     ----------aaaaaaaaabccddeeggghmnnnnnot
+       203 0* 0.02723% (97.994%) ( 21%)  are languages                                                                                                                ----------aaaaaabccddeghimnnnnoosty
+       204 0* 0.02708% (97.994%) (  0%) did someone                                                                                                                   ----------aaaaaaaaabcceggghlnnnnrstuy
+       205 0* 0.02665% (97.994%) (  5%)  are they languages                                                                                                           ----------aaaaaabccddgimnnnnoos
+       206 0* 0.02655% (97.995%) (  5%) share my language ideas                                                                                                       ----------aaaaabccdgnnnnoot
+       207 0* 0.02646% (97.995%) (  7%) and you                                                                                                                       ----------aaaaaaaabccdeeeggghilmnnnnorsst
+       208 0* 0.02615% (97.998%) ( 12%) has language been so                                                                                                          ----------aaaaaaccddgimnnnorty
+       209 0* 0.02606% (97.998%) (  1%)  are these                                                                                                                    ----------aaaaaaaabccddgggilmnnnnnoosuy
+       210 0* 0.02603% (98.000%) (  5%) are they languages                                                                                                            ----------aaaaaabccddgimnnnnoos
+       211 0* 0.02585% (98.000%) (  2%) the                                                                                                                           ----------aaaaaaaaabccddeegggilmnnnnnoorssuy
+       212 0* 0.03472% (98.013%) (  2%) the end                                                                                                                       ----------aaaaaaaaabccdegggilmnnnnoorssuy
+       213 0* 0.02583% (98.020%) (  7%) are you gonna                                                                                                                 ----------aaaaaaabccddeegghilmnnnsst
+       214 0* 0.02570% (98.021%) (  7%) another language is                                                                                                           ----------aaaaaabccddegmnnnosy
+       215 0* 0.02563% (98.021%) (  1%) let anyone                                                                                                                    ----------aaaaaaaabccddeggghimnnnorssu
+       216 0* 0.02548% (98.022%) (  1%) sigh                                                                                                                          ----------aaaaaaaaabccddeeegglmnnnnnoorstuy
+       217 0* 0.02535% (98.035%) (  0%)  is there any                                                                                                                 ----------aaaaaaaabccddeggglmnnnnoosu
+       218 0* 0.05248% (98.036%) (  3%)  is there any language                                                                                                        ----------aaaaaabccddgmnnnoos
+       219 0* 0.02477% (98.036%) (  2%) let me say                                                                                                                    ----------aaaaaaaabccddeggghinnnnnoorsu
+       220 0* 0.02464% (98.038%) (  2%) become                                                                                                                        ----------aaaaaaaaacddeggghilnnnnnorsstuy
+       221 0* 0.02438% (98.041%) ( 78%) a language can                                                                                                                ----------aaaaabcddeeghimnnnoorssty
+       222 0* 0.02916% (98.041%) ( 68%) a language can be                                                                                                             ----------aaaaacddeghimnnnoorssty
+       223 0* 0.02400% (98.041%) (  2%)  should anyone                                                                                                                ----------aaaaaaaabccdeegggimnnnrst
+       224 0* 0.02398% (98.041%) (  3%) and they are                                                                                                                  ----------aaaaaaabccdegggilmnnnnoossu
+       225 0* 0.02349% (98.042%) (  6%) consider language                                                                                                             ----------aaaaaaabcdeghmnnnosty
+       226 0* 0.02342% (98.042%) (  1%) does                                                                                                                          ----------aaaaaaaaabccdeeggghilmnnnnnorstuy
+       227 0* 0.09627% (98.047%) (  1%) does anyone                                                                                                                   ----------aaaaaaaabccdeggghilmnnnrstu
+       228 0* 0.04845% (98.050%) (  1%) does anything                                                                                                                 ----------aaaaaaaabccdeegglmnnnorsu
+       229 0* 0.02340% (98.051%) ( 65%) has anyone said language can                                                                                                  ----------aaabcdegmnort
+       230 0* 0.03199% (98.051%) ( 49%) has anyone said language can be                                                                                               ----------aaacdgmnort
+       231 0* 0.02337% (98.051%) ( 14%) has an action                                                                                                                 ----------aaaaaabcddeeeggglmnnnorsuy
+       232 0* 0.02331% (98.051%) (  1%)  has been said more                                                                                                           ----------aaaaaaaccdggglnnnnotuy
+       233 0* 0.02307% (98.051%) (  2%) in my                                                                                                                         ----------aaaaaaaaabccddeeeggghlnnnnoorsstu
+       234 0* 0.02297% (98.064%) (  4%) consider languages                                                                                                            ----------aaaaaaabcdeghmnnnoty
+       235 0* 0.02293% (98.064%) (  7%)  and only                                                                                                                     ----------aaaaaaaabccdeeeggghimnnnorsstu
+       236 0* 0.02291% (98.066%) (  2%)  share                                                                                                                        ----------aaaaaaaabccddeegggilmnnnnnoostuy
+       237 0* 0.02290% (98.071%) (  0%)  is someone                                                                                                                   ----------aaaaaaaaabccddeggghlnnnnrtuy
+       238 0* 0.02284% (98.072%) (  3%)  not                                                                                                                          ----------aaaaaaaaabccddeeeggghilmnnnnorssuy
+       239 0* 0.03509% (98.086%) ( 10%)  not again                                                                                                                    ----------aaaaaaabccddeeegghlmnnnorssuy
+       240 0* 0.02269% (98.088%) (  4%) has anyone in                                                                                                                 ----------aaaaaaabccddeeggglmnnorstu
+       241 0* 0.02262% (98.088%) ( 17%) has an analogy so                                                                                                             ----------aaaaabccddeeeggimnnnrtu
+       242 0* 0.03892% (98.088%) ( 59%) has an analogy so accurate                                                                                                    ----------aaabddeeggimnnn
+       243 0* 0.02261% (98.088%) (  2%) get                                                                                                                           ----------aaaaaaaaabccddeegghilmnnnnnoorssuy
+       244 0* 0.02246% (98.100%) (  3%) has anyone noticed language                                                                                                   ----------aaaaabcdgmnrs
+       245 0* 0.02245% (98.100%) (  1%) yet                                                                                                                           ----------aaaaaaaaabccddeeggghilmnnnnnoorssu
+       246 0* 0.03369% (98.115%) (  5%) yet again                                                                                                                     ----------aaaaaaabccddeegghlmnnnnoorssu
+       247 0* 0.02242% (98.117%) (  2%) since                                                                                                                         ----------aaaaaaaaabcddeeggghlmnnnnoorstuy
+       248 0* 0.02240% (98.122%) ( 21%)  say language                                                                                                                 ----------aaaaaabccddeeghimnnnnoorst
+       249 0* 0.02237% (98.123%) (  1%) are these                                                                                                                     ----------aaaaaaaabccddgggilmnnnnnoosuy
+       250 0* 0.02234% (98.124%) (  0%) has anyone listened                                                                                                           ----------aaaaaaabccdgggmnnoru
+       251 0* 0.02171% (98.124%) (  1%)  is there a                                                                                                                   ----------aaaaaaaabccddeggglmnnnnnoosuy
+       252 0* 0.03352% (98.126%) (  3%)  is there a language                                                                                                          ----------aaaaaabccddgmnnnnoosy
+       253 0* 0.02166% (98.126%) (  2%)  has my                                                                                                                       ----------aaaaaaaabccddeeegggilnnnnnoorstu
+       254 0* 0.02641% (98.133%) ( 19%)  has my language                                                                                                              ----------aaaaaabccddeeginnnnoorst
+       255 0* 0.06777% (98.133%) ( 12%)  has my language been                                                                                                         ----------aaaaaaccddginnnoorst
+       256 0* 0.02598% (98.133%) (  7%)  has my language been so                                                                                                      ----------aaaaaaccddginnnort
+       257 0* 0.02250% (98.133%) ( 10%)  has my languages                                                                                                             ----------aaaaaabccddeeginnnnoort
+       258 0* 0.06884% (98.133%) (  7%)  has my languages been                                                                                                        ----------aaaaaaccddginnnoort
+       259 0* 0.02165% (98.133%) (  0%)  has someone tried                                                                                                            ----------aaaaaaaabccdggglnnnnuy
+       260 0* 0.02155% (98.133%) (  2%) is                                                                                                                            ----------aaaaaaaaabccddeeeggghlmnnnnnoorstuy
+       261 0* 0.04785% (98.149%) (  2%) is anyone                                                                                                                     ----------aaaaaaaabccddeeggghlmnnnorstu
+       262 0* 0.09177% (98.152%) (  1%) is anyone gonna                                                                                                               ----------aaaaaaabccddeegghlmnrstu
+       263 0* 0.03251% (98.153%) (  1%) is anyone gonna learn                                                                                                         ----------aaaaaabccddegghmstu
+       264 0* 0.12545% (98.153%) (  0%) is anyone gonna learn them                                                                                                    ----------aaaaaabccddggsu
+       265 0* 0.02421% (98.153%) (  0%) is there                                                                                                                      ----------aaaaaaaaabccddeggglmnnnnnoosuy
+       266 0* 0.02152% (98.155%) ( 13%)  a                                                                                                                            ----------aaaaaaaabccddeeeggghilmnnnnnoorsstuy
+       267 0* 0.04592% (98.177%) ( 48%)  a language                                                                                                                   ----------aaaaaabccddeeghimnnnnoorssty
+       268 0* 0.02149% (98.177%) (  7%)  are you gonna                                                                                                                ----------aaaaaaabccddeegghilmnnnsst
+       269 0* 0.02146% (98.178%) (  3%) has been said                                                                                                                 ----------aaaaaaaccdeggglmnnnnoortuy
+       270 0* 0.02138% (98.178%) (  3%) become sad                                                                                                                    ----------aaaaaaaacdeggghilnnnnnorstuy
+       271 0* 0.13335% (98.178%) ( 14%) become sad again                                                                                                              ----------aaaaaacdegghlnnnnorstuy
+       272 0* 0.04669% (98.178%) (  9%) become sad and                                                                                                                ----------aaaaaaaceggghilnnnnorstuy
+       273 0* 0.02135% (98.179%) (  2%)  is anyone gonna hear                                                                                                         ----------aaaaaabccddegglmnstu
+       274 0* 0.02130% (98.179%) (  3%) has anyone used                                                                                                               ----------aaaaaaabccdegggilmnnnort
+       275 0* 0.02105% (98.179%) (  1%)  say the                                                                                                                      ----------aaaaaaaabccddeegggilmnnnnnoorsu
+       276 0* 0.02102% (98.183%) (  3%) instead                                                                                                                       ----------aaaaaaaabccdeeggghlmnnnnoorsuy
+       277 0* 0.02097% (98.186%) (  2%)  celebrate                                                                                                                    ----------aaaaaaaacddggghimnnnnnoossuy
+       278 0* 0.02091% (98.187%) (  7%) cannot be                                                                                                                     ----------aaaaaaaacddeeggghilmnnnorssuy
+       279 0* 0.02086% (98.188%) (  1%)  in your                                                                                                                      ----------aaaaaaaaabccddeeeggghlmnnnnosst
+       280 0* 0.02082% (98.192%) ( 22%) has an analogy gone                                                                                                           ----------aaaaabccddeegimnnrstu
+       281 0* 0.02061% (98.192%) (  1%) this                                                                                                                          ----------aaaaaaaaabccddeeeggglmnnnnnoorsuy
+       282 0* 0.02050% (98.203%) (  9%)  in a                                                                                                                         ----------aaaaaaaabccddeeeggghlmnnnnoorsstuy
+       283 0* 0.04075% (98.216%) (  7%)  in a thousand                                                                                                                ----------aaaaaaabccdeeeggglmnnnorsy
+       284 0* 0.36160% (98.216%) (  3%)  in a thousand years                                                                                                          ----------aaaaaabccdeeggglmnnno
+       285 0* 0.03369% (98.217%) (  9%)  in a thousand years can                                                                                                      ----------aaaaabcdeeggglmnno
+       286 0* 0.02049% (98.217%) (  0%) does something                                                                                                                ----------aaaaaaaaabccdegglnnnnruy
+       287 0* 0.02048% (98.217%) ( 25%) once again has                                                                                                                ----------aaaaaabcddeegglmnnnorstuy
+       288 0* 0.02042% (98.217%) (  3%) build                                                                                                                         ----------aaaaaaaaaccdeeeggghmnnnnnoorssty
+       289 0* 0.02036% (98.220%) ( 45%) a language based                                                                                                              ----------aaaaaccdeghimnnnnoorsty
+       290 0* 0.04525% (98.220%) ( 46%) a language based on                                                                                                           ----------aaaaaccdeghimnnnorsty
+       291 0* 0.02030% (98.220%) (  1%)  consider                                                                                                                     ----------aaaaaaaaabcdeeggghlmnnnnostuy
+       292 0* 0.02020% (98.221%) (  1%) see                                                                                                                           ----------aaaaaaaaabccddeggghilmnnnnnoorstuy
+       293 0* 0.02240% (98.228%) (  1%) see anything                                                                                                                  ----------aaaaaaaabccddegglmnnnoorsu
+       294 0* 0.01999% (98.228%) ( 29%)  in any language has                                                                                                          ----------aaaaabccddeegmnnoorst
+       295 0* 0.01993% (98.228%) (  4%) said                                                                                                                          ----------aaaaaaaabccdeeeggghlmnnnnnoorstuy
+       296 0* 0.01991% (98.237%) ( 26%) a language has been so                                                                                                        ----------aaaaaccddgimnnnorty
+       297 0* 0.01984% (98.237%) (  1%)  has anyone seen                                                                                                              ----------aaaaaaabccddgggilmnnortu
+       298 0* 0.01977% (98.237%) (  1%) because this                                                                                                                  ----------aaaaaaaacddeggglmnnnnnoory
+       299 0* 0.02253% (98.237%) (  4%) because this analogy                                                                                                          ----------aaaaaacddeggmnnnnor
+       300 0* 0.01977% (98.237%) (  0%)  say these                                                                                                                    ----------aaaaaaaabccddegggilmnnnnnooru
+       301 0* 0.01975% (98.239%) (  3%)  use                                                                                                                          ----------aaaaaaaaabccddeeggghilmnnnnnoorsty
+       302 0* 0.02151% (98.246%) (  1%)  use the                                                                                                                      ----------aaaaaaaaabccddegggilmnnnnnoorsy
+       303 0* 0.01970% (98.251%) (  4%) has anyone noticed languages                                                                                                  ----------aaaaabcdgmnr
+       304 0* 0.01967% (98.251%) (  2%) saying                                                                                                                        ----------aaaaaaaabccddeeegghlmnnnnoorstu
+       305 0* 0.01961% (98.254%) ( 14%)  has an                                                                                                                       ----------aaaaaaabccddeeegggilmnnnnoorstuy
+       306 0* 0.16968% (98.257%) ( 34%)  has an analogy                                                                                                               ----------aaaaabccddeeeggimnnnorstu
+       307 0* 0.10573% (98.258%) ( 38%)  has an analogy about                                                                                                         ----------aaaaccddeeeggimnnnrs
+       308 0* 0.06452% (98.258%) ( 27%)  has an analogy been                                                                                                          ----------aaaaaccddeggimnnorstu
+       309 0* 0.08930% (98.258%) ( 13%)  has an analogy been more                                                                                                     ----------aaaaaccddgginnstu
+       310 0* 0.02846% (98.258%) ( 54%)  has an analogy made                                                                                                          ----------aaaabccdeegginnnorstu
+       311 0* 0.01965% (98.258%) ( 14%)  has an action                                                                                                                ----------aaaaaabcddeeeggglmnnnorsuy
+       312 0* 0.01957% (98.258%) ( 19%) has an analogy more                                                                                                           ----------aaaaabccddeegginnnstu
+       313 0* 0.01955% (98.258%) (  7%)  and you                                                                                                                      ----------aaaaaaaabccdeeeggghilmnnnnorsst
+       314 0* 0.01944% (98.261%) (  1%) say it                                                                                                                        ----------aaaaaaaabccddeeeggghlmnnnnnoorsu
+       315 0* 0.01944% (98.267%) (  3%) dreamt                                                                                                                        ----------aaaaaaaabccdeeggghilnnnnnoossuy
+       316 0* 0.01933% (98.271%) ( 10%) the language                                                                                                                  ----------aaaaaaabccddegimnnnnoorssy
+       317 0* 0.01915% (98.272%) ( 10%) another language idea                                                                                                         ----------aaaaabccdgmnnnossy
+       318 0* 0.01914% (98.272%) (  0%)  let anyone remind                                                                                                            ----------aaaaaaaabccdggghnnossu
+       319 0* 0.01914% (98.272%) ( 12%)  am                                                                                                                           ----------aaaaaaaabccddeeeggghilnnnnnoorsstuy
+       320 0* 0.01902% (98.290%) ( 37%)  has an analogy as                                                                                                            ----------aaaabccddeeeggimnnnortu
+       321 0* 0.01901% (98.290%) (  3%) are they gonna                                                                                                                ----------aaaaaaabccddeggilmnnnossu
+       322 0* 0.01899% (98.290%) ( 15%) has anyone accused                                                                                                            ----------aaaaaabdegggilmnnnort
+       323 0* 0.02968% (98.290%) ( 10%) has anyone accused me                                                                                                         ----------aaaaaabdgggilnnnort
+       324 0* 0.01889% (98.290%) ( 20%) another language based                                                                                                        ----------aaaaaccdgimnnnosy
+       325 0* 0.03824% (98.290%) ( 14%) another language based on                                                                                                     ----------aaaaaccdgimnnsy
+       326 0* 0.01867% (98.290%) (  2%) is anyone gonna hear                                                                                                          ----------aaaaaabccddegglmnstu
+       327 0* 0.01865% (98.290%) (  5%) has anyone tried languages                                                                                                    ----------aaaaabccdgmnno
+       328 0* 0.01863% (98.290%) (  1%) another second                                                                                                                ----------aaaaaaaabcdegggilmnnnsuy
+       329 0* 0.01861% (98.291%) (  7%) another analogy                                                                                                               ----------aaaaaabccddeeggimnnnssu
+       330 0* 0.01857% (98.291%) (  0%)  either                                                                                                                       ----------aaaaaaaaabccddeggglmnnnnnoossuy
+       331 0* 0.02303% (98.294%) (  2%)  either language                                                                                                              ----------aaaaaaabccddgmnnnnoossy
+       332 0* 0.01856% (98.294%) (  1%)  has anyone said to                                                                                                           ----------aaaaaabccdeeggglmnnnru
+       333 0* 0.04231% (98.294%) (  2%)  has anyone said to me                                                                                                        ----------aaaaaabccdeggglnnnru
+       334 0* 0.01851% (98.294%) (  2%) and this                                                                                                                      ----------aaaaaaaabccdeeeggglmnnnnoorsuy
+       335 0* 0.01850% (98.297%) ( 18%) has an analogy to                                                                                                             ----------aaaaabccddeeeggimnnnrsu
+       336 0* 0.01847% (98.297%) ( 13%) laugh                                                                                                                         ----------aaaaaaaabccddeeeggimnnnnnoorssty
+       337 0* 0.01846% (98.299%) ( 26%) another language made                                                                                                         ----------aaaaabccdginnnossy
+       338 0* 0.01844% (98.299%) ( 33%) has an analogy as great                                                                                                       ----------aaabccddeegimnnnou
+       339 0* 0.01835% (98.299%) (  4%)  in a thousand years ago                                                                                                      ----------aaaaabccdeegglmnnn
+       340 0* 0.01832% (98.299%) ( 72%) has a language made                                                                                                           ----------aaaabccdeginnnnoorsty
+       341 0* 0.01820% (98.299%) (  3%)  do                                                                                                                           ----------aaaaaaaaabccdeeeggghilmnnnnnorsstuy
+       342 0* 0.04993% (98.315%) (  2%)  do anything                                                                                                                  ----------aaaaaaaabccdeeegglmnnnorssu
+       343 0* 0.01816% (98.317%) (  9%)  share languages                                                                                                              ----------aaaaaabccddegimnnnnooty
+       344 0* 0.01791% (98.317%) (  6%) ending a                                                                                                                      ----------aaaaaaaabccdeegghlmnnnoorsstuy
+       345 0* 0.01790% (98.319%) ( 36%) another language can                                                                                                          ----------aaaaabcddegimnnossy
+       346 0* 0.01780% (98.319%) (  6%) catch                                                                                                                         ----------aaaaaaaabddeeegggilmnnnnnoorssuy
+       347 0* 0.01769% (98.321%) ( 12%)  has an analogy been so                                                                                                       ----------aaaaaccddeggimnnrtu
+       348 0* 0.03251% (98.321%) ( 48%)  has an analogy been so accurate                                                                                              ----------aaaddggimnn
+       349 0* 0.02093% (98.321%) ( 69%)  has an analogy been so accurate and                                                                                          ----------aadggimn
+       350 0* 0.03635% (98.321%) ( 69%)  has an analogy been so accurate and personally                                                                               aadggimn
