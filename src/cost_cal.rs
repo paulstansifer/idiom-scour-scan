@@ -353,7 +353,7 @@ pub fn calibrate_costs(strips: &Vec<Strip>, words: &Vec<String>, model: &LlamaMo
             continue;
         }
 
-        let search_res = search::practice_search(strip, model, words, Some(250000), &mut report);
+        let search_res = search::practice_search(strip, model, words, Some(250000), &mut report, args);
         if TIME_TO_QUIT.load(std::sync::atomic::Ordering::SeqCst) {
             break;
         }

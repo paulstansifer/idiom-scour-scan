@@ -16,7 +16,7 @@ use crate::{
     },
     pool::{LetterPool, Vocab, VocabBuilder, WordState},
     remaining_letters_neural_net::{self, LetterNet},
-    TIME_TO_QUIT,
+    Args, TIME_TO_QUIT,
 };
 
 #[derive(PartialOrd, PartialEq, Clone, Copy, Serialize, Deserialize, Debug)]
@@ -298,6 +298,8 @@ pub struct SearchState<'a> {
     report: String,
     hall_of_fame: HallOfFame,
     progress: ProgressBar,
+
+    args: Args,
 }
 
 #[derive(Serialize, Deserialize)]
@@ -315,15 +317,18 @@ struct SearchStateSerializable {
     report: String,
     max_search: Option<usize>,
     hall_of_fame: HallOfFame,
+
+    args: Args,
 }
 
 impl SearchState<'_> {
-    pub fn new(
-        llm: &LlamaModel,
+    pub fn new<'a>(
+        llm: &'a LlamaModel,
         hints: Hints,
         max_search: Option<usize>,
         start_prefixes: Vec<String>,
-    ) -> SearchState<'_> {
+        args: &Args,
+    ) -> SearchState<'a> {
         let token_size = hints.token_size as u32;
 
         let q = Q::new();
@@ -369,6 +374,7 @@ impl SearchState<'_> {
             hall_of_fame: HallOfFame::default(),
 
             progress: ProgressBar::new_spinner(),
+            args: args.clone(),
         };
 
         if start_prefixes.is_empty() {
@@ -420,6 +426,7 @@ impl SearchState<'_> {
             report: self.report.clone(),
             max_search: self.max_search,
             hall_of_fame: self.hall_of_fame.clone(),
+            args: self.args.clone(),
         };
 
         let mut encoder =
@@ -474,6 +481,7 @@ impl SearchState<'_> {
             hall_of_fame: sss.hall_of_fame,
 
             progress: ProgressBar::new_spinner(),
+            args: sss.args,
         }
     }
 
@@ -815,7 +823,7 @@ fn compromise_score(probs: &Vec<f32>) -> Score {
     Score(f64::powf(prod, 1.0 / (f64::powf(probs.len() as f64, 0.5))))
 }
 
-#[derive(clap::Parser, Debug)]
+#[derive(clap::Parser, Debug, Clone, Serialize, Deserialize)]
 pub struct ScoreArgs {
     /// Exponent to apply to the probability from the RLNN
     #[arg(long, default_value("1.0"))]
@@ -1107,6 +1115,7 @@ pub fn practice_search(
     words: &Vec<String>,
     steps_limit: Option<usize>,
     report: &mut String,
+    args: &Args,
 ) -> SearchResult {
     let strip_summary = format!(
         "...{} >>{}<<\n",
@@ -1128,7 +1137,7 @@ pub fn practice_search(
         Hints::from_strip(strip, &words, /*look_at_ties=*/ false, &model)
     };
 
-    let mut search = SearchState::new(&model, hints, steps_limit, vec![]);
+    let mut search = SearchState::new(&model, hints, steps_limit, vec![], args);
     search.search();
 
     *report += &format!("Deepest node accessed: {}\n", search.deepest_node_accessed);

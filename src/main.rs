@@ -5,6 +5,7 @@ use llama_cpp_2::token_type::LlamaTokenAttr;
 use llm::tok_to_str;
 use pool::LetterPool;
 use search::{manual_search, SearchState};
+use serde::{Deserialize, Serialize};
 use std::io::{BufRead as _, Write as _};
 use std::sync::atomic::AtomicBool;
 use tracing_subscriber::layer::SubscriberExt;
@@ -36,8 +37,8 @@ fn init_tracing(args: &Args) {
         .init();
 }
 
-#[derive(Parser, Debug)]
-struct Args {
+#[derive(Parser, Debug, Clone, Serialize, Deserialize)]
+pub struct Args {
     /// Path to the .gguf model file
     #[arg(short, long)]
     model: String,
@@ -239,7 +240,7 @@ fn main() {
                 search::Hints::from_strip(&get_strip(id, prompt), &words, !args.ignore_ties, &model)
             };
 
-            if let Some(suffix) = args.suffix {
+            if let Some(ref suffix) = args.suffix {
                 assert!(!suffix.contains("fundamental"));
                 hints.letter_pool.remove_str(&suffix.replace(" ", ""));
                 hints.letter_pool.clear_last_letter();
@@ -255,7 +256,7 @@ fn main() {
                 vec![]
             };
 
-            let mut search = SearchState::new(&model, hints, None, prefixes);
+            let mut search = SearchState::new(&model, hints, None, prefixes, &args);
             search.search();
         } else {
             let mut search = SearchState::load(&search, &model);
@@ -310,7 +311,7 @@ fn main() {
             }
         }
         print!("{s_top}\n{s_bot}\n");
-    } else if let Some(prefix) = args.pangram {
+    } else if let Some(ref prefix) = args.pangram {
         let pangram_hints = search::Hints {
             context: prefix.clone(),
             id: 0,
@@ -324,7 +325,7 @@ fn main() {
             longest_token: None,
             token_size: 1000,
         };
-        let mut search = SearchState::new(&model, pangram_hints, None, vec![]);
+        let mut search = SearchState::new(&model, pangram_hints, None, vec![], &args);
         search.search();
     } else {
         // Strips withheld from the 3550 corpus. Pre-3550 models may perform better because of memorization.
