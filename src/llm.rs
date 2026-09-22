@@ -133,7 +133,6 @@ impl<'a> Session<'a> {
         let mut max_logit = f32::MIN;
 
         // TODO: we might be at least curious about the split between `decode()` and `candidates()`
-        // ...but changing the serializable timing data invalidates save files.
         let before_predict = std::time::Instant::now();
         let raw_candidates = self.ctx.candidates();
         self.timers.predict_time += before_predict.elapsed().as_micros();

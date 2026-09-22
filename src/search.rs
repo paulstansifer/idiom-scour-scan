@@ -422,14 +422,18 @@ impl SearchState<'_> {
             hall_of_fame: self.hall_of_fame.clone(),
         };
 
-        bincode::serialize_into(BufWriter::new(File::create(filename).unwrap()), &sss).unwrap();
+        let mut encoder =
+            lz4_flex::frame::FrameEncoder::new(BufWriter::new(File::create(filename).unwrap()));
+        ciborium::into_writer(&sss, &mut encoder).unwrap();
+        encoder.finish().unwrap().flush().unwrap();
 
         self.q = std::mem::take(&mut sss.q);
     }
 
     pub fn load<'a>(filename: &str, llm: &'a LlamaModel) -> SearchState<'a> {
         let bytes = fs::read(filename).unwrap();
-        let sss: SearchStateSerializable = bincode::deserialize(&bytes).unwrap();
+        let sss: SearchStateSerializable =
+            ciborium::from_reader(lz4_flex::frame::FrameDecoder::new(&bytes[..])).unwrap();
         let token_size = sss.hints.token_size as u32;
 
         println!("Loaded search queue with {} elements.", sss.q.len());
