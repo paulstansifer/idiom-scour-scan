@@ -12,7 +12,7 @@ Pushing tokens onto the context and (with a little bit of low-level muckery with
 
 [^1]: I believe there's some caching under the hood, because presumably pushing tokens should have a cost. In this case, however, the last token is the only one that's never been seen before.
 
-Most Dinosaur Comics with punchlines that have up to ~65 letters can be unscrambled in a few hours this way. (See "reports/README.md" for how to read the tests.) (I don't have too many examples, because I wanted to use as many comics as possible in the training set for fine-tuning!) The Qwantzle has 97 letters, so it may still be out of reach.
+Most Dinosaur Comics with punchlines that have up to ~65 letters can be unscrambled in a minutes or hours this way. (See "reports/README.md" for how to read the tests.) (I don't have too many examples, because I wanted to use as many comics as possible in the training set for fine-tuning!) The Qwantzle has 97 letters, so it may still be out of reach.
 
 ### Constraints
 
