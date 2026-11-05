@@ -22,7 +22,9 @@ static TOK_CACHE: LazyLock<Mutex<HashMap<LlamaToken, String>>> =
     LazyLock::new(|| Mutex::new(HashMap::new()));
 
 pub fn model_from_gguf(path: impl AsRef<std::path::Path>, on_gpu: bool) -> LlamaModel {
-    send_logs_to_tracing(LogOptions::default().with_logs_enabled(false));
+    std::env::set_var("GGML_CUDA_DISABLE_GRAPHS", "1"); // Seems like we otherwise hit a llama.cpp bug?
+
+    send_logs_to_tracing(LogOptions::default());
     let params: LlamaModelParams =
         LlamaModelParams::default().with_n_gpu_layers(if on_gpu { 1000000 } else { 0 });
     // TODO: wish we could set the defrag threshold. Manually defrag?
