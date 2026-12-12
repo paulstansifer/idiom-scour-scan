@@ -151,6 +151,7 @@ pub struct Hints {
     pub longest_word_len: Option<u8>,
     pub longest_token: Option<i32>, // instead of LLamaToken, for serializability
     pub token_size: usize,
+    pub suffix: Option<String>,
 }
 
 impl Hints {
@@ -218,6 +219,7 @@ impl Hints {
             longest_word_len: Some(longest_word_len as u8),
             longest_token: Some(longest_tok.0),
             token_size: str_to_tokens(&strip.context(), llm).len() + TOK_BUFFER as usize,
+            suffix: None,
         }
     }
 
@@ -263,6 +265,7 @@ impl Hints {
             longest_word_len: Some(8),
             longest_token: Some(long_word_toks.first().unwrap().0),
             token_size: token_size,
+            suffix: None,
         }
     }
 }
@@ -507,6 +510,11 @@ impl SearchState<'_> {
     fn full_string_complete(&mut self, text: &str, score: Score) -> bool {
         match &self.hints.goal {
             None => {
+                let mut text = text.to_owned();
+                if let Some(ref suffix) = self.hints.suffix {
+                    text += " ";
+                    text += suffix;
+                }
                 let desc = format!(
                     "====> {}: 'I{}!!' ({:.5}%)",
                     self.step.separate_with_commas(),
@@ -715,23 +723,20 @@ impl SearchState<'_> {
 
         self.search_time += step_start.elapsed();
 
-        // Only save for 1663.
-        if self.hints.goal.is_none() {
-            if quit_now || self.step % 1_000_000 == 0 {
-                self.time_report();
-                self.progress.set_message("Saving...");
-                let filename = format!(
-                    "/home/paul/.qwantzle/{}-{}.search",
-                    self.hints.id,
-                    if quit_now {
-                        "in_progress"
-                    } else {
-                        "checkpoint"
-                    }
-                );
-                self.save(&filename);
-                self.progress.set_message(format!("Saved to {}", filename));
-            }
+        if quit_now || self.step % 1_000_000 == 0 {
+            self.time_report();
+            self.progress.set_message("Saving...");
+            let filename = format!(
+                "/home/paul/.qwantzle/{}-{}.search",
+                self.hints.id,
+                if quit_now {
+                    "in_progress"
+                } else {
+                    "checkpoint"
+                }
+            );
+            self.save(&filename);
+            self.progress.set_message(format!("Saved to {}", filename));
         }
 
         if quit_now {
