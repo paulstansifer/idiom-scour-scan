@@ -8,7 +8,7 @@ Idiom Scour/Scan is a tool to unscramble anagrams by doing a search that broadly
 
 For a given prefix, an LLM will give you the probabilities of each possible next token; these probabilites turn out to be pretty well-calibrated in practice (which is to say that the LLM "knows what it knows"). `idiom-scour-scan` does a tree search over possible completions of a Dinosaur Comics strip, using those probabilities to determine which token sequences are the most promising. Anything that uses unavailable letters is ruled out, of course, but I also use a small regular old neural net to score the "quality" of the remaining letter pool (this keeps us from exploring branches where we're almost out of vowels, for example).
 
-Pushing tokens onto the context and (with a little bit of low-level muckery with the KV cache) popping them off is basically free in llama.cpp: the time taken to reset the state of the model is almost nothing compared to the ~100ms it takes to generate logits from a particular prefix[^1]. This means that we can do an ordinary tree search, simply sticking all possible completions into a priority queue. The priority queue gets very large; it's necessary to prune it occasionally. If you want to run a search for more than a day, it needs to have at least a few of gigabytes of RAM. The checkpoint and intentional-termination save files are also each about a 1.5GB.
+Pushing tokens onto the context and (with a little bit of low-level muckery with the KV cache) popping them off is basically free in llama.cpp: the time taken to reset the state of the model is almost nothing compared to the ~100ms it takes to generate logits from a particular prefix[^1]. This means that we can do an ordinary tree search, simply sticking all possible completions into a priority queue. The priority queue gets very large; it's necessary to prune it occasionally. If you want to run a search for more than a day, it needs to have at least a few of gigabytes of RAM. The save files (one autosaved every million steps, and one generated when you hit ctrl-C) are also each about a 1.5GB.
 
 [^1]: I believe there's some caching under the hood, because presumably pushing tokens should have a cost. In this case, however, the last token is the only one that's never been seen before.
 
@@ -24,8 +24,6 @@ Ryan North gave a series of hints:
   * https://www.qwantz.com/index.php?comic=4005: one last clue for the 20th anniversary of Dinosaur comits
 
 The search needs to check whether a sentence-in-progress violates any of these rules. 
-
-### RLNN
 
 
 ### The theory of ties

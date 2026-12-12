@@ -241,8 +241,19 @@ fn main() {
             };
 
             if let Some(ref suffix) = args.suffix {
+                let mut suffix = suffix.clone();
+                if !suffix.ends_with("!!") {
+                    suffix += "!!";
+                }
+                if !suffix.ends_with("w!!") {
+                    panic!("Suffix '{suffix}' doesn't end with 'w!!'");
+                }
+                suffix = suffix.replace(" ", "");
                 assert!(!suffix.contains("fundamental"));
-                hints.letter_pool.remove_str(&suffix.replace(" ", ""));
+                // "!!" was never in the letter pool
+                hints.letter_pool.remove_str(&suffix.replace("!", ""));
+                hints.suffix = Some(suffix);
+
                 hints.letter_pool.clear_last_letter();
             }
 
@@ -324,6 +335,7 @@ fn main() {
             longest_word_len: None,
             longest_token: None,
             token_size: 1000,
+            suffix: None,
         };
         let mut search = SearchState::new(&model, pangram_hints, None, vec![], &args);
         search.search();

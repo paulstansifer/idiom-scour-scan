@@ -1,0 +1,169 @@
+id,letters,punchline
+120,25,T-Rex (punchline): We sure have some good times, eh?
+123,21,T-Rex (punchline): Can I let you in on a secret?
+177,45,T-Rex (punchline): Because if not then I doubt it would be a very good salad!
+180,7,T-Rex (punchline): Perhaps!
+206,63,T-Rex (punchline): American Thanksgiving is similar, but distinct, from regular Thanksgiving.
+258,4,T-Rex (punchline): Line?
+287,19,T-Rex (punchline): OH NO, IT'S GETTING WORSE
+304,55,T-Rex (punchline): I like to keep my sexual fantasies grounded in good science, thanks!
+353,58,T-Rex (punchline): But, being really cool IS one of the perks of being a computer scientist!
+392,39,T-Rex (punchline): I would still like to hear about the sex, however!
+399,10,God (punchline): LESSER GODS
+401,39,T-Rex (punchline): Also: how come my bed is so cold and empty at night?
+446,15,T-Rex (punchline): We'll live forever!
+473,41,T-Rex (punchline): Do you ever wonder what the pillow fights are like?
+524,19,Off panel (punchline): I JUST WANT TO TASTE YOU
+526,24,T-Rex (punchline): So THAT'S what that feels like!
+533,12,Off panel (punchline): E-LIM-MIN-NAT-ED
+539,50,T-Rex (punchline): I could probably turn all-you-can-eat ribs into a freakin' aria!
+555,14,T-Rex (punchline): I'm UNEMPLOYABLE.
+563,47,Banner (punchline): Why visit Australia, when it's closer to visit outer space?
+597,15,T-Rex (punchline): ""What are they like""
+606,21,T-Rex (punchline): These guys are on the BALL!
+671,4,T-Rex (punchline): OOPS
+694,45,T-Rex (punchline): Man! EVERYONE has better reasons for being here than me!
+698,55,T-Rex (punchline): Guys, I REALLY just don't think I'm as into snowboarding as I used to be.
+730,24,T-Rex (punchline): Aw frig, my microwave popcorn!!
+732,21,T-Rex (punchline): Hah! Diseases in the WATER?
+743,65,T-Rex (punchline): [thinks] Aren't analogies usually non-literal? He's clearly the gem diamond trade.
+755,21,T-Rex (punchline): Oh man, a sunset! Boo hoo hoo!
+761,100,T-Rex (punchline): Am I now to live in a world where all my future impulses towards spontaneity will be tempered by no small measure of regret?
+787,59,T-Rex (punchline): Man, forget this! I take back some of the things I said about civilization!
+819,55,T-Rex (punchline): And by that I mean, ""That was my first experience with losing a friend!""
+876,23,T-Rex (punchline): I'm afraid I'll have to insist!
+913,37,T-Rex (punchline): Have I TRULY won every single award in comics?
+924,40,Narrator (punchline): the holiday for people with Not Enough Problems
+935,8,T-Rex (punchline): Oh, Morris!
+942,12,Off panel (punchline): [tiny] booooooo
+982,43,T-Rex (punchline): [thinks] Wow! No wonder people like capitalism so much!!
+992,4,Devil (punchline): ROCK
+1002,25,Book cover (punchline): A BOOK THAT WAS WRITTEN BY A MAN
+1006,55,T-Rex (punchline): Now, HERE'S how putting the things in my mouth ties in with existence...
+1055,60,T-Rex (punchline): Being hung over is like winning the lottery, except they pay you in regret!
+1056,44,Off panel (punchline): Guys!! Nobody but the guy who did it could make such puns!
+1059,34,T-Rex (punchline): Time Magazine's Beth Photos of 2006? Hilarious!
+1067,52,Off panel (punchline): Hah! One thing's for certain: you sure can carry on a conversation!
+1073,42,Utahraptor (punchline): SO YOUR IDEA OF HAPPINESS IS LOWERED EXPECTATIONS?
+1085,52,T-Rex (punchline): The book is called, ""A Plane Saved Them, And You Should Have Seen It.""
+1132,50,T-Rex (punchline): [small] because i don't like being fat and pooping is good times
+1142,21,T-Rex (punchline): I've made worse purchases
+1156,73,T-Rex (punchline): Don't even - don't even tell me you don't appreciate the stark aesthetics and beauty of decay
+1164,45,Devil (punchline): I AM IN HELL AND THAT IS THE WORST THING I HAVE EVER HEARD
+1191,27,T-Rex (punchline): AW CRAP I'M NOT MARRIED YET EITHER??
+1199,41,T-Rex (punchline): I DON'T THINK PEOPLE ACTUALLY USED ""ALACK"" LIKE THAT
+1216,46,T-Rex (punchline): Man! These two questions better not have the same answer!!
+1218,39,T-Rex (punchline): You know what? It's really weird when you say that.
+1225,3,T-Rex (punchline): YES.
+1231,4,Narrator (punchline): NICE
+1234,49,T-Rex (punchline): Laughing in recognition is fun! We all should do it right now!
+1319,49,T-Rex (punchline): AFTER I GO HOME AND SUCCEED AT THINKING OF A BETTER COMEBACK
+1323,32,Off panel (punchline): Can we talk about what was said earlier
+1333,49,T-Rex (punchline): Never has one man sucked on his fingers so much for so little
+1348,14,T-Rex (punchline): Please continue
+1359,54,Off panel (punchline): In my heart of hearts, I truly thought we already had such an accord
+1362,25,T-Rex (punchline): I guess I could do them in ORDER...
+1374,19,T-Rex (punchline): OH NO, IT'S GETTING WORSE
+1375,19,T-Rex (punchline): OH NO, IT'S GETTING WORSE
+1395,48,T-Rex (punchline): Aaaaand now I'm certain of it. I am speaking of the ninja teen.
+1404,49,T-Rex (punchline): And I wish you wouldn't interrupt my sexualizin', Utahraptor!!
+1412,27,T-Rex (punchline): I renamed it to ""The Oral Overflow""
+1440,51,T-Rex (punchline): Hey. It'll be better for all of us if we just find out who's doing it.
+1465,32,T-Rex (punchline): These thoughts are, at best, infrequent
+1468,42,T-Rex (punchline): Honestly! Sometimes I wonder how I'm not more famous!
+1480,38,T-Rex (punchline): Writing is hard, but THAT is an excellent start!
+1507,54,T-Rex (punchline): ...Alright. Today I somehow leveled up my racism like infinity times.
+1510,45,T-Rex (punchline): I figure - supporting character in an historical drama?
+1518,38,T-Rex (punchline): I should've bet that, in ten years, he'd win the bet.
+1527,52,T-Rex (punchline): ""Screw you, dude! Attention readers! Only read the good sentences!!""
+1537,6,T-Rex (punchline): Sheesh
+1539,8,T-Rex (punchline): ...Aw maaaan.
+1562,36,T-Rex (punchline): I set 'em up, future generations knock 'em down!
+1567,44,T-Rex (punchline): TOTALLY looking forward to being an old guy over here!
+1575,61,T-Rex (punchline): It's my understanding he died an infinitely rich man infinity years later
+1607,48,T-Rex (punchline): It's like your gums were replaced with green peanut butter
+1624,4,T-Rex (punchline): *gasp*
+1641,36,T-Rex (punchline): ...I think I gave myself an awesomeness stroke
+1650,56,God (punchline): THIS IS EXACTLY WHY I KEEP MAKING IT SO YOU NEVER GET A PRINTING PRESS
+1687,44,T-Rex (punchline): [thinks] Holy crap I've never imagined this hard before
+1737,54,T-Rex (punchline): And the best part is: that's what I was ALREADY planning to do anyway!
+1755,53,T-Rex (punchline): Did you know that I have LITERALLY DOZENS of friends on Facebook?
+1756,16,Devil (punchline): IS MY NEW NIGHTMARE
+1766,44,T-Rex (punchline): You've somehow managed to say that like it's a bad thing!
+1825,57,T-Rex (punchline): Let's spend another decade making it so it can say other stuff too, okay?
+1826,45,T-Rex (punchline): Utahraptor when I stand like this it means HUGS PLEASE
+1830,38,T-Rex (punchline): ...You still believe me when I'm talking to you, yes?
+1851,27,Off panel (punchline): THAT IS LIKE 100% OF WHAT YOU DO ALL DAY
+1855,48,T-Rex (punchline): I've got like a thousand REALLY GOOD REASONS for doing that
+1898,39,T-Rex (punchline): It's definitely possible to get a PhD in that, yes?
+1907,54,T-Rex (punchline): ...Actually that's awesome; I'm glad we live in this wicked sweet world!!
+1915,36,T-Rex (punchline): To be honest, I HAVE ALWAYS HAD MY SUSPICIONS.
+1916,50,T-Rex (punchline): If that ever actually happens I will be flipping the heck out!
+1938,47,T-Rex (punchline): - has an analogy been so accurate and personally damaging
+1972,61,T-Rex (punchline): You'd get that reference if you came back with me to the future, Shakespeare!!
+1977,60,T-Rex (punchline): ...Utahraptor did you say something, I MIGHT'VE fugued out there for a second
+2007,4,T-Rex (punchline): *sigh*
+2016,10,T-Rex (punchline): Man! I know it
+2028,6,T-Rex (punchline): Hah hah
+2127,39,T-Rex (punchline): Whatever; I had too many friends already anyway
+2146,55,T-Rex (punchline): Thank you. THE CREATOR OF THE ENTIRE UNIVERSE, ladies and gentlemen
+2147,60,T-Rex (punchline): I slept in on purpose because I was afraid of facing the day, therefore I am
+2157,22,T-Rex (punchline): Why are you doing this to me
+2169,42,T-Rex (punchline): FOR... FOR WHAT I CAN ONLY DESCRIBE AS ""AWESOME REASONS""
+2184,27,T-Rex (punchline): Whatever man, flossing is BORING
+2188,53,T-Rex (punchline): I checked Wikipedia and it's really hard to overdose on Vitamin C!
+2198,29,T-Rex (punchline): AAAAAAAAAHHHHHHHHHHHHHHHHHHHH
+2199,52,T-Rex (punchline): UTAHRAPTOR I'M SORRY BUT I AM BUSTING YOU DOWN TO JOKE PRESCHOOL
+2215,58,T-Rex (punchline): Oh WOW do I wish I had the drive and focus to make my ideas become reality!
+2231,45,T-Rex (punchline): Geez Utahraptor, I hope you find what you're looking for
+2261,39,T-Rex (punchline): I'M TRAPPED ON A PLANET OF EVENTUALLY SUCKY DUDS
+2275,96,T-Rex (punchline): Oh my gosh, it's like, the only advantage of FedEx being a real person is that at least this way he'll ACTUALLY DIE SOMEDAY
+2289,51,T-Rex (punchline): Flights of angels sing thee to thy rest, @doctor_weedfart_haver_420!!
+2330,20,T-Rex (punchline): Question period is over!!
+2337,22,T-Rex (punchline): I DON'T WANT TO TALK ABOUT IT
+2363,52,T-Rex (punchline): I know just enough about science for that to be really credible!!
+2376,72,T-Rex (punchline): It's only because I had some illegal thoughts, and then, I wrote down the illegal thoughts
+2390,50,T-Rex (punchline): Girl the blood keeps coming out, can you call my mom real quick??
+2406,43,T-Rex (punchline): BECAUSE OTHERWISE, AS I SAY, WE ARE ALL TOTALLY DOOMED
+2408,97,T-Rex (punchline): I spend hours each day just staring into her face and being endlessly entertained, and I can't imagine life without her
+2417,37,T-Rex (punchline): Aw dang!! Dude, I just remembered how life is sad
+2419,40,T-Rex (punchline): BABY YOU WANNA COME OVER AND WATCH A MOVIE OR WHAT
+2436,99,T-Rex (punchline): On a side note, I see nothing wrong with a petition to replace ""hypothesis"" with ""conspiracy theory"" in all the hard sciences?
+2437,29,God (punchline): SAVING THAT EPIPHANY FOR LATER HUH
+2442,45,T-Rex (punchline): He dropped out of this project when the nudity started!!
+2452,35,Off panel (punchline): THIS IS TOTALLY WHAT VAMPIRES ACTUALLY DO
+2458,19,Off panel (punchline): I KNOW, I'M SORRY I'M SORRY
+2463,50,T-Rex (punchline): Building theme in interactive media can be a challenge, okay?
+2487,70,T-Rex (punchline): Dude I don't wanna sound weird or anything but MAN it must be so fun to be rich sometimes!
+2520,10,T-Rex (punchline): OHHHHHHHHH
+2553,23,T-Rex (punchline): Baby getcha body over he-yah
+2586,28,T-Rex (punchline): ...Oh no, oh no, the madness is inside me
+2603,57,T-Rex (punchline): Listen, JUST SO YOU KNOW, I'm doing computer science in my head right now
+2640,16,T-Rex (punchline): It's VERY NECESSARY.
+2663,74,T-Rex (punchline): Okay! Well, I think my answer HAS to be... ""wow, whatever the opposite is of what I did this morning""??
+2668,174,T-Rex (punchline): Now I'm not saying she's a gold digger either / Because I've flown here to talk about new lock screen notification possibilities / And you guys should know there's a sign outside that says this is the Android symposium
+2700,5,T-Rex (punchline): NEVER
+2704,6,T-Rex (punchline): THE END.
+2731,19,T-Rex (punchline): I filled too many holes
+2760,15,T-Rex (punchline): THEY GOT TO YOU TOO??
+2822,30,T-Rex (punchline): I'd sincerely like to see THAT, please!!
+2935,8,God (punchline): WAIT A SEC
+3000,55,T-Rex (punchline): ""...WITH KICKS. WE NEWSPAPER HEADLINE WRITERS LOVE HIM TOO LOL I'M FIRED""
+3082,10,T-Rex (punchline): Fair enough
+3088,47,T-Rex (punchline): AMAZINGLY, THAT TOO WAS SPOKEN LIKE A TRUE INDOMINUS VOID??
+3094,12,T-Rex (punchline): aw man i KNEW it
+3109,96,T-Rex (punchline): ...Wait I just realized planes can taxi on runways so technically they're already flying cars, nevermind, we're good here
+3147,28,T-Rex (punchline): Anyway, yeah, it's the weiners thing
+3189,84,T-Rex (punchline): No no, let's not be too hasty, they do home delivery and I've already ordered 50 things of ice cream on my phone
+3191,6,Narrator (punchline): THE END
+3295,9,T-Rex and off panel (punchline): Whooaaaah
+3304,11,T-Rex (punchline): VINDICATION
+3410,22,T-Rex (punchline): This is going to be AWESOME.
+3415,11,T-Rex (punchline): PLEASE DO NOT
+3471,33,T-Rex (punchline): (ALSO IN THIS TIMELINE I BECAME IMMORTAL)
+3477,67,Off panel (punchline): T-Rex, everyone stopped eating vegetables and now we all have constipated scurvy
+3492,70,T-Rex (punchline): I know I sold this as a scifi epic but it's gonna get MAD EROTIC before the robots show up!!
+3493,31,Off panel (punchline): PLEASE knock before entering my room
+3500,13,T-Rex (punchline): Oh my gosh, RIGHT??
+3521,17,God (punchline): GOD ALWAYS WINS BABY
+3539,8,T-Rex (punchline): Well. TIAL.
